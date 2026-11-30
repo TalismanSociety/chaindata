@@ -3275,6 +3275,20 @@
       "rpcs": ["https://13882-60301.pph-server.de"]
     },
     {
+      "id": "499",
+      "name": "Rupaya",
+      "nativeTokenId": "499:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "RUPX",
+        "name": "Rupaya"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://scan.rupaya.io"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.rupaya.io"]
+    },
+    {
       "id": "500",
       "name": "Camino C-Chain",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/camino.webp",
@@ -3851,7 +3865,13 @@
       "themeColor": "#f08f42",
       "blockExplorerUrls": ["https://explorer.lycanchain.com"],
       "platform": "ethereum",
-      "rpcs": ["https://us-east.lycanchain.com", "https://us-west.lycanchain.com", "https://eu-west.lycanchain.com"]
+      "rpcs": [
+        "https://us-east.lycanchain.com",
+        "https://us-west.lycanchain.com",
+        "https://eu-north.lycanchain.com",
+        "https://eu-west.lycanchain.com",
+        "https://asia-southeast.lycanchain.com"
+      ]
     },
     {
       "id": "723",
@@ -3966,7 +3986,7 @@
       "themeColor": "#505050",
       "blockExplorerUrls": ["https://testnet-explorer.autheo.com"],
       "platform": "ethereum",
-      "rpcs": ["https://testnet-rpc1.autheo.com", "https://testnet-rpc2.autheo.com"]
+      "rpcs": ["https://testnet-rpc2.autheo.com"]
     },
     {
       "id": "787",
@@ -4371,7 +4391,7 @@
       "themeColor": "#26fab0",
       "blockExplorerUrls": ["https://explorer.lyra.finance"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc.lyra.finance"],
+      "rpcs": ["https://lb.routeme.sh/rpc/evm/957"],
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
       }
@@ -151165,6 +151185,16 @@
       "symbol": "NRG",
       "decimals": 18,
       "name": "Energi",
+      "isDefault": true
+    },
+    {
+      "id": "499:evm-native",
+      "platform": "ethereum",
+      "networkId": "499",
+      "type": "evm-native",
+      "symbol": "RUPX",
+      "decimals": 18,
+      "name": "Rupaya",
       "isDefault": true
     },
     {
