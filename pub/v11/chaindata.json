@@ -122,8 +122,8 @@
         "https://mainnet.optimism.io",
         "https://optimism.gateway.tenderly.co",
         "https://xrpc.cl/optimism",
-        "https://optimism-rpc.publicnode.com",
-        "https://op.api.pocket.network"
+        "https://public.1rpc.io/op",
+        "https://optimism-rpc.publicnode.com"
       ],
       "feeType": "eip-1559",
       "l2FeeType": {
@@ -2644,6 +2644,21 @@
       }
     },
     {
+      "id": "315",
+      "name": "WorldEcoMoney",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+      "nativeTokenId": "315:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "WEM",
+        "name": "WEM Coin"
+      },
+      "themeColor": "#ffffff",
+      "blockExplorerUrls": ["https://wemscan.com"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.wemblockchain.com"]
+    },
+    {
       "id": "320",
       "name": "ZKcandy Mainnet",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zkcandymainnet.svg",
@@ -4833,7 +4848,7 @@
       "themeColor": "#754eb2",
       "blockExplorerUrls": [],
       "platform": "ethereum",
-      "rpcs": ["https://zkevm-rpc.com"],
+      "rpcs": ["https://poly-zkevm.api.pocket.network", "https://zkevm-rpc.com"],
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
       }
@@ -18949,7 +18964,7 @@
       "themeColor": "#505050",
       "blockExplorerUrls": ["https://dcscan.io"],
       "platform": "ethereum",
-      "rpcs": ["https://erpc.datachain.network", "https://ws.datachain.network"]
+      "rpcs": ["https://erpc.datachain.network", "https://ws.datachain.network", "https://erpc.rope.network"]
     },
     {
       "id": "278701",
@@ -125532,6 +125547,17 @@
       "decimals": 18,
       "name": "testnet filecoin",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/filecoin.webp",
+      "isDefault": true
+    },
+    {
+      "id": "315:evm-native",
+      "platform": "ethereum",
+      "networkId": "315",
+      "type": "evm-native",
+      "symbol": "WEM",
+      "decimals": 18,
+      "name": "WEM Coin",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
       "isDefault": true
     },
     {
