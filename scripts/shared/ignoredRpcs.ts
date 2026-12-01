@@ -105,8 +105,17 @@ const IGNORED_RPC_URLS = [
 
 const IGNORED_HOSTS = IGNORED_RPC_URLS.map((url) => new URL(url).host)
 
-// shared rate limits and batch size limits across all chains
-const IGNORED_HOST_SUFFIXES = ['blockmachine.io', 'drpc.org', 'routeme.sh', 'sentio.xyz', 'thirdweb.com']
+// multi-chain providers whose public endpoints are rate limited, batch limited, paywalled, down or discontinued
+const IGNORED_HOST_SUFFIXES = [
+  'blastapi.io',
+  'blockmachine.io',
+  'drpc.org',
+  'omniatech.io',
+  'routeme.sh',
+  'sentio.xyz',
+  'tatum.io',
+  'thirdweb.com',
+]
 
 const hasIgnoredHostSuffix = ({ hostname }: URL): boolean =>
   IGNORED_HOST_SUFFIXES.some((suffix) => hostname === suffix || hostname.endsWith(`.${suffix}`))
