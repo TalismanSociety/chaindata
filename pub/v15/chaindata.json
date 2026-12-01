@@ -1267,21 +1267,6 @@
       "rpcs": ["https://coinbit-rpc-mainnet.chain.sbcrypto.app"]
     },
     {
-      "id": "113",
-      "isDefault": false,
-      "name": "Dehvo",
-      "nativeTokenId": "113:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "Deh",
-        "name": "Dehvo"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://explorer.dehvo.com"],
-      "platform": "ethereum",
-      "rpcs": ["https://connect.dehvo.com", "https://rpc2.dehvo.com"]
-    },
-    {
       "id": "114",
       "isTestnet": true,
       "isDefault": false,
@@ -1347,21 +1332,6 @@
       "blockExplorerUrls": ["https://beta.evmscan.nuls.io"],
       "platform": "ethereum",
       "rpcs": ["https://lb.routeme.sh/rpc/evm/120"]
-    },
-    {
-      "id": "121",
-      "isDefault": false,
-      "name": "Realchain Mainnet",
-      "nativeTokenId": "121:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "REAL",
-        "name": "Realchain"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://rclscan.com"],
-      "platform": "ethereum",
-      "rpcs": ["https://rcl-dataseed1.rclsidechain.com"]
     },
     {
       "id": "122",
@@ -6966,6 +6936,26 @@
       }
     },
     {
+      "id": "1453",
+      "isTestnet": true,
+      "isDefault": false,
+      "name": "MetaChain Istanbul",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/metachain.svg",
+      "nativeTokenId": "1453:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "MTC",
+        "name": "Metatime Coin"
+      },
+      "themeColor": "#959597",
+      "blockExplorerUrls": ["https://istanbul-explorer.metachain.dev"],
+      "platform": "ethereum",
+      "rpcs": ["https://istanbul-rpc.metachain.dev"],
+      "contracts": {
+        "Multicall3": "0x0000000000000000000000000000000000003001"
+      }
+    },
+    {
       "id": "1456",
       "isDefault": false,
       "name": "ZKBase Mainnet",
@@ -7163,7 +7153,7 @@
       "themeColor": "#ffffff",
       "blockExplorerUrls": ["https://tenetscan.io"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc.ankr.com/tenet_evm", "https://lb.routeme.sh/rpc/evm/1559", "https://rpc.tenet.org"]
+      "rpcs": ["https://rpc.ankr.com/tenet_evm", "https://lb.routeme.sh/rpc/evm/1559"]
     },
     {
       "id": "1570",
@@ -7390,7 +7380,7 @@
       "themeColor": "#505050",
       "blockExplorerUrls": ["https://exp.blockchain.or.th"],
       "platform": "ethereum",
-      "rpcs": ["https://lb.routeme.sh/rpc/evm/1707", "https://rpc.blockchain.or.th"]
+      "rpcs": ["https://rpc.blockchain.or.th"]
     },
     {
       "id": "1708",
@@ -7406,7 +7396,7 @@
       "themeColor": "#505050",
       "blockExplorerUrls": ["https://exp.testnet.blockchain.or.th"],
       "platform": "ethereum",
-      "rpcs": ["https://lb.routeme.sh/rpc/evm/1708", "https://rpc.testnet.blockchain.or.th"]
+      "rpcs": ["https://rpc.testnet.blockchain.or.th"]
     },
     {
       "id": "1717",
@@ -31785,7 +31775,7 @@
       "specVersion": 18,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://rpc.incentium.org"],
+      "rpcs": ["wss://rpc.incentium.org", "wss://rpc2.incentium.org"],
       "hasCheckMetadataHash": true,
       "topology": {
         "type": "standalone"
@@ -119575,16 +119565,6 @@
       "isDefault": true
     },
     {
-      "id": "113:evm-native",
-      "platform": "ethereum",
-      "networkId": "113",
-      "type": "evm-native",
-      "symbol": "Deh",
-      "decimals": 18,
-      "name": "Dehvo",
-      "isDefault": true
-    },
-    {
       "id": "1134:evm-native",
       "platform": "ethereum",
       "networkId": "1134",
@@ -120049,16 +120029,6 @@
       "decimals": 18,
       "name": "ONFA Coin",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/onfachain.webp",
-      "isDefault": true
-    },
-    {
-      "id": "121:evm-native",
-      "platform": "ethereum",
-      "networkId": "121",
-      "type": "evm-native",
-      "symbol": "REAL",
-      "decimals": 18,
-      "name": "Realchain",
       "isDefault": true
     },
     {
@@ -135560,6 +135530,17 @@
       "decimals": 18,
       "name": "XRP",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xrplevm.webp",
+      "isDefault": true
+    },
+    {
+      "id": "1453:evm-native",
+      "platform": "ethereum",
+      "networkId": "1453",
+      "type": "evm-native",
+      "symbol": "MTC",
+      "decimals": 18,
+      "name": "Metatime Coin",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/metachain.svg",
       "isDefault": true
     },
     {
@@ -243315,18 +243296,6 @@
       "coingeckoId": "snowflake-inc-robinhood-token",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/snowflake-inc-robinhood-token.webp",
       "contractAddress": "0xba0cab75495255d0cb58e22b648bfed4ecd1f47e"
-    },
-    {
-      "id": "4663:evm-erc20:0xba1a2d9783ebe2b76493c5c12eb9813a0e062843",
-      "platform": "ethereum",
-      "networkId": "4663",
-      "type": "evm-erc20",
-      "symbol": "SI",
-      "decimals": 18,
-      "name": "Super Iguana",
-      "coingeckoId": "super-iguana",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/super-iguana.webp",
-      "contractAddress": "0xba1a2d9783ebe2b76493c5c12eb9813a0e062843"
     },
     {
       "id": "4663:evm-erc20:0xba527c23903eff094a987197ccd643f2da76e4ff",
@@ -398757,6 +398726,34 @@
       "assetType": "Erc20",
       "isSufficient": true,
       "existentialDeposit": "2074688796680497925311"
+    },
+    {
+      "id": "hydradx:substrate-hydration:1014",
+      "platform": "polkadot",
+      "networkId": "hydradx",
+      "type": "substrate-hydration",
+      "symbol": "awstETH",
+      "decimals": 18,
+      "name": "awstETH",
+      "isDefault": true,
+      "onChainId": 1014,
+      "assetType": "Erc20",
+      "isSufficient": true,
+      "existentialDeposit": "3244646333550"
+    },
+    {
+      "id": "hydradx:substrate-hydration:1015",
+      "platform": "polkadot",
+      "networkId": "hydradx",
+      "type": "substrate-hydration",
+      "symbol": "ajitoSOL",
+      "decimals": 9,
+      "name": "ajitoSOL",
+      "isDefault": true,
+      "onChainId": 1015,
+      "assetType": "Erc20",
+      "isSufficient": true,
+      "existentialDeposit": "2651"
     },
     {
       "id": "hydradx:substrate-hydration:1021",
