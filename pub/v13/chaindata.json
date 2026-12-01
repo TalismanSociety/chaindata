@@ -5595,6 +5595,21 @@
       "rpcs": ["https://blockchain.ramestta.com", "https://blockchain2.ramestta.com"]
     },
     {
+      "id": "1388",
+      "name": "AmStar Mainnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/amstar.webp",
+      "nativeTokenId": "1388:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "SINSO",
+        "name": "SINSO"
+      },
+      "themeColor": "#22c5cb",
+      "blockExplorerUrls": ["https://mainnet.amstarscan.com"],
+      "platform": "ethereum",
+      "rpcs": ["https://mainnet-rpc.amstarscan.com"]
+    },
+    {
       "id": "1394",
       "name": "Midpoint Cross",
       "nativeTokenId": "1394:evm-native",
@@ -6714,22 +6729,6 @@
       "rpcs": ["https://testrpc.xlayer.tech", "https://xlayertestrpc.okx.com"]
     },
     {
-      "id": "1953",
-      "isTestnet": true,
-      "name": "Selendra Network Testnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/selendra.webp",
-      "nativeTokenId": "1953:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "tSEL",
-        "name": "Selendra"
-      },
-      "themeColor": "#01bcff",
-      "blockExplorerUrls": ["https://explorer.selendra.org"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc-testnet.selendra.org"]
-    },
-    {
       "id": "1956",
       "isTestnet": true,
       "name": "AIW3 Testnet",
@@ -7671,8 +7670,7 @@
       "rpcs": [
         "https://data-testnet-v1.somanetwork.io",
         "https://block-testnet-v1.somanetwork.io",
-        "https://testnet-au-server-2.somanetwork.io",
-        "https://testnet-sg-server-1.somanetwork.io"
+        "https://testnet-au-server-2.somanetwork.io"
       ]
     },
     {
@@ -15953,7 +15951,7 @@
         "https://avalanche-c-chain-rpc.publicnode.com",
         "https://public.1rpc.io/avax/c",
         "https://avax.api.pocket.network",
-        "https://rpc.driftguard.live/avax"
+        "https://avalanche.api.onfinality.io/public/ext/bc/C/rpc"
       ],
       "contracts": {
         "Erc20Aggregator": "0xe6af6D72372Aee70523a52Ece60F26329C0dEBDA",
@@ -17929,21 +17927,6 @@
       "blockExplorerUrls": ["https://explorer.testnet.gdprchain.com"],
       "platform": "ethereum",
       "rpcs": ["https://rpc.testnet.gdprchain.com"]
-    },
-    {
-      "id": "86608",
-      "name": "CpChain Mainnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cpchain.webp",
-      "nativeTokenId": "86608:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "CP",
-        "name": "CP"
-      },
-      "themeColor": "#01ce7b",
-      "blockExplorerUrls": ["https://explorer.cpchain.com"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.cpchain.com"]
     },
     {
       "id": "88002",
@@ -24240,7 +24223,7 @@
       "latestMetadataQrUrl": "https://metadata.novasama.io/qr/astar_metadata_latest.apng",
       "prefix": 5,
       "oldPrefix": 5,
-      "rpcs": ["wss://rpc.astar.network", "wss://astar-rpc.n.dwellir.com"],
+      "rpcs": ["wss://rpc.astar.network", "wss://astar.api.onfinality.io/public-ws", "wss://astar-rpc.n.dwellir.com"],
       "hasCheckMetadataHash": true,
       "topology": {
         "type": "parachain",
@@ -128232,6 +128215,17 @@
       "isDefault": true
     },
     {
+      "id": "1388:evm-native",
+      "platform": "ethereum",
+      "networkId": "1388",
+      "type": "evm-native",
+      "symbol": "SINSO",
+      "decimals": 18,
+      "name": "SINSO",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/amstar.webp",
+      "isDefault": true
+    },
+    {
       "id": "1394:evm-native",
       "platform": "ethereum",
       "networkId": "1394",
@@ -136754,17 +136748,6 @@
       "decimals": 18,
       "name": "Magnet Network",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dot.svg",
-      "isDefault": true
-    },
-    {
-      "id": "1953:evm-native",
-      "platform": "ethereum",
-      "networkId": "1953",
-      "type": "evm-native",
-      "symbol": "tSEL",
-      "decimals": 18,
-      "name": "Selendra",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/selendra.webp",
       "isDefault": true
     },
     {
@@ -349297,17 +349280,6 @@
       "decimals": 18,
       "name": "WATER",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/waterfall.webp",
-      "isDefault": true
-    },
-    {
-      "id": "86608:evm-native",
-      "platform": "ethereum",
-      "networkId": "86608",
-      "type": "evm-native",
-      "symbol": "CP",
-      "decimals": 18,
-      "name": "CP",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cpchain.webp",
       "isDefault": true
     },
     {

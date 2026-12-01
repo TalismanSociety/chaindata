@@ -1361,20 +1361,6 @@
       }
     },
     {
-      "id": "149",
-      "name": "JITO Public Network",
-      "nativeTokenId": "149:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "JITO",
-        "name": "JITO"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://explorer.flowpe.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.flowpe.io"]
-    },
-    {
       "id": "150",
       "isTestnet": true,
       "name": "Six Protocol Testnet",
@@ -5663,6 +5649,21 @@
       "rpcs": ["https://blockchain.ramestta.com", "https://blockchain2.ramestta.com"]
     },
     {
+      "id": "1388",
+      "name": "AmStar Mainnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/amstar.webp",
+      "nativeTokenId": "1388:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "SINSO",
+        "name": "SINSO"
+      },
+      "themeColor": "#22c5cb",
+      "blockExplorerUrls": ["https://mainnet.amstarscan.com"],
+      "platform": "ethereum",
+      "rpcs": ["https://mainnet-rpc.amstarscan.com"]
+    },
+    {
       "id": "1394",
       "name": "Midpoint Cross",
       "nativeTokenId": "1394:evm-native",
@@ -6776,22 +6777,6 @@
       }
     },
     {
-      "id": "1953",
-      "isTestnet": true,
-      "name": "Selendra Network Testnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/selendra.webp",
-      "nativeTokenId": "1953:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "tSEL",
-        "name": "Selendra"
-      },
-      "themeColor": "#01bcff",
-      "blockExplorerUrls": ["https://explorer.selendra.org"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc-testnet.selendra.org"]
-    },
-    {
       "id": "1956",
       "isTestnet": true,
       "name": "AIW3 Testnet",
@@ -7753,8 +7738,7 @@
       "rpcs": [
         "https://data-testnet-v1.somanetwork.io",
         "https://block-testnet-v1.somanetwork.io",
-        "https://testnet-au-server-2.somanetwork.io",
-        "https://testnet-sg-server-1.somanetwork.io"
+        "https://testnet-au-server-2.somanetwork.io"
       ]
     },
     {
@@ -8662,22 +8646,6 @@
       "blockExplorerUrls": ["https://explorer.realio.network"],
       "platform": "ethereum",
       "rpcs": ["https://json-rpc.realio.network", "https://realio.json-rpc.decentrio.ventures"]
-    },
-    {
-      "id": "3306",
-      "isTestnet": true,
-      "name": "Debounce Subnet Testnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/debounce.webp",
-      "nativeTokenId": "3306:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "DB",
-        "name": "Debounce Network"
-      },
-      "themeColor": "#ffffff",
-      "blockExplorerUrls": ["https://explorer.debounce.network"],
-      "platform": "ethereum",
-      "rpcs": ["https://dev-rpc.debounce.network"]
     },
     {
       "id": "3318",
@@ -16357,7 +16325,7 @@
         "https://avalanche-c-chain-rpc.publicnode.com",
         "https://public.1rpc.io/avax/c",
         "https://avax.api.pocket.network",
-        "https://rpc.driftguard.live/avax"
+        "https://avalanche.api.onfinality.io/public/ext/bc/C/rpc"
       ],
       "contracts": {
         "Erc20Aggregator": "0xe6af6D72372Aee70523a52Ece60F26329C0dEBDA",
@@ -24957,7 +24925,7 @@
       "latestMetadataQrUrl": "https://metadata.novasama.io/qr/astar_metadata_latest.apng",
       "prefix": 5,
       "oldPrefix": 5,
-      "rpcs": ["wss://rpc.astar.network", "wss://astar-rpc.n.dwellir.com"],
+      "rpcs": ["wss://rpc.astar.network", "wss://astar.api.onfinality.io/public-ws", "wss://astar-rpc.n.dwellir.com"],
       "hasCheckMetadataHash": true,
       "topology": {
         "type": "parachain",
@@ -132492,6 +132460,17 @@
       "isDefault": true
     },
     {
+      "id": "1388:evm-native",
+      "platform": "ethereum",
+      "networkId": "1388",
+      "type": "evm-native",
+      "symbol": "SINSO",
+      "decimals": 18,
+      "name": "SINSO",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/amstar.webp",
+      "isDefault": true
+    },
+    {
       "id": "1394:evm-native",
       "platform": "ethereum",
       "networkId": "1394",
@@ -136796,16 +136775,6 @@
       "isDefault": true
     },
     {
-      "id": "149:evm-native",
-      "platform": "ethereum",
-      "networkId": "149",
-      "type": "evm-native",
-      "symbol": "JITO",
-      "decimals": 18,
-      "name": "JITO",
-      "isDefault": true
-    },
-    {
       "id": "1492:evm-native",
       "platform": "ethereum",
       "networkId": "1492",
@@ -141091,17 +141060,6 @@
       "decimals": 18,
       "name": "Magnet Network",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dot.svg",
-      "isDefault": true
-    },
-    {
-      "id": "1953:evm-native",
-      "platform": "ethereum",
-      "networkId": "1953",
-      "type": "evm-native",
-      "symbol": "tSEL",
-      "decimals": 18,
-      "name": "Selendra",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/selendra.webp",
       "isDefault": true
     },
     {
@@ -175039,17 +174997,6 @@
       "decimals": 18,
       "name": "Entangle",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ngl.svg",
-      "isDefault": true
-    },
-    {
-      "id": "3306:evm-native",
-      "platform": "ethereum",
-      "networkId": "3306",
-      "type": "evm-native",
-      "symbol": "DB",
-      "decimals": 18,
-      "name": "Debounce Network",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/debounce.webp",
       "isDefault": true
     },
     {
