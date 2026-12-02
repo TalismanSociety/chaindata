@@ -12593,11 +12593,11 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "rpcs": [
-        "https://evmos.lava.build",
         "https://jsonrpc-evmos.goldenratiostaking.net",
         "https://json-rpc.evmos.blockhunters.org",
         "https://evmos-json.qubelabs.io",
-        "https://evmosevm.rpc.stakin-nodes.com"
+        "https://evmosevm.rpc.stakin-nodes.com",
+        "https://alphab.ai/rpc/eth/evmos"
       ]
     },
     {
@@ -15488,20 +15488,6 @@
       "rpcs": ["https://api.zilliqa.com"]
     },
     {
-      "id": "32904",
-      "name": "Snowside",
-      "nativeTokenId": "32904:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ECX",
-        "name": "ECash"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://explorer.snowside.network"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.snowside.network/mainnet"]
-    },
-    {
       "id": "33033",
       "name": "Entangle Mainnet",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ngl.svg",
@@ -15582,21 +15568,6 @@
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
       }
-    },
-    {
-      "id": "33160",
-      "isTestnet": true,
-      "name": "Snowside Testnet",
-      "nativeTokenId": "33160:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ECX",
-        "name": "ECash"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://explorer-testnet.snowside.network"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.snowside.network/testnet"]
     },
     {
       "id": "33333",
@@ -22351,22 +22322,6 @@
       ]
     },
     {
-      "id": "2651420",
-      "isTestnet": true,
-      "name": "Horizen Testnet",
-      "nativeTokenId": "2651420:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ETH",
-        "name": "Sepolia Ether",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://horizen-testnet.explorer.caldera.xyz"],
-      "platform": "ethereum",
-      "rpcs": ["https://horizen-testnet.rpc.caldera.xyz/http"]
-    },
-    {
       "id": "3441006",
       "isTestnet": true,
       "name": "Manta Pacific Sepolia Testnet",
@@ -25143,7 +25098,7 @@
       "specVersion": 56,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://turing-testnet.avail-rpc.com"],
+      "rpcs": ["wss://avail-turing.api.onfinality.io/public-ws", "wss://turing-testnet.avail-rpc.com"],
       "registryTypes": {
         "AppId": "Compact<u32>",
         "DataLookupItem": {
@@ -158620,17 +158575,6 @@
       "isDefault": true
     },
     {
-      "id": "2651420:evm-native",
-      "platform": "ethereum",
-      "networkId": "2651420",
-      "type": "evm-native",
-      "symbol": "ETH",
-      "decimals": 18,
-      "name": "Sepolia Ether",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-      "isDefault": true
-    },
-    {
       "id": "266256:evm-native",
       "platform": "ethereum",
       "networkId": "266256",
@@ -174959,16 +174903,6 @@
       "isDefault": true
     },
     {
-      "id": "32904:evm-native",
-      "platform": "ethereum",
-      "networkId": "32904",
-      "type": "evm-native",
-      "symbol": "ECX",
-      "decimals": 18,
-      "name": "ECash",
-      "isDefault": true
-    },
-    {
       "id": "3300:evm-native",
       "platform": "ethereum",
       "networkId": "3300",
@@ -175196,16 +175130,6 @@
       "name": "ApeCoin",
       "coingeckoId": "apecoin",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/apecoin.webp",
-      "isDefault": true
-    },
-    {
-      "id": "33160:evm-native",
-      "platform": "ethereum",
-      "networkId": "33160",
-      "type": "evm-native",
-      "symbol": "ECX",
-      "decimals": 18,
-      "name": "ECash",
       "isDefault": true
     },
     {
