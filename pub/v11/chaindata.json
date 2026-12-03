@@ -6551,6 +6551,23 @@
       "rpcs": ["https://polytopia.org:8545"]
     },
     {
+      "id": "2016",
+      "name": "MainnetZ Mainnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/2016.webp",
+      "nativeTokenId": "2016:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "NetZ",
+        "name": "MainnetZ",
+        "coingeckoId": "mainnetz",
+        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mainnetz.webp"
+      },
+      "themeColor": "#fbf8ee",
+      "blockExplorerUrls": ["https://explorer.mainnetz.io"],
+      "platform": "ethereum",
+      "rpcs": ["https://mainnet-rpc.mainnetz.io"]
+    },
+    {
       "id": "2017",
       "isTestnet": true,
       "name": "Adiri",
@@ -8278,6 +8295,20 @@
       "blockExplorerUrls": ["https://alveyscan.com"],
       "platform": "ethereum",
       "rpcs": ["https://elves-core1.alvey.io", "https://elves-core2.alvey.io"]
+    },
+    {
+      "id": "3838",
+      "name": "FAVO Mainnet",
+      "nativeTokenId": "3838:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "FAVO",
+        "name": "FAVO"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://www.favoscan.com"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.favoscan.com"]
     },
     {
       "id": "3864",
@@ -11258,11 +11289,11 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "rpcs": [
+        "https://rpc.swiftnodes.io/rpc/evmos",
         "https://jsonrpc-evmos.goldenratiostaking.net",
         "https://json-rpc.evmos.blockhunters.org",
         "https://evmos-json.qubelabs.io",
-        "https://evmosevm.rpc.stakin-nodes.com",
-        "https://alphab.ai/rpc/eth/evmos"
+        "https://evmosevm.rpc.stakin-nodes.com"
       ]
     },
     {
@@ -11452,7 +11483,11 @@
       "themeColor": "#686e6e",
       "blockExplorerUrls": ["https://plasmascan.to"],
       "platform": "ethereum",
-      "rpcs": ["https://plasma.api.onfinality.io/public", "https://rpc.plasma.to"]
+      "rpcs": [
+        "https://plasma.api.onfinality.io/public",
+        "https://rpc.swiftnodes.io/rpc/plasma",
+        "https://rpc.plasma.to"
+      ]
     },
     {
       "id": "9746",
@@ -13050,10 +13085,10 @@
       "blockExplorerUrls": ["https://www.1moneynetwork.com/explorer"],
       "platform": "ethereum",
       "rpcs": [
+        "https://rpc3.mainnet.1money.network",
         "https://rpc.mainnet.1money.network",
         "https://rpc1.mainnet.1money.network",
-        "https://rpc2.mainnet.1money.network",
-        "https://rpc3.mainnet.1money.network"
+        "https://rpc2.mainnet.1money.network"
       ]
     },
     {
@@ -21751,7 +21786,7 @@
       "latestMetadataQrUrl": "https://metadata.novasama.io/qr/astar_metadata_latest.apng",
       "prefix": 5,
       "oldPrefix": 5,
-      "rpcs": ["wss://rpc.astar.network", "wss://astar.api.onfinality.io/public-ws", "wss://astar-rpc.n.dwellir.com"],
+      "rpcs": ["wss://rpc.astar.network", "wss://astar-rpc.n.dwellir.com"],
       "hasCheckMetadataHash": true,
       "topology": {
         "type": "parachain",
@@ -21969,7 +22004,7 @@
       "specVersion": 51,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://avail-turing.api.onfinality.io/public-ws", "wss://turing-testnet.avail-rpc.com"],
+      "rpcs": ["wss://turing-testnet.avail-rpc.com"],
       "registryTypes": {
         "AppId": "Compact<u32>",
         "DataLookupItem": {
@@ -114584,6 +114619,18 @@
       "isDefault": true
     },
     {
+      "id": "2016:evm-native",
+      "platform": "ethereum",
+      "networkId": "2016",
+      "type": "evm-native",
+      "symbol": "NetZ",
+      "decimals": 18,
+      "name": "MainnetZ",
+      "coingeckoId": "mainnetz",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mainnetz.webp",
+      "isDefault": true
+    },
+    {
       "id": "2017:evm-native",
       "platform": "ethereum",
       "networkId": "2017",
@@ -128208,6 +128255,16 @@
       "decimals": 18,
       "name": "Zeniq",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zeniq.webp",
+      "isDefault": true
+    },
+    {
+      "id": "3838:evm-native",
+      "platform": "ethereum",
+      "networkId": "3838",
+      "type": "evm-native",
+      "symbol": "FAVO",
+      "decimals": 18,
+      "name": "FAVO",
       "isDefault": true
     },
     {
