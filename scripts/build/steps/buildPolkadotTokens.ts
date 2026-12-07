@@ -22,8 +22,14 @@ export const buildPolkadotTokens = async () => {
   const dotTokens: Token[] = dotNetworks
     .flatMap((network) => dotTokensCache.filter((t) => t.networkId === network.id))
     .map((token) =>
-      // gamma credits are named γSN<netuid>, whatever symbol the balances library gives them
-      token.type === 'substrate-gamma' ? { ...token, symbol: `γSN${token.netuid}` } : token,
+      // gamma credits are γSN<netuid>, "SN<netuid> <subnet> Credits", whatever the balances library names them
+      token.type === 'substrate-gamma'
+        ? {
+            ...token,
+            symbol: `γSN${token.netuid}`,
+            name: [`SN${token.netuid}`, token.subnetName, 'Credits'].filter(Boolean).join(' '),
+          }
+        : token,
     )
     .map((token) => {
       const networkConfig = dotNetworksConfig.find((n) => n.id === token.networkId)
