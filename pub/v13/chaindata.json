@@ -949,9 +949,9 @@
       "rpcs": [
         "https://bsc-testnet-rpc.publicnode.com",
         "https://api.zan.top/bsc-testnet",
+        "https://bnb-testnet.api.onfinality.io/public",
         "https://data-seed-prebsc-1-s1.bnbchain.org:8545",
-        "https://data-seed-prebsc-2-s1.bnbchain.org:8545",
-        "https://data-seed-prebsc-1-s2.bnbchain.org:8545"
+        "https://data-seed-prebsc-2-s1.bnbchain.org:8545"
       ],
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
@@ -1268,10 +1268,10 @@
       "blockExplorerUrls": ["https://explorer.d-bis.org"],
       "platform": "ethereum",
       "rpcs": [
+        "https://rpc.defi-oracle.io",
         "https://rpc-http-pub.d-bis.org",
         "https://rpc.d-bis.org",
-        "https://rpc2.d-bis.org",
-        "https://rpc.defi-oracle.io"
+        "https://rpc2.d-bis.org"
       ]
     },
     {
@@ -1308,8 +1308,8 @@
         "https://infra.originstake.com/monad/evm",
         "https://monad-rpc.huginn.tech",
         "https://gm.monad.at.htw.tech",
-        "https://monad-mainnet-rpc.spidernode.net",
-        "https://rpc.monad.xyz"
+        "https://rpc.monad.xyz",
+        "https://rpc2.monad.xyz"
       ],
       "contracts": {
         "Erc20Aggregator": "0x951d5f07Afc1704CeAc760Fa632801674469845f"
@@ -22626,6 +22626,20 @@
       "blockExplorerUrls": ["https://explorer-testnet.6dochain.com"],
       "platform": "ethereum",
       "rpcs": ["https://rpc-testnet.6dochain.com"]
+    },
+    {
+      "id": "27272727",
+      "name": "Pecu Novus Mainnet",
+      "nativeTokenId": "27272727:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "PECU",
+        "name": "Pecu Novus"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://www.pecuscan.com"],
+      "platform": "ethereum",
+      "rpcs": ["https://mainnet.pecunovus.net"]
     },
     {
       "id": "38391207",
@@ -152716,6 +152730,16 @@
       "symbol": "DA",
       "decimals": 18,
       "name": "DA",
+      "isDefault": true
+    },
+    {
+      "id": "27272727:evm-native",
+      "platform": "ethereum",
+      "networkId": "27272727",
+      "type": "evm-native",
+      "symbol": "PECU",
+      "decimals": 18,
+      "name": "Pecu Novus",
       "isDefault": true
     },
     {
