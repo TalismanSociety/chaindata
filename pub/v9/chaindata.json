@@ -4481,8 +4481,8 @@
       "platform": "ethereum",
       "rpcs": [
         "https://dymension.api.onfinality.io/public",
-        "https://jsonrpc.dymension.nodestake.org",
-        "https://rollapp.jrpc.cumulo.com.es"
+        "https://rollapp.jrpc.cumulo.com.es",
+        "https://jsonrpc.dymension.nodestake.org"
       ]
     },
     {
@@ -5552,6 +5552,21 @@
       "blockExplorerUrls": ["https://pharosscan.xyz"],
       "platform": "ethereum",
       "rpcs": ["https://infra.originstake.com/pharos/evm", "https://rpc.pharos.xyz"]
+    },
+    {
+      "id": "1688",
+      "name": "LUDAN Mainnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ludan.webp",
+      "nativeTokenId": "1688:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "LUDAN",
+        "name": "LUDAN"
+      },
+      "themeColor": "#f8bd34",
+      "blockExplorerUrls": [],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.ludan.org"]
     },
     {
       "id": "1689",
@@ -23605,7 +23620,11 @@
       "specVersion": 13,
       "account": "*25519",
       "prefix": 280,
-      "rpcs": ["wss://polkadot-archive-rpcnode.staginglab.info", "wss://rakson-ceb-archive.xode.net"],
+      "rpcs": [
+        "wss://rakson-archive.xode.net",
+        "wss://polkadot-archive-rpcnode.staginglab.info",
+        "wss://rakson-ceb-archive.xode.net"
+      ],
       "topology": {
         "type": "parachain",
         "relayId": "polkadot",
@@ -109491,6 +109510,17 @@
       "decimals": 18,
       "name": "Sepolia Ether",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
+      "isDefault": true
+    },
+    {
+      "id": "1688:evm-native",
+      "platform": "ethereum",
+      "networkId": "1688",
+      "type": "evm-native",
+      "symbol": "LUDAN",
+      "decimals": 18,
+      "name": "LUDAN",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ludan.webp",
       "isDefault": true
     },
     {

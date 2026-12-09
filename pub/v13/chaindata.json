@@ -4819,8 +4819,8 @@
       "platform": "ethereum",
       "rpcs": [
         "https://dymension.api.onfinality.io/public",
-        "https://jsonrpc.dymension.nodestake.org",
-        "https://rollapp.jrpc.cumulo.com.es"
+        "https://rollapp.jrpc.cumulo.com.es",
+        "https://jsonrpc.dymension.nodestake.org"
       ]
     },
     {
@@ -6078,6 +6078,21 @@
       "blockExplorerUrls": ["https://pharosscan.xyz"],
       "platform": "ethereum",
       "rpcs": ["https://infra.originstake.com/pharos/evm", "https://rpc.pharos.xyz"]
+    },
+    {
+      "id": "1688",
+      "name": "LUDAN Mainnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ludan.webp",
+      "nativeTokenId": "1688:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "LUDAN",
+        "name": "LUDAN"
+      },
+      "themeColor": "#f8bd34",
+      "blockExplorerUrls": [],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.ludan.org"]
     },
     {
       "id": "1689",
@@ -7342,20 +7357,6 @@
       "blockExplorerUrls": ["https://explorer.mfx.network"],
       "platform": "ethereum",
       "rpcs": ["https://rpc.mfx.network/rpc"]
-    },
-    {
-      "id": "2100",
-      "name": "Ecoball Mainnet",
-      "nativeTokenId": "2100:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ECO",
-        "name": "Ecoball Coin"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://scan.ecoball.org"],
-      "platform": "ethereum",
-      "rpcs": ["https://api.ecoball.org/ecoball"]
     },
     {
       "id": "2105",
@@ -27135,7 +27136,11 @@
       "specVersion": 14,
       "account": "*25519",
       "prefix": 280,
-      "rpcs": ["wss://polkadot-archive-rpcnode.staginglab.info", "wss://rakson-ceb-archive.xode.net"],
+      "rpcs": [
+        "wss://rakson-archive.xode.net",
+        "wss://polkadot-archive-rpcnode.staginglab.info",
+        "wss://rakson-ceb-archive.xode.net"
+      ],
       "topology": {
         "type": "parachain",
         "relayId": "polkadot",
@@ -134585,6 +134590,17 @@
       "isDefault": true
     },
     {
+      "id": "1688:evm-native",
+      "platform": "ethereum",
+      "networkId": "1688",
+      "type": "evm-native",
+      "symbol": "LUDAN",
+      "decimals": 18,
+      "name": "LUDAN",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ludan.webp",
+      "isDefault": true
+    },
+    {
       "id": "16888:evm-native",
       "platform": "ethereum",
       "networkId": "16888",
@@ -147096,16 +147112,6 @@
       "name": "Bitnet",
       "coingeckoId": "bitnet",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/bitnet.webp",
-      "isDefault": true
-    },
-    {
-      "id": "2100:evm-native",
-      "platform": "ethereum",
-      "networkId": "2100",
-      "type": "evm-native",
-      "symbol": "ECO",
-      "decimals": 18,
-      "name": "Ecoball Coin",
       "isDefault": true
     },
     {
