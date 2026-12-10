@@ -3780,8 +3780,7 @@
 - id: heima-testnet
   isTestnet: true
   name: Heima Testnet
-  rpcs:
-    - wss://rpc.paseo-parachain.heima.network
+  rpcs: []
 - id: logion-testnet
   isTestnet: true
   name: Logion Testnet
@@ -3837,10 +3836,7 @@
   name: Opal
   blockExplorerUrls:
     - https://opal.subscan.io/
-  rpcs:
-    - wss://ws-opal.unique.network
-    - wss://us-ws-opal.unique.network
-    - wss://eu-ws-opal.unique.network
+  rpcs: []
 - id: opportunity-testnet
   isTestnet: true
   name: Opportunity
@@ -4007,7 +4003,7 @@
   name: Rex
   rpcs:
     - wss://public-rpc.testnet.energywebx.com/
-  relay: rococo-testnet
+  relay: paseo-testnet
 - id: rococo-genshiro-testnet
   isTestnet: true
   name: Genshiro Testnet
@@ -4160,7 +4156,9 @@
   name: Shibuya
   blockExplorerUrls:
     - https://shibuya.subscan.io/
-  rpcs: []
+  rpcs:
+    - wss://rpc.shibuya.astar.network
+  relay: paseo-testnet
 - id: skyekiwi-testnet
   isTestnet: true
   name: SkyeKiwi
@@ -4409,6 +4407,38 @@
     - wss://people-paseo.gatotech.network
     - wss://rpc.interweb-it.com/people-paseo
   relay: paseo-testnet
+- id: paseo-asset-hub-next
+  name: Paseo Asset Hub Next
+  isTestnet: true
+  rpcs:
+    - wss://paseo-asset-hub-next-rpc.polkadot.io
+  relay: paseo-testnet
+- id: paseo-bulletin-next
+  name: Paseo Bulletin Next
+  isTestnet: true
+  rpcs:
+    - wss://paseo-bulletin-next-rpc.polkadot.io
+  relay: paseo-testnet
+- id: paseo-people-next
+  name: Paseo People Next
+  isTestnet: true
+  rpcs:
+    - wss://paseo-people-next-system-rpc.polkadot.io
+  relay: paseo-testnet
+- id: paseo-hyperbridge
+  name: Hyperbridge (Gargantua)
+  isTestnet: true
+  rpcs:
+    - wss://gargantua.rpc.polytope.technology
+  relay: paseo-testnet
+- id: paseo-mosaic-devnet
+  name: Mosaic Chain Devnet
+  isTestnet: true
+  rpcs:
+    - wss://devnet-explorer.mosaicchain.io/MosaicNode1/chain
+    - wss://devnet-explorer.mosaicchain.io/MosaicNode2/chain
+    - wss://devnet-explorer.mosaicchain.io/MosaicNode3/chain
+  relay: paseo-testnet
 - id: paseo-aventus
   name: Aventus
   isTestnet: true
@@ -4426,14 +4456,12 @@
 - id: paseo-frequency
   name: Frequency(Paseo)
   isTestnet: true
-  rpcs:
-    - wss://0.rpc.testnet.amplica.io
+  rpcs: []
   relay: paseo-testnet
 - id: paseo-rococo-hydra-dx
   name: Hydration (Paseo)
   isTestnet: true
-  rpcs:
-    - wss://paseo-rpc.play.hydration.cloud
+  rpcs: []
   relay: paseo-testnet
 - id: paseo-muse
   name: Muse network

@@ -72,6 +72,9 @@ export const fetchDotNetworksMetadataExtracts = async () => {
       // balances config hash changed, miniMetadatas need to be updated
       if (metadataExtract.minimetadataVersion !== MINIMETADATA_VERSION) return true
 
+      const cachedRelayId = metadataExtract.topology.type === 'parachain' ? metadataExtract.topology.relayId : undefined
+      if (metadataExtract.topology.type !== 'relay' && cachedRelayId !== network.relay) return true
+
       return false // no changes, no need to update
     })
     .filter((network) => !DEV_CHAIN_ID || network.network.id === DEV_CHAIN_ID)
