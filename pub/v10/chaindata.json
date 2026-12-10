@@ -22663,33 +22663,6 @@
       }
     },
     {
-      "id": "heima-testnet",
-      "isTestnet": true,
-      "isDefault": false,
-      "name": "Heima Testnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/heima-testnet.svg",
-      "nativeTokenId": "heima-testnet:substrate-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "HEI",
-        "name": "HEI"
-      },
-      "themeColor": "#ffb167",
-      "blockExplorerUrls": [],
-      "genesisHash": "0x40d175caba06c99521d5cd1bea3d1495b14d28b59eef1d5ffc2688cbb7e3dd76",
-      "platform": "polkadot",
-      "chainName": "Heima-paseo",
-      "specName": "paseo-parachain",
-      "specVersion": 9260,
-      "account": "*25519",
-      "prefix": 42,
-      "rpcs": ["wss://rpc.paseo-parachain.heima.network"],
-      "hasCheckMetadataHash": true,
-      "topology": {
-        "type": "standalone"
-      }
-    },
-    {
       "id": "humanode",
       "isDefault": false,
       "name": "Humanode",
@@ -23322,32 +23295,6 @@
       }
     },
     {
-      "id": "opal-testnet",
-      "isTestnet": true,
-      "isDefault": false,
-      "name": "Opal",
-      "nativeTokenId": "opal-testnet:substrate-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "OPL",
-        "name": "OPL"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://opal.subscan.io/"],
-      "genesisHash": "0xc87870ef90a438d574b8e320f17db372c50f62beb52e479c8ff6ee5b460670b9",
-      "platform": "polkadot",
-      "chainName": "OPAL by UNIQUE",
-      "specName": "opal",
-      "specVersion": 25090091,
-      "account": "*25519",
-      "prefix": 42,
-      "rpcs": ["wss://ws-opal.unique.network", "wss://us-ws-opal.unique.network", "wss://eu-ws-opal.unique.network"],
-      "hasCheckMetadataHash": true,
-      "topology": {
-        "type": "standalone"
-      }
-    },
-    {
       "id": "paseo-asset-hub",
       "isTestnet": true,
       "isDefault": false,
@@ -23432,34 +23379,6 @@
       }
     },
     {
-      "id": "paseo-frequency",
-      "isTestnet": true,
-      "isDefault": false,
-      "name": "Frequency(Paseo)",
-      "nativeTokenId": "paseo-frequency:substrate-native",
-      "nativeCurrency": {
-        "decimals": 8,
-        "symbol": "XRQCY",
-        "name": "XRQCY"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": [],
-      "genesisHash": "0x203c6838fc78ea3660a2f298a58d859519c72a5efdc0f194abd6f0d5ce1838e0",
-      "platform": "polkadot",
-      "chainName": "Frequency Paseo",
-      "specName": "frequency-testnet",
-      "specVersion": 190,
-      "account": "*25519",
-      "prefix": 42,
-      "rpcs": ["wss://0.rpc.testnet.amplica.io"],
-      "hasCheckMetadataHash": true,
-      "topology": {
-        "type": "parachain",
-        "relayId": "paseo-testnet",
-        "paraId": 4000
-      }
-    },
-    {
       "id": "paseo-people-chain",
       "isTestnet": true,
       "isDefault": false,
@@ -23489,34 +23408,6 @@
         "type": "parachain",
         "relayId": "paseo-testnet",
         "paraId": 1004
-      }
-    },
-    {
-      "id": "paseo-rococo-hydra-dx",
-      "isTestnet": true,
-      "isDefault": false,
-      "name": "Hydration (Paseo)",
-      "nativeTokenId": "paseo-rococo-hydra-dx:substrate-native",
-      "nativeCurrency": {
-        "decimals": 12,
-        "symbol": "HDX",
-        "name": "HDX"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": [],
-      "genesisHash": "0x5f52a76d9a13fcc0c9094ba62c284f4f2f5e5f031f7e60eecaa7339f7f77c23f",
-      "platform": "polkadot",
-      "chainName": "Hydration Paseo Testnet",
-      "specName": "hydradx",
-      "specVersion": 411,
-      "account": "*25519",
-      "prefix": 0,
-      "rpcs": ["wss://paseo-rpc.play.hydration.cloud"],
-      "hasCheckMetadataHash": true,
-      "topology": {
-        "type": "parachain",
-        "relayId": "paseo-testnet",
-        "paraId": 2034
       }
     },
     {
@@ -247746,46 +247637,6 @@
       "existentialDeposit": "1000000"
     },
     {
-      "id": "heima-testnet:substrate-assets:1000",
-      "platform": "polkadot",
-      "networkId": "heima-testnet",
-      "type": "substrate-assets",
-      "symbol": "AIUSD",
-      "decimals": 18,
-      "name": "AIUSD",
-      "isDefault": true,
-      "assetId": "1000",
-      "isFrozen": false,
-      "isSufficient": true,
-      "existentialDeposit": "1"
-    },
-    {
-      "id": "heima-testnet:substrate-assets:2000",
-      "platform": "polkadot",
-      "networkId": "heima-testnet",
-      "type": "substrate-assets",
-      "symbol": "CAN",
-      "decimals": 18,
-      "name": "CAN",
-      "isDefault": true,
-      "assetId": "2000",
-      "isFrozen": false,
-      "isSufficient": true,
-      "existentialDeposit": "1"
-    },
-    {
-      "id": "heima-testnet:substrate-native",
-      "platform": "polkadot",
-      "networkId": "heima-testnet",
-      "type": "substrate-native",
-      "symbol": "HEI",
-      "decimals": 18,
-      "name": "HEI",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/heima-testnet.svg",
-      "isDefault": true,
-      "existentialDeposit": "100000000000000000"
-    },
-    {
       "id": "heima:substrate-native",
       "platform": "polkadot",
       "networkId": "heima",
@@ -251379,17 +251230,6 @@
       "existentialDeposit": "100000000000"
     },
     {
-      "id": "opal-testnet:substrate-native",
-      "platform": "polkadot",
-      "networkId": "opal-testnet",
-      "type": "substrate-native",
-      "symbol": "OPL",
-      "decimals": 18,
-      "name": "OPL",
-      "isDefault": true,
-      "existentialDeposit": "0"
-    },
-    {
       "id": "paseo-asset-hub:substrate-assets:1337",
       "platform": "polkadot",
       "networkId": "paseo-asset-hub",
@@ -251512,17 +251352,6 @@
       "existentialDeposit": "1000000000"
     },
     {
-      "id": "paseo-frequency:substrate-native",
-      "platform": "polkadot",
-      "networkId": "paseo-frequency",
-      "type": "substrate-native",
-      "symbol": "XRQCY",
-      "decimals": 8,
-      "name": "XRQCY",
-      "isDefault": true,
-      "existentialDeposit": "1000000"
-    },
-    {
       "id": "paseo-people-chain:substrate-native",
       "platform": "polkadot",
       "networkId": "paseo-people-chain",
@@ -251532,1214 +251361,6 @@
       "name": "PAS",
       "isDefault": true,
       "existentialDeposit": "1000000000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:0",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "HDX",
-      "decimals": 12,
-      "name": "Hydration",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/hdx.svg",
-      "isDefault": true,
-      "onChainId": 0,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "1000000000000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "H2O",
-      "decimals": 12,
-      "name": "H2O",
-      "isDefault": true,
-      "onChainId": 1,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "400000000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:10",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "USDT",
-      "decimals": 6,
-      "name": "Tether",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdt.svg",
-      "isDefault": true,
-      "onChainId": 10,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "10000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000081",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "PEN",
-      "decimals": 12,
-      "name": "Pendulum",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/pen.svg",
-      "isDefault": true,
-      "onChainId": 1000081,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "153256704981"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000085",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "WUD",
-      "decimals": 10,
-      "name": "Gavun Wud",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/wud.webp",
-      "isDefault": true,
-      "onChainId": 1000085,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "200000000000000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000099",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "ACA",
-      "decimals": 12,
-      "name": "Acala",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/aca.svg",
-      "isDefault": true,
-      "onChainId": 1000099,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "90744101633"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000100",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "LDOT",
-      "decimals": 10,
-      "name": "Liquid DOT",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/ldot.svg",
-      "isDefault": true,
-      "onChainId": 1000100,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "100200401"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000189",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "WETH",
-      "decimals": 18,
-      "name": "Wrapped Ethereum",
-      "isDefault": true,
-      "onChainId": 1000189,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "6009615384615"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000190",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "WBTC",
-      "decimals": 8,
-      "name": "Wrapped Bitcoin",
-      "isDefault": true,
-      "onChainId": 1000190,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "23"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000198",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "XLM.s",
-      "decimals": 12,
-      "name": "Stellar Lumen",
-      "isDefault": true,
-      "onChainId": 1000198,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "19500780031"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000624",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "AAVE",
-      "decimals": 18,
-      "name": "AAVE",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/aave.svg",
-      "isDefault": true,
-      "onChainId": 1000624,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "59084194977843"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000625",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "sUSDe",
-      "decimals": 18,
-      "name": "Ethena Staked USDe",
-      "isDefault": true,
-      "onChainId": 1000625,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "8928571428571430"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000626",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "sUSDS",
-      "decimals": 18,
-      "name": "Savings USDS",
-      "isDefault": true,
-      "onChainId": 1000626,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "9910802775024780"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000745",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "sUSDS",
-      "decimals": 18,
-      "name": "sUSDS (Moonbeam Wormhole)",
-      "isDefault": true,
-      "onChainId": 1000745,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "9910802775024780"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000746",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "EURC.s",
-      "decimals": 12,
-      "name": "Stellar Circle EURC",
-      "isDefault": true,
-      "onChainId": 1000746,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "9523809524"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000752",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "SOL",
-      "decimals": 9,
-      "name": "Solana (Moonbeam Wormhole)",
-      "isDefault": true,
-      "onChainId": 1000752,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "46339"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000753",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "SUI",
-      "decimals": 9,
-      "name": "SUI (Moonbeam Wormhole)",
-      "isDefault": true,
-      "onChainId": 1000753,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "2652520"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000765",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "tBTC",
-      "decimals": 18,
-      "name": "Threshold BTC",
-      "isDefault": true,
-      "onChainId": 1000765,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "106803374987"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000766",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "USDC",
-      "decimals": 6,
-      "name": "USDC (Ethereum native)",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdc.svg",
-      "isDefault": true,
-      "onChainId": 1000766,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "10000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000767",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "USDT",
-      "decimals": 6,
-      "name": "Tether (Ethereum native)",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdt.svg",
-      "isDefault": true,
-      "onChainId": 1000767,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "10000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000771",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "KSM",
-      "decimals": 12,
-      "name": "Kusama",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/ksm.svg",
-      "isDefault": true,
-      "onChainId": 1000771,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "313283208"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000794",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "LINK",
-      "decimals": 18,
-      "name": "Chainlink",
-      "isDefault": true,
-      "onChainId": 1000794,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "436681222707424"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000795",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "SKY",
-      "decimals": 18,
-      "name": "SKY",
-      "isDefault": true,
-      "onChainId": 1000795,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "211685012701101000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000796",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "LDO",
-      "decimals": 18,
-      "name": "Lido",
-      "isDefault": true,
-      "onChainId": 1000796,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "5102040816326530"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000809",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "wstETH",
-      "decimals": 18,
-      "name": "Wrapped staked ETH",
-      "isDefault": true,
-      "onChainId": 1000809,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "3244646333550"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1000851",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "LBTC",
-      "decimals": 8,
-      "name": "Lombard Staked BTC",
-      "isDefault": true,
-      "onChainId": 1000851,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "11"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1001",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "aDOT",
-      "decimals": 10,
-      "name": "aDOT",
-      "isDefault": true,
-      "onChainId": 1001,
-      "assetType": "Erc20",
-      "isSufficient": true,
-      "existentialDeposit": "54125333"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1001165",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "EURC",
-      "decimals": 6,
-      "name": "EURC",
-      "isDefault": true,
-      "onChainId": 1001165,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "10000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1002",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "aUSDT",
-      "decimals": 6,
-      "name": "aUSDT",
-      "isDefault": true,
-      "onChainId": 1002,
-      "assetType": "Erc20",
-      "isSufficient": true,
-      "existentialDeposit": "22409"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1003",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "aUSDC",
-      "decimals": 6,
-      "name": "aUSDC",
-      "isDefault": true,
-      "onChainId": 1003,
-      "assetType": "Erc20",
-      "isSufficient": true,
-      "existentialDeposit": "22409"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1004",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "aWBTC",
-      "decimals": 8,
-      "name": "aWBTC",
-      "isDefault": true,
-      "onChainId": 1004,
-      "assetType": "Erc20",
-      "isSufficient": true,
-      "existentialDeposit": "40"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1005",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "avDOT",
-      "decimals": 10,
-      "name": "avDOT",
-      "isDefault": true,
-      "onChainId": 1005,
-      "assetType": "Erc20",
-      "isSufficient": true,
-      "existentialDeposit": "36627790"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1006",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "atBTC",
-      "decimals": 18,
-      "name": "atBTC",
-      "isDefault": true,
-      "onChainId": 1006,
-      "assetType": "Erc20",
-      "isSufficient": true,
-      "existentialDeposit": "208779411374"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1007",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "aETH",
-      "decimals": 18,
-      "name": "aETH",
-      "isDefault": true,
-      "onChainId": 1007,
-      "assetType": "Erc20",
-      "isSufficient": true,
-      "existentialDeposit": "8202803876747"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1008",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "a3-Pool",
-      "decimals": 18,
-      "name": "a3-Pool",
-      "isDefault": true,
-      "onChainId": 1008,
-      "assetType": "Erc20",
-      "isSufficient": true,
-      "existentialDeposit": "33000000000000000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:11",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "iBTC",
-      "decimals": 8,
-      "name": "interBTC",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/ibtc.svg",
-      "isDefault": true,
-      "onChainId": 11,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "36"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1110",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "HUSDC",
-      "decimals": 18,
-      "name": "Hydrated USDC",
-      "isDefault": true,
-      "onChainId": 1110,
-      "assetType": "Erc20",
-      "isSufficient": true,
-      "existentialDeposit": "33000000000000000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1111",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "HUSDT",
-      "decimals": 18,
-      "name": "Hydrated Tether",
-      "isDefault": true,
-      "onChainId": 1111,
-      "assetType": "Erc20",
-      "isSufficient": true,
-      "existentialDeposit": "33000000000000000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1112",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "HUSDS",
-      "decimals": 18,
-      "name": "Hydrated USDS",
-      "isDefault": true,
-      "onChainId": 1112,
-      "assetType": "Erc20",
-      "isSufficient": true,
-      "existentialDeposit": "33000000000000000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:1113",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "HUSDe",
-      "decimals": 18,
-      "name": "Hydrated USDe",
-      "isDefault": true,
-      "onChainId": 1113,
-      "assetType": "Erc20",
-      "isSufficient": true,
-      "existentialDeposit": "33000000000000000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:12",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "ZTG",
-      "decimals": 10,
-      "name": "Zeitgeist",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/ztg.svg",
-      "isDefault": true,
-      "onChainId": 12,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "1204151916"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:13",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "CFG",
-      "decimals": 18,
-      "name": "Centrifuge [OLD]",
-      "isDefault": true,
-      "onChainId": 13,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "32467532467532500"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:14",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "BNC",
-      "decimals": 12,
-      "name": "Bifrost Native Coin",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/bnc.svg",
-      "isDefault": true,
-      "onChainId": 14,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "68795189840"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:15",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "vDOT",
-      "decimals": 10,
-      "name": "Bifrost Voucher DOT",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/vdot.svg",
-      "isDefault": true,
-      "onChainId": 15,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "18761726"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:16",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "GLMR",
-      "decimals": 18,
-      "name": "Glimmer",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/glmr.svg",
-      "isDefault": true,
-      "onChainId": 16,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "34854864344868000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:17",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "INTR",
-      "decimals": 10,
-      "name": "Interlay",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/intr.svg",
-      "isDefault": true,
-      "onChainId": 17,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "6164274209"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:18",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "DAI",
-      "decimals": 18,
-      "name": "DAI (Moonbeam Wormhole)",
-      "isDefault": true,
-      "onChainId": 18,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "10000000000000000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:19",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "WBTC",
-      "decimals": 8,
-      "name": "Wrapped BTC (Moonbeam Wormhole)",
-      "isDefault": true,
-      "onChainId": 19,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "34"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:2",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "DAI",
-      "decimals": 18,
-      "name": "DAI (Acala Wormhole)",
-      "isDefault": true,
-      "onChainId": 2,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "10000000000000000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:20",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "WETH",
-      "decimals": 18,
-      "name": "Wrapped ETH (Moonbeam Wormhole)",
-      "isDefault": true,
-      "onChainId": 20,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "5390835579515"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:21",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "USDC",
-      "decimals": 6,
-      "name": "USDC (Moonbeam Wormhole)",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdc.svg",
-      "isDefault": true,
-      "onChainId": 21,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "10000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:22",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "USDC",
-      "decimals": 6,
-      "name": "USDC",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdc.svg",
-      "isDefault": true,
-      "onChainId": 22,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "10000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:222",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "HOLLAR",
-      "decimals": 18,
-      "name": "Hydrated Dollar",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/hollar.svg",
-      "isDefault": true,
-      "onChainId": 222,
-      "assetType": "Erc20",
-      "isSufficient": true,
-      "existentialDeposit": "0"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:23",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "USDT",
-      "decimals": 6,
-      "name": "Tether (Moonbeam Wormhole)",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdt.svg",
-      "isDefault": true,
-      "onChainId": 23,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "10000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:24",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "SUB",
-      "decimals": 10,
-      "name": "Subsocial",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/sub.svg",
-      "isDefault": true,
-      "onChainId": 24,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "20000000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:25",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "UNQ",
-      "decimals": 18,
-      "name": "Unique network",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/unq.svg",
-      "isDefault": true,
-      "onChainId": 25,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "1224384348939740000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:252525",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "EWT",
-      "decimals": 18,
-      "name": "Energy Web X",
-      "isDefault": true,
-      "onChainId": 252525,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "3244646333550"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:26",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "NODL",
-      "decimals": 11,
-      "name": "Nodle",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/nodl.svg",
-      "isDefault": true,
-      "onChainId": 26,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "109890109890"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:27",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "CRU",
-      "decimals": 12,
-      "name": "Crust",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/cru.svg",
-      "isDefault": true,
-      "onChainId": 27,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "7874015748"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:28",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "KILT",
-      "decimals": 15,
-      "name": "KILT",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/kilt.svg",
-      "isDefault": true,
-      "onChainId": 28,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "21358393848783"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:29",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "PLMC",
-      "decimals": 10,
-      "name": "Polimec",
-      "isDefault": true,
-      "onChainId": 29,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "205888408"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:3",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "WBTC",
-      "decimals": 8,
-      "name": "Wrapped BTC (Acala Wormhole)",
-      "isDefault": true,
-      "onChainId": 3,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "44"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:30",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "MYTH",
-      "decimals": 18,
-      "name": "Mythos",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/myth.svg",
-      "isDefault": true,
-      "onChainId": 30,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "21367521367521400"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:31",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "RING",
-      "decimals": 18,
-      "name": "Darwinia Network RING",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/ring.svg",
-      "isDefault": true,
-      "onChainId": 31,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "1000000000000000000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:32",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "AJUN",
-      "decimals": 12,
-      "name": "Ajuna Network",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/ajun.svg",
-      "isDefault": true,
-      "onChainId": 32,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "100786131828"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:33",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "vASTR",
-      "decimals": 18,
-      "name": "Voucher ASTR",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/vastr.svg",
-      "isDefault": true,
-      "onChainId": 33,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "133689839572193000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:3370",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "LAOS",
-      "decimals": 18,
-      "name": "LAOS Network",
-      "isDefault": true,
-      "onChainId": 3370,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "1"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:34",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "ETH",
-      "decimals": 18,
-      "name": "Ethereum",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-      "isDefault": true,
-      "onChainId": 34,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "5373455131650"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:35",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "TRAC",
-      "decimals": 18,
-      "name": "OriginTrail",
-      "isDefault": true,
-      "onChainId": 35,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "27777777777777800"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:36",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "NEURO",
-      "decimals": 12,
-      "name": "Neuroweb",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/neuro.svg",
-      "isDefault": true,
-      "onChainId": 36,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "588235294118"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:37",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "SQD",
-      "decimals": 18,
-      "name": "SQD",
-      "isDefault": true,
-      "onChainId": 37,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "61012812690665100"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:38",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "ENA",
-      "decimals": 18,
-      "name": "Ethena",
-      "isDefault": true,
-      "onChainId": 38,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "17337031900138700"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:39",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "PAXG",
-      "decimals": 18,
-      "name": "PAX Gold",
-      "isDefault": true,
-      "onChainId": 39,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "2374169040836"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:4",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "WETH",
-      "decimals": 18,
-      "name": "Wrapped ETH (Acala Wormhole)",
-      "isDefault": true,
-      "onChainId": 4,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "5000000000000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:40",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "jitoSOL",
-      "decimals": 9,
-      "name": "Jito Staked SOL",
-      "isDefault": true,
-      "onChainId": 40,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "2651"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:41",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "CFG",
-      "decimals": 18,
-      "name": "Centrifuge",
-      "isDefault": true,
-      "onChainId": 41,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "36297640653357500"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:420",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "GETH",
-      "decimals": 18,
-      "name": "GIGAETH",
-      "isDefault": true,
-      "onChainId": 420,
-      "assetType": "Erc20",
-      "isSufficient": true,
-      "existentialDeposit": "8202803876747"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:5",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "DOT",
-      "decimals": 10,
-      "name": "Polkadot",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dot.svg",
-      "isDefault": true,
-      "onChainId": 5,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "17540000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:6",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "APE",
-      "decimals": 18,
-      "name": "ApeCoin (Acala Wormhole)",
-      "isDefault": true,
-      "onChainId": 6,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "2518891687657430"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:69",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "GDOT",
-      "decimals": 18,
-      "name": "GIGADOT",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/gdot.svg",
-      "isDefault": true,
-      "onChainId": 69,
-      "assetType": "Erc20",
-      "isSufficient": true,
-      "existentialDeposit": "5290724013368937"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:7",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "USDC",
-      "decimals": 6,
-      "name": "USD Coin (Acala Wormhole)",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdc.svg",
-      "isDefault": true,
-      "onChainId": 7,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "10000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:8",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "PHA",
-      "decimals": 12,
-      "name": "Phala",
-      "isDefault": true,
-      "onChainId": 8,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "54945054945"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-hydration:9",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-hydration",
-      "symbol": "ASTR",
-      "decimals": 18,
-      "name": "Astar",
-      "isDefault": true,
-      "onChainId": 9,
-      "assetType": "Token",
-      "isSufficient": true,
-      "existentialDeposit": "147058823529412000"
-    },
-    {
-      "id": "paseo-rococo-hydra-dx:substrate-native",
-      "platform": "polkadot",
-      "networkId": "paseo-rococo-hydra-dx",
-      "type": "substrate-native",
-      "symbol": "HDX",
-      "decimals": 12,
-      "name": "HDX",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/hdx.svg",
-      "isDefault": true,
-      "existentialDeposit": "1000000000000"
     },
     {
       "id": "paseo-testnet:substrate-native",
@@ -323819,15 +322440,6 @@
       "extra": null
     },
     {
-      "id": "13b59b7e08914d57f9663d3c0c77be0d",
-      "source": "substrate-hydration",
-      "chainId": "paseo-rococo-hydra-dx",
-      "specVersion": 411,
-      "version": "v9",
-      "data": "0x6d6574610f48000c1c73705f636f72651863727970746f2c4163636f756e7449643332000004000401205b75383b2033325d0000040000032000000008000800000503000c00000208001000000505001400000507001800000500001c04184f7074696f6e04045401140108104e6f6e6500000010536f6d6504001400000100002004184f7074696f6e04045401240108104e6f6e6500000010536f6d650400240000010000240c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401080453000004000c01185665633c543e0000280c5470616c6c65745f61737365745f72656769737472791474797065732441737365745479706500011814546f6b656e0000000c58594b00010028537461626c655377617000020010426f6e640003002045787465726e616c000400144572633230000500002c04184f7074696f6e04045401080108104e6f6e6500000010536f6d650400080000010000300c5470616c6c65745f61737365745f726567697374727914747970657330417373657444657461696c73042c537472696e674c696d697400001c01106e616d652001644f7074696f6e3c4e616d653c537472696e674c696d69743e3e00012861737365745f7479706528012441737365745479706500014c6578697374656e7469616c5f6465706f73697414011c42616c616e636500011873796d626f6c20016c4f7074696f6e3c53796d626f6c3c537472696e674c696d69743e3e000120646563696d616c732c01284f7074696f6e3c75383e00013878636d5f726174655f6c696d69741c013c4f7074696f6e3c42616c616e63653e00013469735f73756666696369656e74180110626f6f6c0000340000040800100038082c6f726d6c5f746f6b656e732c4163636f756e7444617461041c42616c616e63650114000c01106672656514011c42616c616e6365000120726573657276656414011c42616c616e636500011866726f7a656e14011c42616c616e636500003c088470616c6c65745f63757272656e636965735f7270635f72756e74696d655f6170692c4163636f756e7444617461041c42616c616e63650114000c01106672656514011c42616c616e6365000120726573657276656414011c42616c616e636500011866726f7a656e14011c42616c616e636500004000000244004400000408103c000834417373657452656769737472790134417373657452656769737472790418417373657473000104021030040004542044657461696c73206f6620616e2061737365742e00000000330018546f6b656e730118546f6b656e7304204163636f756e747301010802053438c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000018b8205468652062616c616e6365206f66206120746f6b656e207479706520756e64657220616e206163636f756e742e00fc204e4f54453a2049662074686520746f74616c2069732065766572207a65726f2c206465637265617365206163636f756e7420726566206163636f756e742e001901204e4f54453a2054686973206973206f6e6c79207573656420696e20746865206361736520746861742074686973206d6f64756c65206973207573656420746f2073746f7265282062616c616e6365732e000000004d00040000000000b90e043443757272656e6369657341706904206163636f756e7473040c77686f0040000000000000",
-      "extra": null
-    },
-    {
       "id": "148c7531cb105c529ae6b84bfe3ff437",
       "source": "substrate-psp22",
       "chainId": "vflow",
@@ -324017,15 +322629,6 @@
       "extra": null
     },
     {
-      "id": "19def6e8a1f242d88858309021f42fbc",
-      "source": "substrate-hydration",
-      "chainId": "heima-testnet",
-      "specVersion": 9260,
-      "version": "v9",
-      "data": null,
-      "extra": null
-    },
-    {
       "id": "1a83f0f9078ece20bd0c15d34477c78c",
       "source": "substrate-dtao",
       "chainId": "manta",
@@ -324048,15 +322651,6 @@
       "source": "substrate-psp22",
       "chainId": "westend-people-testnet",
       "specVersion": 1022004,
-      "version": "v9",
-      "data": null,
-      "extra": null
-    },
-    {
-      "id": "1bcd442915d62699dcd9261c8a56d094",
-      "source": "substrate-hydration",
-      "chainId": "paseo-frequency",
-      "specVersion": 190,
       "version": "v9",
       "data": null,
       "extra": null
@@ -324295,27 +322889,6 @@
       "extra": null
     },
     {
-      "id": "25dd195efb902559a6529824a02abf35",
-      "source": "substrate-assets",
-      "chainId": "paseo-frequency",
-      "specVersion": 190,
-      "version": "v9",
-      "data": null,
-      "extra": null
-    },
-    {
-      "id": "261b162365ea61a9e572e73432162125",
-      "source": "substrate-native",
-      "chainId": "heima-testnet",
-      "specVersion": 9260,
-      "version": "v9",
-      "data": "0x6d6574610f90000c1c73705f636f72651863727970746f2c4163636f756e7449643332000004000401205b75383b2033325d0000040000032000000008000800000503000c08306672616d655f73797374656d2c4163636f756e74496e666f08144e6f6e636501102c4163636f756e74446174610114001401146e6f6e63651001144e6f6e6365000124636f6e73756d657273100120526566436f756e7400012470726f766964657273100120526566436f756e7400012c73756666696369656e7473100120526566436f756e740001106461746114012c4163636f756e74446174610000100000050500140c3c70616c6c65745f62616c616e6365731474797065732c4163636f756e7444617461041c42616c616e63650118001001106672656518011c42616c616e6365000120726573657276656418011c42616c616e636500011866726f7a656e18011c42616c616e6365000114666c6167731c01284578747261466c61677300001800000507001c0c3c70616c6c65745f62616c616e636573147479706573284578747261466c61677300000400180110753132380000200000040000240000050400280000030800000008002c040c436f7704045401300004003000000030000005020034082873705f76657273696f6e3852756e74696d6556657273696f6e0000200124737065635f6e616d652c0144436f773c277374617469632c207374723e000124696d706c5f6e616d652c0144436f773c277374617469632c207374723e000144617574686f72696e675f76657273696f6e10010c753332000130737065635f76657273696f6e10010c753332000130696d706c5f76657273696f6e10010c7533320001106170697338011c4170697356656300014c7472616e73616374696f6e5f76657273696f6e10010c75333200013873797374656d5f76657273696f6e0801087538000038040c436f77040454013c0004003c0000003c00000240004000000408281000440c4c626f756e6465645f636f6c6c656374696f6e73407765616b5f626f756e6465645f766563385765616b426f756e64656456656308045401480453000004005001185665633c543e0000480c3c70616c6c65745f62616c616e6365731474797065732c42616c616e63654c6f636b041c42616c616e63650118000c010869642801384c6f636b4964656e746966696572000118616d6f756e7418011c42616c616e636500011c726561736f6e734c011c526561736f6e7300004c0c3c70616c6c65745f62616c616e6365731474797065731c526561736f6e7300010c0c466565000000104d6973630001000c416c6c00020000500000024800540c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401580453000004005c01185665633c543e0000580c3c70616c6c65745f62616c616e6365731474797065732c52657365727665446174610844526573657276654964656e74696669657201281c42616c616e63650118000801086964280144526573657276654964656e746966696572000118616d6f756e7418011c42616c616e636500005c0000025800600c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401640453000004008001185665633c543e00006414346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e740808496401681c42616c616e636501180008010869646801084964000118616d6f756e7418011c42616c616e63650000680834706173656f5f72756e74696d654452756e74696d65486f6c64526561736f6e00011420507265696d61676504006c016c70616c6c65745f707265696d6167653a3a486f6c64526561736f6e0006001c436f756e63696c04007001ec70616c6c65745f636f6c6c6563746976653a3a486f6c64526561736f6e3c70616c6c65745f636f6c6c6563746976653a3a496e7374616e6365313e00160048546563686e6963616c436f6d6d697474656504007401ec70616c6c65745f636f6c6c6563746976653a3a486f6c64526561736f6e3c70616c6c65745f636f6c6c6563746976653a3a496e7374616e6365323e00180048446576656c6f706572436f6d6d697474656504007801ec70616c6c65745f636f6c6c6563746976653a3a486f6c64526561736f6e3c70616c6c65745f636f6c6c6563746976653a3a496e7374616e6365333e004900485374617465547269654d6967726174696f6e04007c019c70616c6c65745f73746174655f747269655f6d6967726174696f6e3a3a486f6c64526561736f6e00fb00006c0c3c70616c6c65745f707265696d6167651870616c6c657428486f6c64526561736f6e00010420507265696d61676500000000700c4470616c6c65745f636f6c6c6563746976651870616c6c657428486f6c64526561736f6e0404490001044850726f706f73616c5375626d697373696f6e00000000740c4470616c6c65745f636f6c6c6563746976651870616c6c657428486f6c64526561736f6e0404490001044850726f706f73616c5375626d697373696f6e00000000780c4470616c6c65745f636f6c6c6563746976651870616c6c657428486f6c64526561736f6e0404490001044850726f706f73616c5375626d697373696f6e000000007c0c6c70616c6c65745f73746174655f747269655f6d6967726174696f6e1870616c6c657428486f6c64526561736f6e0001043c536c617368466f724d69677261746500000000800000026400840c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401880453000004008c01185665633c543e00008814346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e740808496401201c42616c616e636501180008010869642001084964000118616d6f756e7418011c42616c616e636500008c0000028800081853797374656d011853797374656d041c4163636f756e7401010402000c4101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008004e8205468652066756c6c206163636f756e7420696e666f726d6174696f6e20666f72206120706172746963756c6172206163636f756e742049442e0000081c56657273696f6e34a1033c706173656f2d70617261636861696e146865696d61010000002c2400000000000040df6acb689907609b0500000037e397fc7c91f5e40200000040fe3ad401f8959a06000000d2bc9897eed08f1503000000f78b278be53f454c02000000ab3c0572291feb8b01000000dd718d5cc53262d401000000d7bdd8a272ca0d6501000000bc9d89904f5b923f0100000037c8bb1350a9a2a804000000f3ff14d5ab52705903000000ea93e3f16f3d696202000000582211f65bb14b8905000000e65b00e46cedd0aa020000002528c2b5660b24af01000000fbc577b9d747efd60100000002000000010484204765742074686520636861696e277320696e2d636f64652076657273696f6e2e285353353850726566697824082a0014a8205468652064657369676e61746564205353353820707265666978206f66207468697320636861696e2e0039012054686973207265706c6163657320746865202273733538466f726d6174222070726f7065727479206465636c6172656420696e2074686520636861696e20737065632e20526561736f6e20697331012074686174207468652072756e74696d652073686f756c64206b6e6f772061626f7574207468652070726566697820696e206f7264657220746f206d616b6520757365206f662069742061737020616e206964656e746966696572206f662074686520636861696e2e0000002042616c616e636573012042616c616e63657310144c6f636b73010104020044040010b820416e79206c6971756964697479206c6f636b73206f6e20736f6d65206163636f756e742062616c616e6365732e2501204e4f54453a2053686f756c64206f6e6c79206265206163636573736564207768656e2073657474696e672c206368616e67696e6720616e642066726565696e672061206c6f636b2e00ad0120557365206f66206c6f636b73206973206465707265636174656420696e206661766f7572206f6620667265657a65732e20536565206068747470733a2f2f6769746875622e636f6d2f706172697479746563682f7375627374726174652f70756c6c2f31323935312f6020526573657276657301010402005404000ca4204e616d6564207265736572766573206f6e20736f6d65206163636f756e742062616c616e6365732e00b10120557365206f66207265736572766573206973206465707265636174656420696e206661766f7572206f6620686f6c64732e20536565206068747470733a2f2f6769746875622e636f6d2f706172697479746563682f7375627374726174652f70756c6c2f31323935312f6014486f6c64730101040200600400046c20486f6c6473206f6e206163636f756e742062616c616e6365732e1c467265657a65730101040200840400048820467265657a65206c6f636b73206f6e206163636f756e742062616c616e6365732e000000000a00040000000000590d0000000000",
-      "extra": {
-        "useLegacyTransferableCalculation": false,
-        "existentialDeposit": "100000000000000000"
-      }
-    },
-    {
       "id": "2666910788c8e338fbc82f55083cc3dc",
       "source": "substrate-foreignassets",
       "chainId": "kusama-people",
@@ -324493,17 +323066,6 @@
       "extra": null
     },
     {
-      "id": "2e1ca62e2067397d512bcc8327bf5099",
-      "source": "substrate-tokens",
-      "chainId": "paseo-rococo-hydra-dx",
-      "specVersion": 411,
-      "version": "v9",
-      "data": "0x6d6574610f1c000c1c73705f636f72651863727970746f2c4163636f756e7449643332000004000401205b75383b2033325d0000040000032000000008000800000503000c00000505001000000507001400000408000c0018082c6f726d6c5f746f6b656e732c4163636f756e7444617461041c42616c616e63650110000c01106672656510011c42616c616e6365000120726573657276656410011c42616c616e636500011866726f7a656e10011c42616c616e636500000418546f6b656e730118546f6b656e7304204163636f756e747301010802051418c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000018b8205468652062616c616e6365206f66206120746f6b656e207479706520756e64657220616e206163636f756e742e00fc204e4f54453a2049662074686520746f74616c2069732065766572207a65726f2c206465637265617365206163636f756e7420726566206163636f756e742e001901204e4f54453a2054686973206973206f6e6c79207573656420696e20746865206361736520746861742074686973206d6f64756c65206973207573656420746f2073746f7265282062616c616e6365732e000000004d00040000000000b90e0000000000",
-      "extra": {
-        "palletId": "Tokens"
-      }
-    },
-    {
       "id": "2e81e55ad4243547c61bea09d0c93649",
       "source": "substrate-foreignassets",
       "chainId": "humanode",
@@ -324534,15 +323096,6 @@
         "useLegacyTransferableCalculation": false,
         "existentialDeposit": "500"
       }
-    },
-    {
-      "id": "3043cd8169e1ee4842808df18ad8c7c8",
-      "source": "substrate-dtao",
-      "chainId": "opal-testnet",
-      "specVersion": 25090091,
-      "version": "v9",
-      "data": null,
-      "extra": null
     },
     {
       "id": "309f628047729131fd685c0443e39a5a",
@@ -325006,15 +323559,6 @@
       "extra": null
     },
     {
-      "id": "4b321219eaa2b46659ee22711aa9e262",
-      "source": "substrate-foreignassets",
-      "chainId": "paseo-frequency",
-      "specVersion": 190,
-      "version": "v9",
-      "data": "0x6d6574610f94000c1c73705f636f72651863727970746f2c4163636f756e7449643332000004000401205b75383b2033325d0000040000032000000008000800000503000c0000050500100000050700140000050000180000061c001c0000050600200000020800240000030400000008002800000400002c000006100030102c73746167696e675f78636d087635206c6f636174696f6e204c6f636174696f6e000008011c706172656e74730801087538000120696e746572696f723401244a756e6374696f6e73000034102c73746167696e675f78636d087635246a756e6374696f6e73244a756e6374696f6e73000124104865726500000008583104003801484172633c5b4a756e6374696f6e3b20315d3e00010008583204005801484172633c5b4a756e6374696f6e3b20325d3e00020008583304005c01484172633c5b4a756e6374696f6e3b20335d3e00030008583404006001484172633c5b4a756e6374696f6e3b20345d3e00040008583504006401484172633c5b4a756e6374696f6e3b20355d3e00050008583604006801484172633c5b4a756e6374696f6e3b20365d3e00060008583704006c01484172633c5b4a756e6374696f6e3b20375d3e00070008583804007001484172633c5b4a756e6374696f6e3b20385d3e0008000038000003010000003c003c102c73746167696e675f78636d087635206a756e6374696f6e204a756e6374696f6e0001282450617261636861696e040040010c7533320000002c4163636f756e744964333208011c6e6574776f726b4401444f7074696f6e3c4e6574776f726b49643e00010869640401205b75383b2033325d000100384163636f756e74496e646578363408011c6e6574776f726b4401444f7074696f6e3c4e6574776f726b49643e000114696e64657818010c753634000200304163636f756e744b6579323008011c6e6574776f726b4401444f7074696f6e3c4e6574776f726b49643e00010c6b65794c01205b75383b2032305d0003003850616c6c6574496e7374616e6365040008010875380004003047656e6572616c496e64657804002c0110753132380005002847656e6572616c4b65790801186c656e6774680801087538000110646174610401205b75383b2033325d000600244f6e6c794368696c6400070024506c7572616c6974790801086964500118426f6479496400011070617274540120426f6479506172740008003c476c6f62616c436f6e73656e73757304004801244e6574776f726b496400090000400000060c004404184f7074696f6e04045401480108104e6f6e6500000010536f6d65040048000001000048102c73746167696e675f78636d087635206a756e6374696f6e244e6574776f726b496400012024427947656e6573697304000401205b75383b2033325d000000184279466f726b080130626c6f636b5f6e756d6265721c010c753634000128626c6f636b5f686173680401205b75383b2033325d00010020506f6c6b61646f74000200184b7573616d6100030020457468657265756d040120636861696e5f696418010c7536340007002c426974636f696e436f72650008002c426974636f696e4361736800090040506f6c6b61646f7442756c6c6574696e000a00004c00000314000000080050100c78636d087633206a756e6374696f6e18426f6479496400012810556e69740000001c4d6f6e696b6572040024011c5b75383b20345d00010014496e646578040040010c7533320002002445786563757469766500030024546563686e6963616c0004002c4c656769736c6174697665000500204a7564696369616c0006001c446566656e73650007003841646d696e697374726174696f6e0008002054726561737572790009000054100c78636d087633206a756e6374696f6e20426f64795061727400011414566f6963650000001c4d656d62657273040114636f756e7440010c753332000100204672616374696f6e08010c6e6f6d40010c75333200011464656e6f6d40010c7533320002004441744c6561737450726f706f7274696f6e08010c6e6f6d40010c75333200011464656e6f6d40010c753332000300484d6f72655468616e50726f706f7274696f6e08010c6e6f6d40010c75333200011464656e6f6d40010c7533320004000058000003020000003c005c000003030000003c0060000003040000003c0064000003050000003c0068000003060000003c006c000003070000003c0070000003080000003c00740c3470616c6c65745f61737365747314747970657330417373657444657461696c730c1c42616c616e63650110244163636f756e7449640100384465706f73697442616c616e63650110003001146f776e65720001244163636f756e7449640001186973737565720001244163636f756e74496400011461646d696e0001244163636f756e74496400011c667265657a65720001244163636f756e744964000118737570706c7910011c42616c616e636500011c6465706f7369741001384465706f73697442616c616e636500012c6d696e5f62616c616e636510011c42616c616e636500013469735f73756666696369656e74140110626f6f6c0001206163636f756e74730c010c75333200012c73756666696369656e74730c010c753332000124617070726f76616c730c010c75333200011873746174757378012c41737365745374617475730000780c3470616c6c65745f6173736574731474797065732c417373657453746174757300010c104c6976650000001846726f7a656e0001002844657374726f79696e67000200007c00000408300000800c3470616c6c65745f6173736574731474797065733041737365744163636f756e74101c42616c616e63650110384465706f73697442616c616e636501101445787472610128244163636f756e74496401000010011c62616c616e636510011c42616c616e63650001187374617475738401344163636f756e74537461747573000118726561736f6e8801a84578697374656e6365526561736f6e3c4465706f73697442616c616e63652c204163636f756e7449643e000114657874726128011445787472610000840c3470616c6c65745f617373657473147479706573344163636f756e7453746174757300010c184c69717569640000001846726f7a656e0001001c426c6f636b656400020000880c3470616c6c65745f6173736574731474797065733c4578697374656e6365526561736f6e081c42616c616e63650110244163636f756e7449640100011420436f6e73756d65720000002853756666696369656e740001002c4465706f73697448656c64040010011c42616c616e63650002003c4465706f736974526566756e6465640003002c4465706f73697446726f6d08000001244163636f756e744964000010011c42616c616e6365000400008c0c3470616c6c65745f6173736574731474797065733441737365744d6574616461746108384465706f73697442616c616e6365011034426f756e646564537472696e6701900014011c6465706f7369741001384465706f73697442616c616e63650001106e616d65900134426f756e646564537472696e6700011873796d626f6c900134426f756e646564537472696e67000120646563696d616c73080108753800012469735f66726f7a656e140110626f6f6c0000900c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401080453000004002001185665633c543e00000434466f726569676e4173736574730134466f726569676e4173736574730c1441737365740001040230740400001c4163636f756e7400010802027c80040000204d6574616461746101010402308c50000000000000000000000000000000000000000000000000004b000400000000002d040000000000",
-      "extra": null
-    },
-    {
       "id": "4b37e012f025e71ed94a418dc487b9f5",
       "source": "substrate-hydration",
       "chainId": "mythos",
@@ -325324,15 +323868,6 @@
       "extra": null
     },
     {
-      "id": "58fbf569dd8a87cf317cc447212c9615",
-      "source": "substrate-foreignassets",
-      "chainId": "heima-testnet",
-      "specVersion": 9260,
-      "version": "v9",
-      "data": null,
-      "extra": null
-    },
-    {
       "id": "59385c2a5f506dc230c2be5b142023bc",
       "source": "substrate-tokens",
       "chainId": "polymesh",
@@ -325445,15 +323980,6 @@
       "extra": null
     },
     {
-      "id": "5b8dda37b4923f432c12a3caef9e799a",
-      "source": "substrate-psp22",
-      "chainId": "opal-testnet",
-      "specVersion": 25090091,
-      "version": "v9",
-      "data": null,
-      "extra": null
-    },
-    {
       "id": "5bb610f2432e1e346214d90b31c71a26",
       "source": "substrate-hydration",
       "chainId": "westend-asset-hub-testnet",
@@ -325500,15 +324026,6 @@
       "source": "substrate-psp22",
       "chainId": "paseo-people-chain",
       "specVersion": 2002002,
-      "version": "v9",
-      "data": null,
-      "extra": null
-    },
-    {
-      "id": "5d9602e572acae38c1a61cf3244d9b64",
-      "source": "substrate-dtao",
-      "chainId": "paseo-rococo-hydra-dx",
-      "specVersion": 411,
       "version": "v9",
       "data": null,
       "extra": null
@@ -325652,18 +324169,6 @@
       "version": "v9",
       "data": null,
       "extra": null
-    },
-    {
-      "id": "650a2be91b0ec809e7fdccee6f1d5cd8",
-      "source": "substrate-native",
-      "chainId": "paseo-frequency",
-      "specVersion": 190,
-      "version": "v9",
-      "data": "0x6d6574610f8c000c1c73705f636f72651863727970746f2c4163636f756e7449643332000004000401205b75383b2033325d0000040000032000000008000800000503000c08306672616d655f73797374656d2c4163636f756e74496e666f08144e6f6e636501102c4163636f756e74446174610114001401146e6f6e63651001144e6f6e6365000124636f6e73756d657273100120526566436f756e7400012470726f766964657273100120526566436f756e7400012c73756666696369656e7473100120526566436f756e740001106461746114012c4163636f756e74446174610000100000050500140c3c70616c6c65745f62616c616e6365731474797065732c4163636f756e7444617461041c42616c616e63650118001001106672656518011c42616c616e6365000120726573657276656418011c42616c616e636500011866726f7a656e18011c42616c616e6365000114666c6167731c01284578747261466c61677300001800000507001c0c3c70616c6c65745f62616c616e636573147479706573284578747261466c616773000004001801107531323800002000000504002400000308000000080028040c436f77040454012c0004002c0000002c000005020030082873705f76657273696f6e3852756e74696d6556657273696f6e0000200124737065635f6e616d65280144436f773c277374617469632c207374723e000124696d706c5f6e616d65280144436f773c277374617469632c207374723e000144617574686f72696e675f76657273696f6e10010c753332000130737065635f76657273696f6e10010c753332000130696d706c5f76657273696f6e10010c7533320001106170697334011c4170697356656300014c7472616e73616374696f6e5f76657273696f6e10010c75333200013873797374656d5f76657273696f6e0801087538000034040c436f77040454013800040038000000380000023c003c00000408241000400c4c626f756e6465645f636f6c6c656374696f6e73407765616b5f626f756e6465645f766563385765616b426f756e64656456656308045401440453000004004c01185665633c543e0000440c3c70616c6c65745f62616c616e6365731474797065732c42616c616e63654c6f636b041c42616c616e63650118000c010869642401384c6f636b4964656e746966696572000118616d6f756e7418011c42616c616e636500011c726561736f6e7348011c526561736f6e730000480c3c70616c6c65745f62616c616e6365731474797065731c526561736f6e7300010c0c466565000000104d6973630001000c416c6c000200004c0000024400500c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401540453000004005801185665633c543e0000540c3c70616c6c65745f62616c616e6365731474797065732c52657365727665446174610844526573657276654964656e74696669657201241c42616c616e63650118000801086964240144526573657276654964656e746966696572000118616d6f756e7418011c42616c616e636500005800000254005c0c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401600453000004007001185665633c543e00006014346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e740808496401641c42616c616e636501180008010869646401084964000118616d6f756e7418011c42616c616e636500006408446672657175656e63795f72756e74696d654452756e74696d65486f6c64526561736f6e00010820507265696d616765040068016c70616c6c65745f707265696d6167653a3a486f6c64526561736f6e0005002c54696d6552656c6561736504006c017c70616c6c65745f74696d655f72656c656173653a3a486f6c64526561736f6e00280000680c3c70616c6c65745f707265696d6167651870616c6c657428486f6c64526561736f6e00010420507265696d616765000000006c0c4c70616c6c65745f74696d655f72656c65617365186d6f64756c6528486f6c64526561736f6e0001046c54696d6552656c656173655363686564756c656456657374696e6700000000700000026000740c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401780453000004008801185665633c543e00007814346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e7408084964017c1c42616c616e636501180008010869647c01084964000118616d6f756e7418011c42616c616e636500007c08446672657175656e63795f72756e74696d654c52756e74696d65467265657a65526561736f6e0001082c54696d6552656c65617365040080018470616c6c65745f74696d655f72656c656173653a3a467265657a65526561736f6e002800204361706163697479040084017470616c6c65745f63617061636974793a3a467265657a65526561736f6e00400000800c4c70616c6c65745f74696d655f72656c65617365186d6f64756c6530467265657a65526561736f6e0001044854696d6552656c6561736556657374696e6700000000840c3c70616c6c65745f63617061636974791870616c6c657430467265657a65526561736f6e0001043c43617061636974795374616b696e6700000000880000027800081853797374656d011853797374656d041c4163636f756e7401010402000c41010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080000000081c56657273696f6e306905446672657175656e63792d746573746e6574246672657175656e637901000000be0000000000000064dd718d5cc53262d401000000d7bdd8a272ca0d6502000000df6acb689907609b0500000037e397fc7c91f5e40200000040fe3ad401f8959a06000000d2bc9897eed08f1503000000f78b278be53f454c02000000ab3c0572291feb8b01000000fbc577b9d747efd601000000bc9d89904f5b923f0100000037c8bb1350a9a2a80400000063cf1fb7b1dad5a901000000ea93e3f16f3d69620300000054bef602b989d1210200000002fadd88517cc08103000000c451b3fcf34859b40100000024d062f93a859f6f040000004250010199fc50d3020000000304bb19c2df37a203000000565bdd41a48b481c010000006ff52ee858e6c5bd0100000091b1c8b16328eb92020000009ffb505aa738d69c010000002609be83ac4468dc0100000012c8e3d4d7e06de001000000010000000100285353353850726566697820082a00000000002042616c616e636573012042616c616e63657310144c6f636b7301010402004004000020526573657276657301010402005004000014486f6c647301010402005c0400001c467265657a6573010104020074040000000000000a000400000000002d040000000000",
-      "extra": {
-        "useLegacyTransferableCalculation": false,
-        "existentialDeposit": "1000000"
-      }
     },
     {
       "id": "65500807b00955811c2f949c614c4643",
@@ -325877,15 +324382,6 @@
       "source": "substrate-dtao",
       "chainId": "karura",
       "specVersion": 2350,
-      "version": "v9",
-      "data": null,
-      "extra": null
-    },
-    {
-      "id": "6f9d71b11bdb59e3a077c75478d70687",
-      "source": "substrate-dtao",
-      "chainId": "paseo-frequency",
-      "specVersion": 190,
       "version": "v9",
       "data": null,
       "extra": null
@@ -326184,15 +324680,6 @@
       "extra": null
     },
     {
-      "id": "7904a2263199a12d91e0e79e797cbd57",
-      "source": "substrate-assets",
-      "chainId": "opal-testnet",
-      "specVersion": 25090091,
-      "version": "v9",
-      "data": null,
-      "extra": null
-    },
-    {
       "id": "79ab48b0176e63985e681058259f37f5",
       "source": "substrate-dtao",
       "chainId": "kusama-asset-hub",
@@ -326255,15 +324742,6 @@
       "extra": null
     },
     {
-      "id": "7d2f1ad254b26fe9c9529dc0fb5da326",
-      "source": "substrate-assets",
-      "chainId": "heima-testnet",
-      "specVersion": 9260,
-      "version": "v9",
-      "data": "0x6d6574610f40000c1c73705f636f72651863727970746f2c4163636f756e7449643332000004000401205b75383b2033325d0000040000032000000008000800000503000c00000505001000000507001400000500001800000208001c0000040000200c3470616c6c65745f61737365747314747970657330417373657444657461696c730c1c42616c616e63650110244163636f756e7449640100384465706f73697442616c616e63650110003001146f776e65720001244163636f756e7449640001186973737565720001244163636f756e74496400011461646d696e0001244163636f756e74496400011c667265657a65720001244163636f756e744964000118737570706c7910011c42616c616e636500011c6465706f7369741001384465706f73697442616c616e636500012c6d696e5f62616c616e636510011c42616c616e636500013469735f73756666696369656e74140110626f6f6c0001206163636f756e74730c010c75333200012c73756666696369656e74730c010c753332000124617070726f76616c730c010c75333200011873746174757324012c41737365745374617475730000240c3470616c6c65745f6173736574731474797065732c417373657453746174757300010c104c6976650000001846726f7a656e0001002844657374726f79696e670002000028000004081000002c0c3470616c6c65745f6173736574731474797065733041737365744163636f756e74101c42616c616e63650110384465706f73697442616c616e63650110144578747261011c244163636f756e74496401000010011c62616c616e636510011c42616c616e63650001187374617475733001344163636f756e74537461747573000118726561736f6e3401a84578697374656e6365526561736f6e3c4465706f73697442616c616e63652c204163636f756e7449643e00011465787472611c011445787472610000300c3470616c6c65745f617373657473147479706573344163636f756e7453746174757300010c184c69717569640000001846726f7a656e0001001c426c6f636b656400020000340c3470616c6c65745f6173736574731474797065733c4578697374656e6365526561736f6e081c42616c616e63650110244163636f756e7449640100011420436f6e73756d65720000002853756666696369656e740001002c4465706f73697448656c64040010011c42616c616e63650002003c4465706f736974526566756e6465640003002c4465706f73697446726f6d08000001244163636f756e744964000010011c42616c616e636500040000380c3470616c6c65745f6173736574731474797065733441737365744d6574616461746108384465706f73697442616c616e6365011034426f756e646564537472696e67013c0014011c6465706f7369741001384465706f73697442616c616e63650001106e616d653c0134426f756e646564537472696e6700011873796d626f6c3c0134426f756e646564537472696e67000120646563696d616c73080108753800012469735f66726f7a656e140110626f6f6c00003c0c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401080453000004001801185665633c543e0000041841737365747301184173736574730c144173736574000104021020040004542044657461696c73206f6620616e2061737365742e1c4163636f756e740001080202282c040004e42054686520686f6c64696e6773206f662061207370656369666963206163636f756e7420666f7220612073706563696669632061737365742e204d657461646174610101040210385000000000000000000000000000000000000000000458204d65746164617461206f6620616e2061737365742e000000003800040000000000590d0000000000",
-      "extra": null
-    },
-    {
       "id": "7d747d93c19107f41aecc0da1c8a2527",
       "source": "substrate-psp22",
       "chainId": "kusama",
@@ -326316,15 +324794,6 @@
       "source": "substrate-dtao",
       "chainId": "acurast-polkadot",
       "specVersion": 13,
-      "version": "v9",
-      "data": null,
-      "extra": null
-    },
-    {
-      "id": "7e66a4cae5859a5c1247f2c7f52aa89f",
-      "source": "substrate-psp22",
-      "chainId": "paseo-rococo-hydra-dx",
-      "specVersion": 411,
       "version": "v9",
       "data": null,
       "extra": null
@@ -327013,15 +325482,6 @@
       "extra": null
     },
     {
-      "id": "9844b243b48c5eea6ea0edf8939c2651",
-      "source": "substrate-foreignassets",
-      "chainId": "paseo-rococo-hydra-dx",
-      "specVersion": 411,
-      "version": "v9",
-      "data": null,
-      "extra": null
-    },
-    {
       "id": "989f9ac4c862ff56877b4b33d9cc1d4c",
       "source": "substrate-assets",
       "chainId": "bittensor",
@@ -327071,18 +325531,6 @@
       "extra": {
         "useLegacyTransferableCalculation": false,
         "existentialDeposit": "100000000000000000"
-      }
-    },
-    {
-      "id": "9a1c89ee300d2346ede5d37df3c3e121",
-      "source": "substrate-native",
-      "chainId": "opal-testnet",
-      "specVersion": 25090091,
-      "version": "v9",
-      "data": "0x6d6574610f9c000c1c73705f636f72651863727970746f2c4163636f756e7449643332000004000401205b75383b2033325d0000040000032000000008000800000503000c08306672616d655f73797374656d2c4163636f756e74496e666f08144e6f6e636501102c4163636f756e74446174610114001401146e6f6e63651001144e6f6e6365000124636f6e73756d657273100120526566436f756e7400012470726f766964657273100120526566436f756e7400012c73756666696369656e7473100120526566436f756e740001106461746114012c4163636f756e74446174610000100000050500140c3c70616c6c65745f62616c616e6365731474797065732c4163636f756e7444617461041c42616c616e63650118001001106672656518011c42616c616e6365000120726573657276656418011c42616c616e636500011866726f7a656e18011c42616c616e6365000114666c6167731c01284578747261466c61677300001800000507001c0c3c70616c6c65745f62616c616e636573147479706573284578747261466c616773000004001801107531323800002008306f70616c5f72756e74696d654452756e74696d65486f6c64526561736f6e000120485374617465547269654d6967726174696f6e040024019c70616c6c65745f73746174655f747269655f6d6967726174696f6e3a3a486f6c64526561736f6e00010044436f6c6c61746f7253656c656374696f6e040028019470616c6c65745f636f6c6c61746f725f73656c656374696f6e3a3a486f6c64526561736f6e0017001c53657373696f6e04002c016870616c6c65745f73657373696f6e3a3a486f6c64526561736f6e00180020507265696d616765040030016c70616c6c65745f707265696d6167653a3a486f6c64526561736f6e0029001c436f756e63696c04003401ec70616c6c65745f636f6c6c6563746976653a3a486f6c64526561736f6e3c70616c6c65745f636f6c6c6563746976653a3a496e7374616e6365313e002b0048546563686e6963616c436f6d6d697474656504003801ec70616c6c65745f636f6c6c6563746976653a3a486f6c64526561736f6e3c70616c6c65745f636f6c6c6563746976653a3a496e7374616e6365323e002c004046696e616e6369616c436f756e63696c04003c01ec70616c6c65745f636f6c6c6563746976653a3a486f6c64526561736f6e3c70616c6c65745f636f6c6c6563746976653a3a496e7374616e6365333e0061002c506f6c6b61646f7458636d040040015870616c6c65745f78636d3a3a486f6c64526561736f6e00330000240c6c70616c6c65745f73746174655f747269655f6d6967726174696f6e1870616c6c657428486f6c64526561736f6e0001043c536c617368466f724d69677261746500000000280c6470616c6c65745f636f6c6c61746f725f73656c656374696f6e1870616c6c657428486f6c64526561736f6e0001042c4c6963656e7365426f6e64000000002c0c3870616c6c65745f73657373696f6e1870616c6c657428486f6c64526561736f6e000104104b65797300000000300c3c70616c6c65745f707265696d6167651870616c6c657428486f6c64526561736f6e00010420507265696d61676500000000340c4470616c6c65745f636f6c6c6563746976651870616c6c657428486f6c64526561736f6e0404490001044850726f706f73616c5375626d697373696f6e00000000380c4470616c6c65745f636f6c6c6563746976651870616c6c657428486f6c64526561736f6e0404490001044850726f706f73616c5375626d697373696f6e000000003c0c4470616c6c65745f636f6c6c6563746976651870616c6c657428486f6c64526561736f6e0404490001044850726f706f73616c5375626d697373696f6e00000000400c2870616c6c65745f78636d1870616c6c657428486f6c64526561736f6e00010438417574686f72697a65416c6961730000000044000003080000000800480000031000000008004c000005040050040c436f7704045401540004005400000054000005020058082873705f76657273696f6e3852756e74696d6556657273696f6e0000200124737065635f6e616d65500144436f773c277374617469632c207374723e000124696d706c5f6e616d65500144436f773c277374617469632c207374723e000144617574686f72696e675f76657273696f6e10010c753332000130737065635f76657273696f6e10010c753332000130696d706c5f76657273696f6e10010c753332000110617069735c011c4170697356656300014c7472616e73616374696f6e5f76657273696f6e10010c75333200013873797374656d5f76657273696f6e080108753800005c040c436f770404540160000400600000006000000264006400000408441000680c4c626f756e6465645f636f6c6c656374696f6e73407765616b5f626f756e6465645f766563385765616b426f756e646564566563080454016c0453000004007401185665633c543e00006c0c3c70616c6c65745f62616c616e6365731474797065732c42616c616e63654c6f636b041c42616c616e63650118000c010869644401384c6f636b4964656e746966696572000118616d6f756e7418011c42616c616e636500011c726561736f6e7370011c526561736f6e730000700c3c70616c6c65745f62616c616e6365731474797065731c526561736f6e7300010c0c466565000000104d6973630001000c416c6c00020000740000026c00780c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e646564566563080454017c0453000004008001185665633c543e00007c0c3c70616c6c65745f62616c616e6365731474797065732c52657365727665446174610844526573657276654964656e74696669657201481c42616c616e63650118000801086964480144526573657276654964656e746966696572000118616d6f756e7418011c42616c616e63650000800000027c00840c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401880453000004008c01185665633c543e00008814346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e740808496401201c42616c616e636501180008010869642001084964000118616d6f756e7418011c42616c616e636500008c0000028800900c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401940453000004009801185665633c543e00009414346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e740808496401481c42616c616e636501180008010869644801084964000118616d6f756e7418011c42616c616e63650000980000029400081853797374656d011853797374656d041c4163636f756e7401010402000c4101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008004e8205468652066756c6c206163636f756e7420696e666f726d6174696f6e20666f72206120706172746963756c6172206163636f756e742049442e0000081c56657273696f6e589104106f70616c106f70616c010000002bd87e0100000000584fdc4d29738b36d503000000144f3c7616f5c8a102000000df6acb689907609b0500000037e397fc7c91f5e40200000040fe3ad401f8959a06000000d2bc9897eed08f1503000000f78b278be53f454c02000000582211f65bb14b8905000000ab3c0572291feb8b01000000dd718d5cc53262d401000000ea93e3f16f3d696203000000bc9d89904f5b923f0100000037c8bb1350a9a2a80400000091b1c8b16328eb92020000009ffb505aa738d69c010000002609be83ac4468dc0100000012c8e3d4d7e06de00100000032d67ae360cae94401000000d7bdd8a272ca0d6502000000e65b00e46cedd0aa02000000fbc577b9d747efd6010000006ff52ee858e6c5bd0100000003000000010484204765742074686520636861696e277320696e2d636f64652076657273696f6e2e28535335385072656669784c082a0014a8205468652064657369676e61746564205353353820707265666978206f66207468697320636861696e2e0039012054686973207265706c6163657320746865202273733538466f726d6174222070726f7065727479206465636c6172656420696e2074686520636861696e20737065632e20526561736f6e20697331012074686174207468652072756e74696d652073686f756c64206b6e6f772061626f7574207468652070726566697820696e206f7264657220746f206d616b6520757365206f662069742061737020616e206964656e746966696572206f662074686520636861696e2e0000002042616c616e636573012042616c616e63657310144c6f636b73010104020068040010b820416e79206c6971756964697479206c6f636b73206f6e20736f6d65206163636f756e742062616c616e6365732e2501204e4f54453a2053686f756c64206f6e6c79206265206163636573736564207768656e2073657474696e672c206368616e67696e6720616e642066726565696e672061206c6f636b2e00ad0120557365206f66206c6f636b73206973206465707265636174656420696e206661766f7572206f6620667265657a65732e20536565206068747470733a2f2f6769746875622e636f6d2f706172697479746563682f7375627374726174652f70756c6c2f31323935312f6020526573657276657301010402007804000ca4204e616d6564207265736572766573206f6e20736f6d65206163636f756e742062616c616e6365732e00b10120557365206f66207265736572766573206973206465707265636174656420696e206661766f7572206f6620686f6c64732e20536565206068747470733a2f2f6769746875622e636f6d2f706172697479746563682f7375627374726174652f70756c6c2f31323935312f6014486f6c64730101040200840400046c20486f6c6473206f6e206163636f756e742062616c616e6365732e1c467265657a65730101040200900400048820467265657a65206c6f636b73206f6e206163636f756e742062616c616e6365732e000000001e00040000000000ad0c0000000000",
-      "extra": {
-        "useLegacyTransferableCalculation": false,
-        "existentialDeposit": "0"
       }
     },
     {
@@ -327194,17 +325642,6 @@
       "version": "v9",
       "data": null,
       "extra": null
-    },
-    {
-      "id": "9d248253cc0aaad7d3120e377f6b3246",
-      "source": "substrate-tokens",
-      "chainId": "paseo-frequency",
-      "specVersion": 190,
-      "version": "v9",
-      "data": null,
-      "extra": {
-        "palletId": "Tokens"
-      }
     },
     {
       "id": "9dc3ee61eed602f0723bd33f1ba94102",
@@ -327841,18 +326278,6 @@
       "extra": null
     },
     {
-      "id": "b412dab51341b1fd6fc1537309bd1482",
-      "source": "substrate-native",
-      "chainId": "paseo-rococo-hydra-dx",
-      "specVersion": 411,
-      "version": "v9",
-      "data": "0x6d6574610f8c000c1c73705f636f72651863727970746f2c4163636f756e7449643332000004000401205b75383b2033325d0000040000032000000008000800000503000c00000505001000000507001400000400001800000504001c0000030800000008002008306672616d655f73797374656d2c4163636f756e74496e666f08144e6f6e6365010c2c4163636f756e74446174610124001401146e6f6e63650c01144e6f6e6365000124636f6e73756d6572730c0120526566436f756e7400012470726f7669646572730c0120526566436f756e7400012c73756666696369656e74730c0120526566436f756e740001106461746124012c4163636f756e74446174610000240c3c70616c6c65745f62616c616e6365731474797065732c4163636f756e7444617461041c42616c616e63650110001001106672656510011c42616c616e6365000120726573657276656410011c42616c616e636500011866726f7a656e10011c42616c616e6365000114666c6167732801284578747261466c6167730000280c3c70616c6c65745f62616c616e636573147479706573284578747261466c616773000004001001107531323800002c040c436f7704045401300004003000000030000005020034082873705f76657273696f6e3852756e74696d6556657273696f6e0000200124737065635f6e616d652c0144436f773c277374617469632c207374723e000124696d706c5f6e616d652c0144436f773c277374617469632c207374723e000144617574686f72696e675f76657273696f6e0c010c753332000130737065635f76657273696f6e0c010c753332000130696d706c5f76657273696f6e0c010c7533320001106170697338011c4170697356656300014c7472616e73616374696f6e5f76657273696f6e0c010c75333200013873797374656d5f76657273696f6e0801087538000038040c436f77040454013c0004003c0000003c000002400040000004081c0c00440c4c626f756e6465645f636f6c6c656374696f6e73407765616b5f626f756e6465645f766563385765616b426f756e64656456656308045401480453000004005001185665633c543e0000480c3c70616c6c65745f62616c616e6365731474797065732c42616c616e63654c6f636b041c42616c616e63650110000c010869641c01384c6f636b4964656e746966696572000118616d6f756e7410011c42616c616e636500011c726561736f6e734c011c526561736f6e7300004c0c3c70616c6c65745f62616c616e6365731474797065731c526561736f6e7300010c0c466565000000104d6973630001000c416c6c00020000500000024800540c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401580453000004005c01185665633c543e0000580c3c70616c6c65745f62616c616e6365731474797065732c52657365727665446174610844526573657276654964656e746966696572011c1c42616c616e636501100008010869641c0144526573657276654964656e746966696572000118616d6f756e7410011c42616c616e636500005c0000025800600c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401640453000004007c01185665633c543e00006414346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e740808496401681c42616c616e636501100008010869646801084964000118616d6f756e7410011c42616c616e6365000068083c687964726164785f72756e74696d654452756e74696d65486f6c64526561736f6e00011020507265696d61676504006c016c70616c6c65745f707265696d6167653a3a486f6c64526561736f6e000f0048546563686e6963616c436f6d6d697474656504007001ec70616c6c65745f636f6c6c6563746976653a3a486f6c64526561736f6e3c70616c6c65745f636f6c6c6563746976653a3a496e7374616e6365323e001900485374617465547269654d6967726174696f6e040074019c70616c6c65745f73746174655f747269655f6d6967726174696f6e3a3a486f6c64526561736f6e0023002c506f6c6b61646f7458636d040078015870616c6c65745f78636d3a3a486f6c64526561736f6e006b00006c0c3c70616c6c65745f707265696d6167651870616c6c657428486f6c64526561736f6e00010420507265696d61676500000000700c4470616c6c65745f636f6c6c6563746976651870616c6c657428486f6c64526561736f6e0404490001044850726f706f73616c5375626d697373696f6e00000000740c6c70616c6c65745f73746174655f747269655f6d6967726174696f6e1870616c6c657428486f6c64526561736f6e0001043c536c617368466f724d69677261746500000000780c2870616c6c65745f78636d1870616c6c657428486f6c64526561736f6e00010438417574686f72697a65416c696173000000007c0000026400800c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401840453000004008801185665633c543e00008414346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e740808496401141c42616c616e636501100008010869641401084964000118616d6f756e7410011c42616c616e636500008800000284000c1853797374656d011853797374656d041c4163636f756e740101040200204101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008004e8205468652066756c6c206163636f756e7420696e666f726d6174696f6e20666f72206120706172746963756c6172206163636f756e742049442e0000081c56657273696f6e34d9041c687964726164781c68796472616478010000009b010000000000005cdf6acb689907609b0500000037e397fc7c91f5e40200000040fe3ad401f8959a06000000d2bc9897eed08f1503000000f78b278be53f454c02000000ab3c0572291feb8b01000000dd718d5cc53262d401000000ea93e3f16f3d6962030000009af86751b70c112d01000000bc9d89904f5b923f0100000037c8bb1350a9a2a804000000582211f65bb14b8906000000e65b00e46cedd0aa020000000bb67a52fcd040ff0100000034a3d488166b5a5501000000542334fe4fd7cada010000006ff52ee858e6c5bd01000000d7bdd8a272ca0d650200000091b1c8b16328eb92020000009ffb505aa738d69c010000002b5f5bcd2460e4f001000000a2b2b484fcb8694301000000fbc577b9d747efd60100000001000000010484204765742074686520636861696e277320696e2d636f64652076657273696f6e2e28535335385072656669781808000014a8205468652064657369676e61746564205353353820707265666978206f66207468697320636861696e2e0039012054686973207265706c6163657320746865202273733538466f726d6174222070726f7065727479206465636c6172656420696e2074686520636861696e20737065632e20526561736f6e20697331012074686174207468652072756e74696d652073686f756c64206b6e6f772061626f7574207468652070726566697820696e206f7264657220746f206d616b6520757365206f662069742061737020616e206964656e746966696572206f662074686520636861696e2e0001002042616c616e636573012042616c616e63657310144c6f636b73010104020044040010b820416e79206c6971756964697479206c6f636b73206f6e20736f6d65206163636f756e742062616c616e6365732e2501204e4f54453a2053686f756c64206f6e6c79206265206163636573736564207768656e2073657474696e672c206368616e67696e6720616e642066726565696e672061206c6f636b2e00ad0120557365206f66206c6f636b73206973206465707265636174656420696e206661766f7572206f6620667265657a65732e20536565206068747470733a2f2f6769746875622e636f6d2f706172697479746563682f7375627374726174652f70756c6c2f31323935312f6020526573657276657301010402005404000ca4204e616d6564207265736572766573206f6e20736f6d65206163636f756e742062616c616e6365732e00b10120557365206f66207265736572766573206973206465707265636174656420696e206661766f7572206f6620686f6c64732e20536565206068747470733a2f2f6769746875622e636f6d2f706172697479746563682f7375627374726174652f70756c6c2f31323935312f6014486f6c64730101040200600400046c20486f6c6473206f6e206163636f756e742062616c616e6365732e1c467265657a65730101040200800400048820467265657a65206c6f636b73206f6e206163636f756e742062616c616e6365732e0000000007001c5374616b696e67011c5374616b696e6700000000004500040000000000b90e0000000000",
-      "extra": {
-        "useLegacyTransferableCalculation": false,
-        "existentialDeposit": "1000000000000"
-      }
-    },
-    {
       "id": "b4a34dd7f7ecc7b572daae57c65ee02a",
       "source": "substrate-hydration",
       "chainId": "robonomics-kusama",
@@ -328109,17 +326534,6 @@
       "extra": null
     },
     {
-      "id": "bf074d870a9342c7e9e2a6061c189013",
-      "source": "substrate-tokens",
-      "chainId": "heima-testnet",
-      "specVersion": 9260,
-      "version": "v9",
-      "data": null,
-      "extra": {
-        "palletId": "Tokens"
-      }
-    },
-    {
       "id": "c01c68c70958b2c356c53a19457c7e67",
       "source": "substrate-dtao",
       "chainId": "argon-testnet",
@@ -328144,15 +326558,6 @@
       "source": "substrate-psp22",
       "chainId": "paseo-testnet",
       "specVersion": 2002002,
-      "version": "v9",
-      "data": null,
-      "extra": null
-    },
-    {
-      "id": "c09aa9196bbc85f55a359356085ad547",
-      "source": "substrate-dtao",
-      "chainId": "heima-testnet",
-      "specVersion": 9260,
       "version": "v9",
       "data": null,
       "extra": null
@@ -328194,15 +326599,6 @@
       "extra": {
         "palletId": "Tokens"
       }
-    },
-    {
-      "id": "c27a3e3aaafbd1a78a2b9f25ae93aac6",
-      "source": "substrate-psp22",
-      "chainId": "heima-testnet",
-      "specVersion": 9260,
-      "version": "v9",
-      "data": null,
-      "extra": null
     },
     {
       "id": "c296ee75dabc121babc99c85d24b92ae",
@@ -328262,17 +326658,6 @@
       "version": "v9",
       "data": null,
       "extra": null
-    },
-    {
-      "id": "c5c1be3242e76ecd52bf00e898352bd9",
-      "source": "substrate-tokens",
-      "chainId": "opal-testnet",
-      "specVersion": 25090091,
-      "version": "v9",
-      "data": null,
-      "extra": {
-        "palletId": "Tokens"
-      }
     },
     {
       "id": "c60b6d9dc114696d158d44776f8d4c22",
@@ -328639,15 +327024,6 @@
       "source": "substrate-assets",
       "chainId": "vflow-volta-testnet",
       "specVersion": 1001000,
-      "version": "v9",
-      "data": null,
-      "extra": null
-    },
-    {
-      "id": "d39a32a17dfcc9506b4602dda530a730",
-      "source": "substrate-psp22",
-      "chainId": "paseo-frequency",
-      "specVersion": 190,
       "version": "v9",
       "data": null,
       "extra": null
@@ -329040,15 +327416,6 @@
       }
     },
     {
-      "id": "e20e840a53bcb9f78dc2a5910f8d4d1c",
-      "source": "substrate-assets",
-      "chainId": "paseo-rococo-hydra-dx",
-      "specVersion": 411,
-      "version": "v9",
-      "data": null,
-      "extra": null
-    },
-    {
       "id": "e24c83c1ed5e9464700c1c3f678da7b7",
       "source": "substrate-dtao",
       "chainId": "moonriver",
@@ -329266,15 +327633,6 @@
         "useLegacyTransferableCalculation": false,
         "existentialDeposit": "10000000000000"
       }
-    },
-    {
-      "id": "eb2ec4611121589c588aece8af0f3ede",
-      "source": "substrate-foreignassets",
-      "chainId": "opal-testnet",
-      "specVersion": 25090091,
-      "version": "v9",
-      "data": null,
-      "extra": null
     },
     {
       "id": "ebd2e82aa8c1ef4e1b85e5fb7f00f319",
@@ -329581,15 +327939,6 @@
         "existentialDeposit": "1000000000000",
         "nominationPoolsPalletId": "timenmpl"
       }
-    },
-    {
-      "id": "f710e5130cb6447d431bba8cfc2a5002",
-      "source": "substrate-hydration",
-      "chainId": "opal-testnet",
-      "specVersion": 25090091,
-      "version": "v9",
-      "data": null,
-      "extra": null
     },
     {
       "id": "f71cc2156514d9ac681a3cb1242ca29c",
