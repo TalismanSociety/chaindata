@@ -20,8 +20,8 @@
         "https://ethereum-rpc.publicnode.com",
         "https://xrpc.cl/eth",
         "https://one.valve.city/rpc/vk_demo/evm/1",
-        "https://public.1rpc.io/eth",
-        "https://rpc.mevblocker.io"
+        "https://rpc.mevblocker.io",
+        "https://rpc.flashbots.net"
       ],
       "feeType": "eip-1559",
       "contracts": {
@@ -1059,9 +1059,9 @@
       "rpcs": [
         "https://rpc.gnosischain.com/",
         "https://gnosis-rpc.publicnode.com",
+        "https://public.1rpc.io/gnosis",
         "https://gnosis.api.pocket.network",
-        "https://rpc.gnosis.gateway.fm",
-        "https://rpc.ap-southeast-1.gateway.fm/v4/gnosis/non-archival/mainnet"
+        "https://rpc.gnosis.gateway.fm"
       ],
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
@@ -2323,11 +2323,11 @@
       "blockExplorerUrls": ["https://ftmscan.com"],
       "platform": "ethereum",
       "rpcs": [
-        "https://public.1rpc.io/ftm",
         "https://fantom.api.pocket.network",
         "https://fantom.api.onfinality.io/public",
         "https://api.zan.top/ftm-mainnet",
-        "https://rpcapi.fantom.network"
+        "https://rpcapi.fantom.network",
+        "https://rpc.fantom.network"
       ],
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
@@ -3231,6 +3231,27 @@
       "blockExplorerUrls": ["https://testexplorer.lachain.network"],
       "platform": "ethereum",
       "rpcs": ["https://rpc.testnet.lachain.network"]
+    },
+    {
+      "id": "424",
+      "isDefault": false,
+      "name": "PGN (Public Goods Network)",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+      "nativeTokenId": "424:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "ETH",
+        "name": "Ether",
+        "coingeckoId": "ethereum",
+        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg"
+      },
+      "themeColor": "#ffffff",
+      "blockExplorerUrls": ["https://explorer.publicgoods.network"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.publicgoods.network"],
+      "contracts": {
+        "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
+      }
     },
     {
       "id": "426",
@@ -5446,7 +5467,7 @@
       "themeColor": "#754eb2",
       "blockExplorerUrls": ["https://zkevm.polygonscan.com"],
       "platform": "ethereum",
-      "rpcs": ["https://poly-zkevm.api.pocket.network", "https://zkevm-rpc.com"],
+      "rpcs": ["https://zkevm-rpc.com", "https://poly-zkevm.api.pocket.network"],
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
       }
@@ -30109,7 +30130,7 @@
       "specVersion": 34,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://liberland-rpc.n.dwellir.com", "wss://mainnet.liberland.org"],
+      "rpcs": ["wss://liberland-rpc.n.dwellir.com"],
       "hasCheckMetadataHash": true,
       "topology": {
         "type": "standalone"
@@ -87502,6 +87523,18 @@
       "contractAddress": "0xd175b950b71f623bcd31c430c23e3e4a3487bda3"
     },
     {
+      "id": "1:evm-erc20:0xd1845a294f6a2f702ca3d1778c76fc4254ee9f51",
+      "platform": "ethereum",
+      "networkId": "1",
+      "type": "evm-erc20",
+      "symbol": "QTH",
+      "decimals": 18,
+      "name": "Quanthereum",
+      "coingeckoId": "quanthereum",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/quanthereum.webp",
+      "contractAddress": "0xd1845a294f6a2f702ca3d1778c76fc4254ee9f51"
+    },
+    {
       "id": "1:evm-erc20:0xd19b72e027cd66bde41d8f60a13740a26c4be8f3",
       "platform": "ethereum",
       "networkId": "1",
@@ -89036,6 +89069,18 @@
       "coingeckoId": "expeditors-international-of-washington-xstock",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/expeditors-international-of-washington-xstock.webp",
       "contractAddress": "0xd725f3cf4d1adba1bc0956689c64e8746a324ca3"
+    },
+    {
+      "id": "1:evm-erc20:0xd75647217206052f6090678905026aa374431563",
+      "platform": "ethereum",
+      "networkId": "1",
+      "type": "evm-erc20",
+      "symbol": "USDrf",
+      "decimals": 6,
+      "name": "RealFi USDrf (Ethereum)",
+      "coingeckoId": "realfi-usdrf-ethereum",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/realfi-usdrf-ethereum.webp",
+      "contractAddress": "0xd75647217206052f6090678905026aa374431563"
     },
     {
       "id": "1:evm-erc20:0xd76f5faf6888e24d9f04bf92a0c8b921fe4390e0",
@@ -217531,6 +217576,18 @@
       "isDefault": true
     },
     {
+      "id": "424:evm-native",
+      "platform": "ethereum",
+      "networkId": "424",
+      "type": "evm-native",
+      "symbol": "ETH",
+      "decimals": 18,
+      "name": "Ether",
+      "coingeckoId": "ethereum",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
+      "isDefault": true
+    },
+    {
       "id": "42420:evm-native",
       "platform": "ethereum",
       "networkId": "42420",
@@ -243541,18 +243598,6 @@
       "contractAddress": "0xf132bd1d1770d42cf4ec8659b9077d0d1c197cc1"
     },
     {
-      "id": "4663:evm-erc20:0xf15aab29c3d22cf2b469d4a9b0c0a72f31ba0711",
-      "platform": "ethereum",
-      "networkId": "4663",
-      "type": "evm-erc20",
-      "symbol": "SC",
-      "decimals": 18,
-      "name": "Super Cat",
-      "coingeckoId": "super-cat",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/super-cat.webp",
-      "contractAddress": "0xf15aab29c3d22cf2b469d4a9b0c0a72f31ba0711"
-    },
-    {
       "id": "4663:evm-erc20:0xf172dc5b774c52432e1e5223cd30f8e8a1096969",
       "platform": "ethereum",
       "networkId": "4663",
@@ -258850,6 +258895,18 @@
       "contractAddress": "0x0320ac98a6b24acc65af829d15822f2c47904444"
     },
     {
+      "id": "56:evm-erc20:0x034ab5561e64194b583aa2d3b0a0382c7d3ebf8a",
+      "platform": "ethereum",
+      "networkId": "56",
+      "type": "evm-erc20",
+      "symbol": "HNS",
+      "decimals": 6,
+      "name": "Handshake",
+      "coingeckoId": "handshake",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/handshake.webp",
+      "contractAddress": "0x034ab5561e64194b583aa2d3b0a0382c7d3ebf8a"
+    },
+    {
       "id": "56:evm-erc20:0x0361d9e8a923d0fe9b8877d9bc9f38abffb46f74",
       "platform": "ethereum",
       "networkId": "56",
@@ -272065,6 +272122,18 @@
       "coingeckoId": "zeroswap",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zeroswap.webp",
       "contractAddress": "0x44754455564474a89358b2c2265883df993b12f0"
+    },
+    {
+      "id": "56:evm-erc20:0x448bcf082e7eb83465947e292aaa572bb7f01985",
+      "platform": "ethereum",
+      "networkId": "56",
+      "type": "evm-erc20",
+      "symbol": "XIAOMIB",
+      "decimals": 18,
+      "name": "Xiaomi",
+      "coingeckoId": "xiaomi-bstocks-tokenized-stock",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xiaomi-bstocks-tokenized-stock.webp",
+      "contractAddress": "0x448bcf082e7eb83465947e292aaa572bb7f01985"
     },
     {
       "id": "56:evm-erc20:0x44a81c9d99b59bcc19ee2b852ac2abdf81062869",
@@ -305000,6 +305069,18 @@
       "contractAddress": "0xe2fb3f127f5450dee44afe054385d74c392bdef4"
     },
     {
+      "id": "56:evm-erc20:0xe2fdc3f6b690490f98165c55d3c7d824d0e1be86",
+      "platform": "ethereum",
+      "networkId": "56",
+      "type": "evm-erc20",
+      "symbol": "ZHONGJIB",
+      "decimals": 18,
+      "name": "Zhongji Innolight",
+      "coingeckoId": "zhongji-innolight-bstocks-tokenized-stock",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zhongji-innolight-bstocks-tokenized-stock.webp",
+      "contractAddress": "0xe2fdc3f6b690490f98165c55d3c7d824d0e1be86"
+    },
+    {
       "id": "56:evm-erc20:0xe309c0fe37d3696cf8c13a629dc43eaefc077418",
       "platform": "ethereum",
       "networkId": "56",
@@ -306893,6 +306974,18 @@
       "coingeckoId": "optimuselonai",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/optimuselonai.webp",
       "contractAddress": "0xecd042fe089473194dce264a4686298003fc173e"
+    },
+    {
+      "id": "56:evm-erc20:0xecda8e2d26bc0d47504ae5a822f0484f7f11e859",
+      "platform": "ethereum",
+      "networkId": "56",
+      "type": "evm-erc20",
+      "symbol": "COSTB",
+      "decimals": 18,
+      "name": "Costco",
+      "coingeckoId": "costco-bstocks-tokenized-stock",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/costco-bstocks-tokenized-stock.webp",
+      "contractAddress": "0xecda8e2d26bc0d47504ae5a822f0484f7f11e859"
     },
     {
       "id": "56:evm-erc20:0xeceb785a646f2c5ac759aa30d0fc85841ba004f3",
@@ -380308,18 +380401,6 @@
       "contractAddress": "0xa36d9618b15ea34e6bd116c820793fa697e13777"
     },
     {
-      "id": "99901:evm-erc20:0xadaab8e4c0048d230dd67c9db920f23c7bf8eb43",
-      "platform": "ethereum",
-      "networkId": "99901",
-      "type": "evm-erc20",
-      "symbol": "ISOB",
-      "decimals": 18,
-      "name": "Isobath",
-      "coingeckoId": "isobath",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/isobath.webp",
-      "contractAddress": "0xadaab8e4c0048d230dd67c9db920f23c7bf8eb43"
-    },
-    {
       "id": "99901:evm-erc20:0xb47c4c8f73f009cc0c0d3f92b388d13e293f0b65",
       "platform": "ethereum",
       "networkId": "99901",
@@ -417530,6 +417611,18 @@
       "mintAddress": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump"
     },
     {
+      "id": "solana-mainnet:sol-spl:9BEcn9aPEmhSPbPQeFGjidRiEKki46fVQDyPpSQXPA2D",
+      "platform": "solana",
+      "networkId": "solana-mainnet",
+      "type": "sol-spl",
+      "symbol": "jlUSDC",
+      "decimals": 6,
+      "name": "jupiter lend USDC",
+      "coingeckoId": "jupiter-lend-usdc",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/jupiter-lend-usdc.webp",
+      "mintAddress": "9BEcn9aPEmhSPbPQeFGjidRiEKki46fVQDyPpSQXPA2D"
+    },
+    {
       "id": "solana-mainnet:sol-spl:9bNUjxEvygayUE2ZRN5zh9Hhjh6cN6GPK4zoHzXXpump",
       "platform": "solana",
       "networkId": "solana-mainnet",
@@ -443230,6 +443323,18 @@
       "mintAddress": "SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3"
     },
     {
+      "id": "solana-mainnet:sol-spl:sLEeph9ii4fs16HK6yJx6g8rEACDg3jx4Q8Q4xYRX44",
+      "platform": "solana",
+      "networkId": "solana-mainnet",
+      "type": "sol-spl",
+      "symbol": "CHI",
+      "decimals": 9,
+      "name": "Gotchi Labs",
+      "coingeckoId": "gotchi-labs",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gotchi-labs.webp",
+      "mintAddress": "sLEeph9ii4fs16HK6yJx6g8rEACDg3jx4Q8Q4xYRX44"
+    },
+    {
       "id": "solana-mainnet:sol-spl:SLRSSpSLUTP7okbCUBYStWCo1vUgyt775faPqz8HUMr",
       "platform": "solana",
       "networkId": "solana-mainnet",
@@ -451955,6 +452060,18 @@
       "mintAddress": "79dGFnR8XUusyDiK3n8yZ6FXhJjWLFgzdsi2SkUpump"
     },
     {
+      "id": "solana-mainnet:sol-token2022:79hQSeQtMsVLFH8vCT8LysFnJDqiwSxQyTA7cMVgyaHB",
+      "platform": "solana",
+      "networkId": "solana-mainnet",
+      "type": "sol-token2022",
+      "symbol": "MEMEMAN",
+      "decimals": 6,
+      "name": "Meme Man",
+      "coingeckoId": "meme-man-3",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/meme-man-3.webp",
+      "mintAddress": "79hQSeQtMsVLFH8vCT8LysFnJDqiwSxQyTA7cMVgyaHB"
+    },
+    {
       "id": "solana-mainnet:sol-token2022:79ogrGd2bhRS455phmsJo8iHYzBusqgLeyxF9Tf5pump",
       "platform": "solana",
       "networkId": "solana-mainnet",
@@ -459911,6 +460028,18 @@
       "mintAddress": "CFNRDaxFcvRwRSNnA5cHrCCr6AHhk9dNkHWpRUjNupFL"
     },
     {
+      "id": "solana-mainnet:sol-token2022:CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump",
+      "platform": "solana",
+      "networkId": "solana-mainnet",
+      "type": "sol-token2022",
+      "symbol": "POLYBEAR",
+      "decimals": 6,
+      "name": "POLYBEAR",
+      "coingeckoId": "polybear",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/polybear.webp",
+      "mintAddress": "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump"
+    },
+    {
       "id": "solana-mainnet:sol-token2022:cfPLN9WXD2BTkbZhRZMVXPmVSiRo44hJWRtnaC8ondo",
       "platform": "solana",
       "networkId": "solana-mainnet",
@@ -462909,6 +463038,18 @@
       "coingeckoId": "jd-com-ondo-tokenized-stock",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/jd-com-ondo-tokenized-stock.webp",
       "mintAddress": "E1aUS5nyv7kaBzdQzPVJW5zfaMgoUJpKYzdnFS2ondo"
+    },
+    {
+      "id": "solana-mainnet:sol-token2022:E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
+      "platform": "solana",
+      "networkId": "solana-mainnet",
+      "type": "sol-token2022",
+      "symbol": "FOLD",
+      "decimals": 6,
+      "name": "The Fold",
+      "coingeckoId": "the-fold",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/the-fold.webp",
+      "mintAddress": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump"
     },
     {
       "id": "solana-mainnet:sol-token2022:E2BLSv4tXo7qA4Pr3nkJqxyn6743peC7x8E9D5s8pump",
