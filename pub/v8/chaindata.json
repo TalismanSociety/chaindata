@@ -644,7 +644,12 @@
       "themeColor": "#ffffff",
       "blockExplorerUrls": ["https://etc.blockscout.com"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc.etcmc.xyz", "https://rpc.classix.dev", "https://etc.etcdesktop.com"]
+      "rpcs": [
+        "https://rpc.etcmc.xyz",
+        "https://rpc.classix.dev",
+        "https://geth-at.etc-network.info",
+        "https://etc.etcdesktop.com"
+      ]
     },
     {
       "id": "63",
@@ -660,7 +665,7 @@
       "themeColor": "#ffffff",
       "blockExplorerUrls": ["https://etc-mordor.blockscout.com"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc.mordor.etccooperative.org"]
+      "rpcs": ["https://geth-mordor.etc-network.info", "https://rpc.mordor.etccooperative.org"]
     },
     {
       "id": "66",
@@ -2373,22 +2378,6 @@
       "rpcs": ["https://zkrpc.testnet.telos.net"]
     },
     {
-      "id": "332",
-      "isTestnet": true,
-      "name": "Omax Testnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-      "nativeTokenId": "332:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "OMAX",
-        "name": "OMAX TESTCOIN"
-      },
-      "themeColor": "#ffffff",
-      "blockExplorerUrls": ["https://testnet.omaxscan.com"],
-      "platform": "ethereum",
-      "rpcs": ["https://testapi.omaxray.com"]
-    },
-    {
       "id": "336",
       "isDefault": true,
       "name": "Shiden",
@@ -2780,21 +2769,6 @@
       "rpcs": ["https://13882-60301.pph-server.de"]
     },
     {
-      "id": "499",
-      "isTestnet": true,
-      "name": "Rupaya",
-      "nativeTokenId": "499:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "RUPX",
-        "name": "Rupaya"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://scan.rupaya.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.rupaya.io"]
-    },
-    {
       "id": "512",
       "name": "Double-A Chain Mainnet",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aac.webp",
@@ -3135,8 +3109,7 @@
         "https://us-east.lycanchain.com",
         "https://us-west.lycanchain.com",
         "https://eu-north.lycanchain.com",
-        "https://eu-west.lycanchain.com",
-        "https://asia-southeast.lycanchain.com"
+        "https://eu-west.lycanchain.com"
       ]
     },
     {
@@ -3992,7 +3965,7 @@
       "themeColor": "#ffc80c",
       "blockExplorerUrls": ["https://scan.coredao.org"],
       "platform": "ethereum",
-      "rpcs": ["https://api.zan.top/core-mainnet", "https://rpc.ankr.com/core", "https://rpc.coredao.org"],
+      "rpcs": ["https://api.zan.top/core-mainnet", "https://rpc.coredao.org", "https://rpc.ankr.com/core"],
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
       }
@@ -10740,21 +10713,6 @@
         "https://ducx-mainnet-node2.rocknblock.io",
         "https://ducx-mainnet-node3.rocknblock.io"
       ]
-    },
-    {
-      "id": "26514",
-      "name": "Horizen Mainnet",
-      "nativeTokenId": "26514:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ETH",
-        "name": "Ether",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://horizen.calderaexplorer.xyz"],
-      "platform": "ethereum",
-      "rpcs": ["https://horizen.calderachain.xyz/http"]
     },
     {
       "id": "26888",
@@ -122174,17 +122132,6 @@
       "isDefault": true
     },
     {
-      "id": "26514:evm-native",
-      "platform": "ethereum",
-      "networkId": "26514",
-      "type": "evm-native",
-      "symbol": "ETH",
-      "decimals": 18,
-      "name": "Ether",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-      "isDefault": true
-    },
-    {
       "id": "266256:evm-native",
       "platform": "ethereum",
       "networkId": "266256",
@@ -126321,17 +126268,6 @@
       "name": "ApeCoin",
       "coingeckoId": "apecoin",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/apecoin.webp",
-      "isDefault": true
-    },
-    {
-      "id": "332:evm-native",
-      "platform": "ethereum",
-      "networkId": "332",
-      "type": "evm-native",
-      "symbol": "OMAX",
-      "decimals": 18,
-      "name": "OMAX TESTCOIN",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
       "isDefault": true
     },
     {
@@ -152145,16 +152081,6 @@
       "symbol": "NRG",
       "decimals": 18,
       "name": "Energi",
-      "isDefault": true
-    },
-    {
-      "id": "499:evm-native",
-      "platform": "ethereum",
-      "networkId": "499",
-      "type": "evm-native",
-      "symbol": "RUPX",
-      "decimals": 18,
-      "name": "Rupaya",
       "isDefault": true
     },
     {
