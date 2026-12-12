@@ -59,7 +59,7 @@
       "themeColor": "#765221",
       "blockExplorerUrls": ["https://exp.thaichain.org"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc.thaichain.org"],
+      "rpcs": ["https://rpc.dome.cloud", "https://rpc.thaichain.org"],
       "contracts": {
         "Multicall3": "0x0DaD6130e832c21719C5CE3bae93454E16A84826"
       }
@@ -3623,20 +3623,6 @@
       "rpcs": ["https://rpc1.newchain.newtonproject.org"]
     },
     {
-      "id": "1009",
-      "name": "Jumbochain Mainnet",
-      "nativeTokenId": "1009:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "JNFTC",
-        "name": "JNFTC"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://jumboscan.jumbochain.org"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc-datajumbo2.jumbochain.org", "https://rpc-datajumbo3.jumbochain.org"]
-    },
-    {
       "id": "1010",
       "name": "Evrice Network",
       "nativeTokenId": "1010:evm-native",
@@ -3755,7 +3741,7 @@
       "themeColor": "#ffffff",
       "blockExplorerUrls": ["https://humans.explorers.guru"],
       "platform": "ethereum",
-      "rpcs": ["https://humans-mainnet-evm.itrocket.net", "https://mainnet-humans-evm.konsortech.xyz"]
+      "rpcs": ["https://mainnet-humans-evm.konsortech.xyz"]
     },
     {
       "id": "1100",
@@ -4132,7 +4118,11 @@
       "blockExplorerUrls": ["https://moonriver.moonscan.io/"],
       "platform": "ethereum",
       "substrateChainId": "moonriver",
-      "rpcs": ["https://moonriver.api.onfinality.io/public", "https://moonriver.api.pocket.network"],
+      "rpcs": [
+        "https://rpc.api.moonriver.moonbeam.network",
+        "https://moonriver.api.onfinality.io/public",
+        "https://moonriver.api.pocket.network"
+      ],
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
       }
@@ -4155,7 +4145,7 @@
       "blockExplorerUrls": ["https://moonbase.moonscan.io/"],
       "platform": "ethereum",
       "substrateChainId": "moonbase-alpha-testnet",
-      "rpcs": ["https://moonbeam-alpha.api.onfinality.io/public"],
+      "rpcs": ["https://rpc.api.moonbase.moonbeam.network", "https://moonbeam-alpha.api.onfinality.io/public"],
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
       }
@@ -6100,6 +6090,20 @@
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
       }
+    },
+    {
+      "id": "2868",
+      "name": "HyperAGI Mainnet",
+      "nativeTokenId": "2868:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "HYPT",
+        "name": "Hyperdust"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://hyperscan.hyperagi.ai"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.hyperagi.network"]
     },
     {
       "id": "2999",
@@ -15916,22 +15920,6 @@
       "blockExplorerUrls": ["https://scope-sepolia.silicon.network"],
       "platform": "ethereum",
       "rpcs": ["https://silicon-testnet.nodeinfra.com"]
-    },
-    {
-      "id": "2030232745",
-      "isTestnet": true,
-      "name": "Lumia Beam Testnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lumia.webp",
-      "nativeTokenId": "2030232745:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "LUMIA",
-        "name": "Lumia"
-      },
-      "themeColor": "#0a0a0f",
-      "blockExplorerUrls": ["https://beam-explorer.lumia.org"],
-      "platform": "ethereum",
-      "rpcs": ["https://beam-rpc.lumia.org"]
     },
     {
       "id": "2046399126",
@@ -91172,16 +91160,6 @@
       "isDefault": true
     },
     {
-      "id": "1009:evm-native",
-      "platform": "ethereum",
-      "networkId": "1009",
-      "type": "evm-native",
-      "symbol": "JNFTC",
-      "decimals": 18,
-      "name": "JNFTC",
-      "isDefault": true
-    },
-    {
       "id": "10096:evm-native",
       "platform": "ethereum",
       "networkId": "10096",
@@ -118006,17 +117984,6 @@
       "isDefault": true
     },
     {
-      "id": "2030232745:evm-native",
-      "platform": "ethereum",
-      "networkId": "2030232745",
-      "type": "evm-native",
-      "symbol": "LUMIA",
-      "decimals": 18,
-      "name": "Lumia",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lumia.webp",
-      "isDefault": true
-    },
-    {
       "id": "2031:evm-native",
       "platform": "ethereum",
       "networkId": "2031",
@@ -125158,6 +125125,16 @@
       "name": "Ether",
       "coingeckoId": "weth",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/weth.webp",
+      "isDefault": true
+    },
+    {
+      "id": "2868:evm-native",
+      "platform": "ethereum",
+      "networkId": "2868",
+      "type": "evm-native",
+      "symbol": "HYPT",
+      "decimals": 18,
+      "name": "Hyperdust",
       "isDefault": true
     },
     {
