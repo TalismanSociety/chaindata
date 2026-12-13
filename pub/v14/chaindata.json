@@ -15446,6 +15446,20 @@
       "rpcs": ["https://api.zilliqa.com"]
     },
     {
+      "id": "32904",
+      "name": "Snowside",
+      "nativeTokenId": "32904:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "ECX",
+        "name": "ECash"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://explorer.snowside.network"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.snowside.network/mainnet"]
+    },
+    {
       "id": "33033",
       "name": "Entangle Mainnet",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ngl.svg",
@@ -15511,6 +15525,21 @@
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
       }
+    },
+    {
+      "id": "33160",
+      "isTestnet": true,
+      "name": "Snowside Testnet",
+      "nativeTokenId": "33160:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "ECX",
+        "name": "ECash"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://explorer-testnet.snowside.network"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.snowside.network/testnet"]
     },
     {
       "id": "33333",
@@ -25990,7 +26019,7 @@
       "specVersion": 134,
       "account": "*25519",
       "prefix": 2,
-      "rpcs": ["wss://kreivo.kippu.rocks/", "wss://rpc.kreivo.bloque.sh"],
+      "rpcs": ["wss://rpc.kreivo.bloque.sh", "wss://kreivo.kippu.rocks/"],
       "topology": {
         "type": "parachain",
         "relayId": "kusama",
@@ -26591,9 +26620,9 @@
       "account": "*25519",
       "prefix": 42,
       "rpcs": [
-        "wss://people-paseo.rotko.net",
         "wss://people-paseo.gatotech.network",
-        "wss://rpc.interweb-it.com/people-paseo"
+        "wss://rpc.interweb-it.com/people-paseo",
+        "wss://people-paseo.rotko.net"
       ],
       "hasCheckMetadataHash": true,
       "topology": {
@@ -174464,6 +174493,16 @@
       "isDefault": true
     },
     {
+      "id": "32904:evm-native",
+      "platform": "ethereum",
+      "networkId": "32904",
+      "type": "evm-native",
+      "symbol": "ECX",
+      "decimals": 18,
+      "name": "ECash",
+      "isDefault": true
+    },
+    {
       "id": "3300:evm-native",
       "platform": "ethereum",
       "networkId": "3300",
@@ -174692,6 +174731,16 @@
       "name": "ApeCoin",
       "coingeckoId": "apecoin",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/apecoin.webp",
+      "isDefault": true
+    },
+    {
+      "id": "33160:evm-native",
+      "platform": "ethereum",
+      "networkId": "33160",
+      "type": "evm-native",
+      "symbol": "ECX",
+      "decimals": 18,
+      "name": "ECash",
       "isDefault": true
     },
     {
