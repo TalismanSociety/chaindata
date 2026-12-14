@@ -4,7 +4,8 @@ minimumReleaseAge: 4320 # 3 days
 allowBuilds:
   esbuild: false
 minimumReleaseAgeExclude:
+  # first-party Talisman libraries, bumped here as soon as they are published
   - '@talismn/*'
 overrides:
-  # GHSA-ggr8-5vv4-36mx: write-package still asks for deepmerge-ts ^7
-  'write-package>deepmerge-ts': ^8.0.0
+  # GHSA-37g9-w4hg-h9qr: @talismn/balances and @talismn/chain-connectors pin viem 2.57.14, which pins ws 8.21.0
+  'viem@<2.58.0>ws': ^8.23.2
