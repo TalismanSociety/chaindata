@@ -7,5 +7,5 @@ minimumReleaseAgeExclude:
   # first-party Talisman libraries, bumped here as soon as they are published
   - '@talismn/*'
 overrides:
-  # GHSA-37g9-w4hg-h9qr: @talismn/balances and @talismn/chain-connectors pin viem 2.57.14, which pins ws 8.21.0
-  'viem@<2.58.0>ws': ^8.23.2
+  # GHSA-37g9-w4hg-h9qr: viem pins ws 8.21.0 before 2.58.10, and @talismn/balances and @talismn/chain-connectors pin viem 2.57.14
+  'viem@<2.58.10>ws': ^8.23.2
