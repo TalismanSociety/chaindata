@@ -234,20 +234,20 @@ importers:
         specifier: ^3.3.0
         version: 3.3.0
       '@talismn/balances':
-        specifier: 0.0.0-pr2798-20261204110527
-        version: 0.0.0-pr2798-20261204110527(@solana/sysvars@8.6.0(typescript@7.0.2))(typescript@7.0.2)
+        specifier: 0.0.0-pr2843-20261214040421
+        version: 0.0.0-pr2843-20261214040421(@solana/sysvars@8.6.0(typescript@7.0.2))(typescript@7.0.2)
       '@talismn/chain-connectors':
-        specifier: 0.0.0-pr2798-20261204110527
-        version: 0.0.0-pr2798-20261204110527(rxjs@7.8.2)(typescript@7.0.2)(zod@4.6.7)
+        specifier: 0.0.0-pr2843-20261214040421
+        version: 0.0.0-pr2843-20261214040421(rxjs@7.8.2)(typescript@7.0.2)(zod@4.6.7)
       '@talismn/chaindata-provider':
-        specifier: 0.0.0-pr2798-20261204110527
-        version: 0.0.0-pr2798-20261204110527
+        specifier: 0.0.0-pr2843-20261214040421
+        version: 0.0.0-pr2843-20261214040421
       '@talismn/crypto':
-        specifier: 1.2.0
-        version: 1.2.0
+        specifier: 0.0.0-pr2843-20261214040421
+        version: 0.0.0-pr2843-20261214040421
       '@talismn/sapi':
-        specifier: 3.0.0
-        version: 3.0.0(rxjs@7.8.2)
+        specifier: 0.0.0-pr2843-20261214040421
+        version: 0.0.0-pr2843-20261214040421(rxjs@7.8.2)
       '@talismn/scale':
         specifier: 3.0.0
         version: 3.0.0
@@ -748,13 +748,13 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@metaplex-foundation/mpl-token-metadata@3.4.0':
-    resolution: {integrity: sha512-AxBAYCK73JWxY3g9//z/C9krkR0t1orXZDknUPS4+GjwGH2vgPfsk04yfZ31Htka2AdS9YE/3wH7sMUBHKn9Rg==}
+  '@metaplex-foundation/mpl-token-metadata@4.0.0':
+    resolution: {integrity: sha512-LEHu0JbJ6rNRhYZLG3EqBd5B8MrdqlHiJMhKan19BzBYozM0HfwPv1GN+LstXvnCgzWikrulnDdyI/MH5gqvXw==}
     peerDependencies:
       '@metaplex-foundation/umi': '>= 0.8.2 <= 1'
 
-  '@metaplex-foundation/mpl-toolbox@0.10.0':
-    resolution: {integrity: sha512-84KD1L5cFyw5xnntHwL4uPwfcrkKSiwuDeypiVr92qCUFuF3ZENa2zlFVPu+pQcjTlod2LmEX3MhBmNjRMpdKg==}
+  '@metaplex-foundation/mpl-toolbox@0.12.0':
+    resolution: {integrity: sha512-Ar5OITCzsIWFCTD8W+5NdkaAkHGp79Hh96FI2xMu1qqTh2JvnXc+fEFs7u8AzUJf5YurT4Yhacm+UW8R+x3ztQ==}
     peerDependencies:
       '@metaplex-foundation/umi': '>= 0.8.2 <= 1'
 
@@ -805,6 +805,10 @@ packages:
 
   '@noble/hashes@2.4.0':
     resolution: {integrity: sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA==}
+    engines: {node: '>= 20.19.0'}
+
+  '@noble/post-quantum@0.7.1':
+    resolution: {integrity: sha512-+P9981IiAnVh+rmcubozzVwrEy3XsN/tMhTnvsjV9VDaYpOnNCqWqKo2FLWxbu92YHfjGIlE5XnW175UK+ln+Q==}
     engines: {node: '>= 20.19.0'}
 
   '@polkadot-api/cli@0.22.5':
@@ -1104,8 +1108,8 @@ packages:
       '@solana/zk-sdk':
         optional: true
 
-  '@solana-program/token-2022@0.20.0':
-    resolution: {integrity: sha512-MMi+1szfgSHUdtk1drBbQsMVdTOOdGjzgH9i3IN42EZC07x5ZrXcgraZanrFSoS+DnSlTF+vFVOvmFE38rQBXA==}
+  '@solana-program/token-2022@0.20.2':
+    resolution: {integrity: sha512-IjKcf7VB0b9F8Zpc6vyJpgL84X67bDr83ruJFEOtoDq+CdZk7enaMdF9jx8bX98mo6WiGyQaIQ4CymL+gmWKtg==}
     peerDependencies:
       '@solana/kit': ^8.5.0
       '@solana/sysvars': ^8.0.0
@@ -1915,28 +1919,24 @@ packages:
     resolution: {integrity: sha512-qGzCltMN05ohRRQAXB8TPWt+0Coz9Va266gr9nYN1qc/f/EIaup3VRg7b59mtRaeKTRcxreF20l/udCM/gOqNg==}
     engines: {node: '>=8'}
 
-  '@talismn/balances@0.0.0-pr2798-20261204110527':
-    resolution: {integrity: sha512-/BF5Wo7ARMAsSlFvQq62NSSLplWxVMKxW8wMFiYprAYtF5qL44VeGbu/eQczXLx5lchCNce6iSjNhiN18e3JWg==}
+  '@talismn/balances@0.0.0-pr2843-20261214040421':
+    resolution: {integrity: sha512-q996klSU/9+J/7a/AXz6qBLjD5pm1xxDdjiTFlVy3jJ4OZaggl0Zo0VLcy1v5MIMJhKCSML9qDzO1PCXhynRPw==}
     engines: {node: '>=20'}
 
-  '@talismn/chain-connectors@0.0.0-pr2798-20261204110527':
-    resolution: {integrity: sha512-qWKoQscdE5SlF4uxQWEGu6iA8t7rze0mPR80mwY2M0/CpW/edqY2Ze1r6XNlZzMaEuRLTqJ/COZqTDY3LGnRoA==}
+  '@talismn/chain-connectors@0.0.0-pr2843-20261214040421':
+    resolution: {integrity: sha512-a4i7LAuzkviriY89CeQZF/Xcb98Fvpt1qBtdY4sYwiLh33byk3jhhIJvX4dC3PSmbFfUlXO3BpkFhB61aDOQGQ==}
     engines: {node: '>=20'}
 
-  '@talismn/chaindata-provider@0.0.0-pr2798-20261204110527':
-    resolution: {integrity: sha512-SNfHyBKJGzr8PfS8XLn421hcunEl+cNtIBuR9CErUBz6uPUeaTx97EkB/D0K6R3tN3doYHAgGIGuF+m2H3+UJQ==}
+  '@talismn/chaindata-provider@0.0.0-pr2843-20261214040421':
+    resolution: {integrity: sha512-srlWM9cHNmw+VGCGQiKYBdkQQlWh32gZsXwtk9nieBPqrpcxIwZGKe8VhIvo4UXAq5A0pNxEfuKC+RVcaTGhgA==}
     engines: {node: '>=20'}
 
-  '@talismn/crypto@1.2.0':
-    resolution: {integrity: sha512-8SIqhpfau69UIJsBtL/SxjgM5+okpBQw9PhCW8lbdO3hj4eU/qCB05Ttl/vcEgNq29ilc1HTkAmh0ASEQBpA3w==}
+  '@talismn/crypto@0.0.0-pr2843-20261214040421':
+    resolution: {integrity: sha512-D7g1x+mMTB/Iyq640CTt9ZqR7dWhBKk/ANxABMn7wVsJq736r4cYxXp/Psiu1lL+/MxH2Zt2sS597TU+lofz6w==}
     engines: {node: '>=20'}
 
-  '@talismn/crypto@1.3.0':
-    resolution: {integrity: sha512-uRKhWHFkbHSJS1SLl5Sb/HiKAmLXCgURAt8d/z8Y9Evp9+PaNAxC9TfUT664/QBzv4dETL6gY/81buLNYnLeLw==}
-    engines: {node: '>=20'}
-
-  '@talismn/sapi@3.0.0':
-    resolution: {integrity: sha512-hS+NQt8CzCgXAzvXEedrUmQ5detHSpoZtvu/3z+JXVzQn7gFpUGBNV0AZZHCFGygjCpt0/s5WiRQYM/7IAXn2g==}
+  '@talismn/sapi@0.0.0-pr2843-20261214040421':
+    resolution: {integrity: sha512-RLbCAc6msxoj2qd6HYsVnus10H5svRvhIpSsi111U9fxxpxceb4ebCivJG6zuKkNo6ZZRulMspdWKtyPNZJtYw==}
     engines: {node: '>=20'}
     peerDependencies:
       rxjs: '>=7.8.0'
@@ -1945,12 +1945,16 @@ packages:
     resolution: {integrity: sha512-+3wbzXlHm1TzlnUahAfeN42D81E8/Cobqbm/h/uLWNTLgaRPqJnBPDB7fi8+7KFaK6UBFZdPLVyUq96oFiUrAA==}
     engines: {node: '>=20'}
 
-  '@talismn/token-rates@0.0.0-pr2798-20261204110527':
-    resolution: {integrity: sha512-y6VukzR7RPMkQzgaZliSv+Q63okr9sfKRmRzQBqvawT6iKE8zFUPG8ci0MZiiEr7l4TRc4NzmVKJs0GcIjNcJA==}
+  '@talismn/seeded-falcon@0.0.0-pr2843-20261214040421':
+    resolution: {integrity: sha512-T+4NlvMCMS3Eowqpv28sRRNVoeDCOzo0TjRuPJtCSQ2Sg+Jpr8l/pwhoMMVyiILY82dwINJXoN7Wz2Qrc4xbCw==}
     engines: {node: '>=20'}
 
-  '@talismn/util@2.3.0':
-    resolution: {integrity: sha512-WFfuoDmYfzxJam9EocwvIsATHSJPDXFTrfT3ooebCwAFmJi5cwXMTNdA9FLs8vonspNVdUS78iF04yhY+u0dlQ==}
+  '@talismn/token-rates@0.0.0-pr2843-20261214040421':
+    resolution: {integrity: sha512-qJ1GaFr8PhjYtPBglhBicxRni7/fTrsb+gq3A/mPDBF/V9VURlMUI9fDjkf1Q+V4Fl+R/UtQ6caEMt6XHIQcdQ==}
+    engines: {node: '>=20'}
+
+  '@talismn/util@0.0.0-pr2843-20261214040421':
+    resolution: {integrity: sha512-w7jSFz+Eq7y1Di7JQU4rOmxtKiwi6xkl7Ese8pHRRkxmSDj5NYObt/qoyratzO7xo2fUYsi1QKusviEEDsMkhA==}
     engines: {node: '>=20'}
 
   '@types/estree@1.0.10':
@@ -2309,9 +2313,9 @@ packages:
     resolution: {integrity: sha512-VP79XUPxV2CigYP3jWwAUFSku2aKqBH7uTAapFWCBqutsbmDo96KY5o8uh6U+/YSIn5OxJnXp73beVkpqMIGhA==}
     engines: {node: '>=18'}
 
-  mlkem@2.7.0:
-    resolution: {integrity: sha512-I2bcB5d6jtkdan6MLGOxObpUbidqv0ej+PhbCGnXUqmcGYZ6X8F0qBpU6HE4mvYc81NSznBrVDp+Uc808Ba2RA==}
-    engines: {node: '>=16.0.0'}
+  mlkem@3.1.0:
+    resolution: {integrity: sha512-c2t4WplR9yJ26srY2pI8k3pJdUhE4Z7RKmp89IS3DEQ+89nHGO+WbAk9b0lNrEnD90y3wBzCCEWJDgWJB/241g==}
+    engines: {node: '>=20.0.0'}
 
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
@@ -2476,16 +2480,16 @@ packages:
       typescript:
         optional: true
 
-  ox@0.14.59:
-    resolution: {integrity: sha512-Y+DPEQScTEGKteQATjtytE1JRQ5cg1R2+DvYQ/lbhUCm/xS9n0Jnkkf2AqQyIntefQxs8xY6dZ+kyNZ7zf2FzA==}
+  ox@0.14.67:
+    resolution: {integrity: sha512-6v6UlwgsmiyTujZp0aVDuN8uIBAtl/QZadBADFRZ2zp1+CM9TqDzd+rPKJ5PYvWPlCvz8JvoO9dTr42+1PhBhA==}
     peerDependencies:
       typescript: '>=5.4.0'
     peerDependenciesMeta:
       typescript:
         optional: true
 
-  p-queue@9.3.3:
-    resolution: {integrity: sha512-NXAOdnEe5FsZJfT4oK84lE1Y5cFFdWlRuOo5tww8DyNMxyRXwn39fIkUtNLKppcPC+UYU/bXujNCUGDv01y7CA==}
+  p-queue@9.3.5:
+    resolution: {integrity: sha512-Lki/zhXFVmDhesBUn/yHRLW9Bte7mE7xoFHzTR8sIomV7a2z+LxYAPkGvdfidNiu4fKSfjtawixxSHcZci5QcQ==}
     engines: {node: '>=20'}
 
   p-timeout@7.0.2:
@@ -2706,11 +2710,14 @@ packages:
       typescript:
         optional: true
 
-  viem@2.57.14:
-    resolution: {integrity: sha512-ctaSyx3I24va98H2PYz8C30FKXXo8Th/H6Wrn7za7N+RuPQHiL09zFedX6GZDCtz73YFLrf7YeVOgU5CUVByng==}
+  viem@2.58.10:
+    resolution: {integrity: sha512-/jbUhu/aKTMT7E//ooGfW1UH2kcGgs42INvx1+HhsY4DHeGFiom/NU5rI/Fzl01GsMuLaMc/TflEX425AGxe4A==}
     peerDependencies:
+      mppx: '>=0.17.0'
       typescript: '>=5.0.4'
     peerDependenciesMeta:
+      mppx:
+        optional: true
       typescript:
         optional: true
 
@@ -2745,6 +2752,18 @@ packages:
 
   ws@8.23.0:
     resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -3015,12 +3034,12 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@metaplex-foundation/mpl-token-metadata@3.4.0(@metaplex-foundation/umi@1.6.0)':
+  '@metaplex-foundation/mpl-token-metadata@4.0.0(@metaplex-foundation/umi@1.6.0)':
     dependencies:
-      '@metaplex-foundation/mpl-toolbox': 0.10.0(@metaplex-foundation/umi@1.6.0)
+      '@metaplex-foundation/mpl-toolbox': 0.12.0(@metaplex-foundation/umi@1.6.0)
       '@metaplex-foundation/umi': 1.6.0
 
-  '@metaplex-foundation/mpl-toolbox@0.10.0(@metaplex-foundation/umi@1.6.0)':
+  '@metaplex-foundation/mpl-toolbox@0.12.0(@metaplex-foundation/umi@1.6.0)':
     dependencies:
       '@metaplex-foundation/umi': 1.6.0
 
@@ -3073,6 +3092,12 @@ snapshots:
   '@noble/hashes@1.8.0': {}
 
   '@noble/hashes@2.4.0': {}
+
+  '@noble/post-quantum@0.7.1':
+    dependencies:
+      '@noble/ciphers': 2.4.0
+      '@noble/curves': 2.4.0
+      '@noble/hashes': 2.4.0
 
   '@polkadot-api/cli@0.22.5(esbuild@0.28.2)':
     dependencies:
@@ -3395,7 +3420,7 @@ snapshots:
       '@solana/kit': 8.3.0(typescript@7.0.2)
       '@solana/sysvars': 8.6.0(typescript@7.0.2)
 
-  '@solana-program/token-2022@0.20.0(@solana/kit@8.6.0(typescript@7.0.2))(@solana/sysvars@8.6.0(typescript@7.0.2))':
+  '@solana-program/token-2022@0.20.2(@solana/kit@8.6.0(typescript@7.0.2))(@solana/sysvars@8.6.0(typescript@7.0.2))':
     dependencies:
       '@solana-program/record': 0.6.0(@solana/kit@8.6.0(typescript@7.0.2))
       '@solana-program/system': 0.16.0(@solana/kit@8.6.0(typescript@7.0.2))
@@ -4405,61 +4430,63 @@ snapshots:
 
   '@supercharge/promise-pool@3.3.0': {}
 
-  '@talismn/balances@0.0.0-pr2798-20261204110527(@solana/sysvars@8.6.0(typescript@7.0.2))(typescript@7.0.2)':
+  '@talismn/balances@0.0.0-pr2843-20261214040421(@solana/sysvars@8.6.0(typescript@7.0.2))(typescript@7.0.2)':
     dependencies:
-      '@metaplex-foundation/mpl-token-metadata': 3.4.0(@metaplex-foundation/umi@1.6.0)
+      '@metaplex-foundation/mpl-token-metadata': 4.0.0(@metaplex-foundation/umi@1.6.0)
       '@metaplex-foundation/umi': 1.6.0
       '@polkadot-api/substrate-bindings': 0.21.2
       '@polkadot-api/utils': 0.4.0
       '@solana-program/system': 0.16.0(@solana/kit@8.6.0(typescript@7.0.2))
       '@solana-program/token': 0.18.0(@solana/kit@8.6.0(typescript@7.0.2))
-      '@solana-program/token-2022': 0.20.0(@solana/kit@8.6.0(typescript@7.0.2))(@solana/sysvars@8.6.0(typescript@7.0.2))
+      '@solana-program/token-2022': 0.20.2(@solana/kit@8.6.0(typescript@7.0.2))(@solana/sysvars@8.6.0(typescript@7.0.2))
       '@solana/kit': 8.6.0(typescript@7.0.2)
-      '@talismn/chain-connectors': 0.0.0-pr2798-20261204110527(rxjs@7.8.2)(typescript@7.0.2)(zod@4.6.7)
-      '@talismn/chaindata-provider': 0.0.0-pr2798-20261204110527
-      '@talismn/crypto': 1.3.0
-      '@talismn/sapi': 3.0.0(rxjs@7.8.2)
+      '@talismn/chain-connectors': 0.0.0-pr2843-20261214040421(rxjs@7.8.2)(typescript@7.0.2)(zod@4.6.7)
+      '@talismn/chaindata-provider': 0.0.0-pr2843-20261214040421
+      '@talismn/crypto': 0.0.0-pr2843-20261214040421
+      '@talismn/sapi': 0.0.0-pr2843-20261214040421(rxjs@7.8.2)
       '@talismn/scale': 3.0.0
-      '@talismn/token-rates': 0.0.0-pr2798-20261204110527(rxjs@7.8.2)(typescript@7.0.2)(zod@4.6.7)
-      '@talismn/util': 2.3.0
+      '@talismn/token-rates': 0.0.0-pr2843-20261214040421(rxjs@7.8.2)(typescript@7.0.2)(zod@4.6.7)
+      '@talismn/util': 0.0.0-pr2843-20261214040421
       anylogger: 1.0.11
       bignumber.js: 11.1.5
       lodash-es: 4.18.1
-      p-queue: 9.3.3
+      p-queue: 9.3.5
       rxjs: 7.8.2
       scale-ts: 1.6.1
-      viem: 2.57.14(typescript@7.0.2)(zod@4.6.7)
+      viem: 2.58.10(typescript@7.0.2)(zod@4.6.7)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@solana/sysvars'
       - '@solana/zk-sdk'
       - bufferutil
       - fastestsmallesttextencoderdecoder
+      - mppx
       - typescript
       - utf-8-validate
 
-  '@talismn/chain-connectors@0.0.0-pr2798-20261204110527(rxjs@7.8.2)(typescript@7.0.2)(zod@4.6.7)':
+  '@talismn/chain-connectors@0.0.0-pr2843-20261214040421(rxjs@7.8.2)(typescript@7.0.2)(zod@4.6.7)':
     dependencies:
       '@polkadot-api/substrate-client': 0.7.0
       '@polkadot-api/ws-provider': 0.9.2(rxjs@7.8.2)
       '@solana/kit': 8.6.0(typescript@7.0.2)
-      '@talismn/chaindata-provider': 0.0.0-pr2798-20261204110527
-      '@talismn/util': 2.3.0
+      '@talismn/chaindata-provider': 0.0.0-pr2843-20261214040421
+      '@talismn/util': 0.0.0-pr2843-20261214040421
       anylogger: 1.0.11
       lodash-es: 4.18.1
-      viem: 2.57.14(typescript@7.0.2)(zod@4.6.7)
+      viem: 2.58.10(typescript@7.0.2)(zod@4.6.7)
     transitivePeerDependencies:
       - bufferutil
       - fastestsmallesttextencoderdecoder
+      - mppx
       - rxjs
       - typescript
       - utf-8-validate
       - zod
 
-  '@talismn/chaindata-provider@0.0.0-pr2798-20261204110527':
+  '@talismn/chaindata-provider@0.0.0-pr2843-20261214040421':
     dependencies:
       '@scure/base': 2.4.0
-      '@talismn/util': 2.3.0
+      '@talismn/util': 0.0.0-pr2843-20261214040421
       anylogger: 1.0.11
       dexie: 4.4.7
       lodash-es: 4.18.1
@@ -4467,35 +4494,23 @@ snapshots:
       rxjs: 7.8.2
       zod: 4.6.7
 
-  '@talismn/crypto@1.2.0':
+  '@talismn/crypto@0.0.0-pr2843-20261214040421':
     dependencies:
       '@noble/ciphers': 2.4.0
       '@noble/curves': 2.4.0
       '@noble/hashes': 2.4.0
+      '@noble/post-quantum': 0.7.1
       '@scure/base': 2.4.0
       '@scure/bip32': 2.4.0
       '@scure/bip39': 2.4.0
       '@scure/sr25519': 2.4.0
+      '@talismn/seeded-falcon': 0.0.0-pr2843-20261214040421
       bech32: 2.0.0
       bs58check: 4.0.0
-      mlkem: 2.7.0
+      mlkem: 3.1.0
       scale-ts: 1.6.1
 
-  '@talismn/crypto@1.3.0':
-    dependencies:
-      '@noble/ciphers': 2.4.0
-      '@noble/curves': 2.4.0
-      '@noble/hashes': 2.4.0
-      '@scure/base': 2.4.0
-      '@scure/bip32': 2.4.0
-      '@scure/bip39': 2.4.0
-      '@scure/sr25519': 2.4.0
-      bech32: 2.0.0
-      bs58check: 4.0.0
-      mlkem: 2.7.0
-      scale-ts: 1.6.1
-
-  '@talismn/sapi@3.0.0(rxjs@7.8.2)':
+  '@talismn/sapi@0.0.0-pr2843-20261214040421(rxjs@7.8.2)':
     dependencies:
       '@polkadot-api/merkleize-metadata': 1.3.2
       '@polkadot-api/metadata-builders': 0.15.2
@@ -4516,22 +4531,25 @@ snapshots:
       anylogger: 1.0.11
       scale-ts: 1.6.1
 
-  '@talismn/token-rates@0.0.0-pr2798-20261204110527(rxjs@7.8.2)(typescript@7.0.2)(zod@4.6.7)':
+  '@talismn/seeded-falcon@0.0.0-pr2843-20261214040421': {}
+
+  '@talismn/token-rates@0.0.0-pr2843-20261214040421(rxjs@7.8.2)(typescript@7.0.2)(zod@4.6.7)':
     dependencies:
-      '@talismn/chain-connectors': 0.0.0-pr2798-20261204110527(rxjs@7.8.2)(typescript@7.0.2)(zod@4.6.7)
-      '@talismn/chaindata-provider': 0.0.0-pr2798-20261204110527
-      '@talismn/util': 2.3.0
+      '@talismn/chain-connectors': 0.0.0-pr2843-20261214040421(rxjs@7.8.2)(typescript@7.0.2)(zod@4.6.7)
+      '@talismn/chaindata-provider': 0.0.0-pr2843-20261214040421
+      '@talismn/util': 0.0.0-pr2843-20261214040421
       anylogger: 1.0.11
       scale-ts: 1.6.1
     transitivePeerDependencies:
       - bufferutil
       - fastestsmallesttextencoderdecoder
+      - mppx
       - rxjs
       - typescript
       - utf-8-validate
       - zod
 
-  '@talismn/util@2.3.0':
+  '@talismn/util@0.0.0-pr2843-20261214040421':
     dependencies:
       bignumber.js: 11.1.5
       lodash-es: 4.18.1
@@ -4772,6 +4790,10 @@ snapshots:
     dependencies:
       ws: 8.21.0
 
+  isows@1.0.7(ws@8.23.1):
+    dependencies:
+      ws: 8.23.1
+
   js-tokens@4.0.0: {}
 
   lint-staged@17.6.2:
@@ -4801,7 +4823,7 @@ snapshots:
 
   mimic-function@5.0.1: {}
 
-  mlkem@2.7.0: {}
+  mlkem@3.1.0: {}
 
   ms@2.1.3: {}
 
@@ -4854,7 +4876,7 @@ snapshots:
     transitivePeerDependencies:
       - zod
 
-  ox@0.14.59(typescript@7.0.2)(zod@4.6.7):
+  ox@0.14.67(typescript@7.0.2)(zod@4.6.7):
     dependencies:
       '@adraffy/ens-normalize': 1.11.1
       '@noble/ciphers': 1.3.0
@@ -4869,7 +4891,7 @@ snapshots:
     transitivePeerDependencies:
       - zod
 
-  p-queue@9.3.3:
+  p-queue@9.3.5:
     dependencies:
       eventemitter3: 5.0.4
       p-timeout: 7.0.2
@@ -5168,16 +5190,16 @@ snapshots:
       - utf-8-validate
       - zod
 
-  viem@2.57.14(typescript@7.0.2)(zod@4.6.7):
+  viem@2.58.10(typescript@7.0.2)(zod@4.6.7):
     dependencies:
       '@noble/curves': 1.9.1
       '@noble/hashes': 1.8.0
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
       abitype: 1.2.3(typescript@7.0.2)(zod@4.6.7)
-      isows: 1.0.7(ws@8.21.0)
-      ox: 0.14.59(typescript@7.0.2)(zod@4.6.7)
-      ws: 8.21.0
+      isows: 1.0.7(ws@8.23.1)
+      ox: 0.14.67(typescript@7.0.2)(zod@4.6.7)
+      ws: 8.23.1
     optionalDependencies:
       typescript: 7.0.2
     transitivePeerDependencies:
@@ -5210,6 +5232,8 @@ snapshots:
   ws@8.21.0: {}
 
   ws@8.23.0: {}
+
+  ws@8.23.1: {}
 
   yaml@2.9.1: {}
 
