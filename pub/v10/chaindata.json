@@ -281,6 +281,23 @@
       "rpcs": ["https://api-testnet.elastos.io/eth"]
     },
     {
+      "id": "22",
+      "name": "ELA-DID-Sidechain Mainnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/elastos.webp",
+      "nativeTokenId": "22:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "ELA",
+        "name": "Elastos",
+        "coingeckoId": "elastos",
+        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/elastos.webp"
+      },
+      "themeColor": "#ffffff",
+      "blockExplorerUrls": [],
+      "platform": "ethereum",
+      "rpcs": ["https://api.elastos.io/eid"]
+    },
+    {
       "id": "25",
       "name": "Cronos Mainnet",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/25.webp",
@@ -2474,7 +2491,7 @@
       "themeColor": "#505050",
       "blockExplorerUrls": ["https://explorer.goliath.net"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc.goliath.net"]
+      "rpcs": ["https://rpc.onyx.org", "https://rpc.goliath.net"]
     },
     {
       "id": "329",
@@ -4002,7 +4019,8 @@
       "rpcs": [
         "https://rpc.talisman.xyz/bittensor-evm",
         "https://lite.chain.opentensor.ai",
-        "https://entrypoint-finney.opentensor.ai"
+        "https://entrypoint-finney.opentensor.ai",
+        "https://rpc.iteradian.com/rpc/public/bittensor-evm"
       ]
     },
     {
@@ -5198,7 +5216,7 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "substrateChainId": "vflow",
-      "rpcs": ["https://vflow-rpc.zkverify.io"]
+      "rpcs": ["https://vflow-rpc.zkverify.io", "https://vflow-rpc.n.dwellir.com", "https://rpc.ankr.com/vflow_mainnet"]
     },
     {
       "id": "1409",
@@ -6521,23 +6539,6 @@
       "rpcs": ["https://polytopia.org:8545"]
     },
     {
-      "id": "2016",
-      "name": "MainnetZ Mainnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/2016.webp",
-      "nativeTokenId": "2016:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "NetZ",
-        "name": "MainnetZ",
-        "coingeckoId": "mainnetz",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mainnetz.webp"
-      },
-      "themeColor": "#fbf8ee",
-      "blockExplorerUrls": ["https://explorer.mainnetz.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://mainnet-rpc.mainnetz.io"]
-    },
-    {
       "id": "2017",
       "isTestnet": true,
       "name": "Adiri",
@@ -6633,21 +6634,6 @@
       "blockExplorerUrls": ["https://testnet.edgscan.live"],
       "platform": "ethereum",
       "rpcs": ["https://beresheet-evm.jelliedowl.net"]
-    },
-    {
-      "id": "2024",
-      "isTestnet": true,
-      "name": "Swan Saturn Testnet",
-      "nativeTokenId": "2024:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "sETH",
-        "name": "SWANETH"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": [],
-      "platform": "ethereum",
-      "rpcs": ["https://saturn-rpc.swanchain.io"]
     },
     {
       "id": "2025",
@@ -8192,7 +8178,7 @@
       "themeColor": "#505050",
       "blockExplorerUrls": ["https://haustscan.com"],
       "platform": "ethereum",
-      "rpcs": ["https://haust-network-rpc.eu-north-2.gateway.fm"]
+      "rpcs": ["https://rpc.haust.gateway.fm"]
     },
     {
       "id": "3885",
@@ -11121,11 +11107,11 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "rpcs": [
-        "https://rpc.swiftnodes.io/rpc/evmos",
         "https://jsonrpc-evmos.goldenratiostaking.net",
         "https://json-rpc.evmos.blockhunters.org",
         "https://evmos-json.qubelabs.io",
-        "https://evmosevm.rpc.stakin-nodes.com"
+        "https://evmosevm.rpc.stakin-nodes.com",
+        "https://alphab.ai/rpc/eth/evmos"
       ]
     },
     {
@@ -18501,22 +18487,6 @@
       "rpcs": ["https://testnet-rpc.helachain.com"]
     },
     {
-      "id": "685685",
-      "isTestnet": true,
-      "name": "Gensyn Testnet",
-      "nativeTokenId": "685685:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ETH",
-        "name": "Ether",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://gensyn-testnet.explorer.alchemy.com"],
-      "platform": "ethereum",
-      "rpcs": ["https://gensyn-testnet.g.alchemy.com/public"]
-    },
-    {
       "id": "685689",
       "name": "Gensyn Mainnet",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/685689.webp",
@@ -23544,8 +23514,8 @@
         "wss://rpc-collectives-polkadot.luckyfriday.io",
         "wss://polkadot-collectives-rpc.polkadot.io",
         "wss://dot-rpc.stakeworld.io/collectives",
-        "wss://collectives.api.onfinality.io/public-ws",
-        "wss://collectives-polkadot-rpc.n.dwellir.com"
+        "wss://collectives-polkadot-rpc.n.dwellir.com",
+        "wss://collectives-polkadot.rotko.net"
       ],
       "hasCheckMetadataHash": true,
       "topology": {
@@ -113054,18 +113024,6 @@
       "isDefault": true
     },
     {
-      "id": "2016:evm-native",
-      "platform": "ethereum",
-      "networkId": "2016",
-      "type": "evm-native",
-      "symbol": "NetZ",
-      "decimals": 18,
-      "name": "MainnetZ",
-      "coingeckoId": "mainnetz",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mainnetz.webp",
-      "isDefault": true
-    },
-    {
       "id": "2017:evm-native",
       "platform": "ethereum",
       "networkId": "2017",
@@ -113599,16 +113557,6 @@
       "symbol": "XN",
       "decimals": 18,
       "name": "XN",
-      "isDefault": true
-    },
-    {
-      "id": "2024:evm-native",
-      "platform": "ethereum",
-      "networkId": "2024",
-      "type": "evm-native",
-      "symbol": "sETH",
-      "decimals": 18,
-      "name": "SWANETH",
       "isDefault": true
     },
     {
@@ -114597,6 +114545,18 @@
       "name": "Sama Token",
       "coingeckoId": "exosama-network",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/exosama-network.webp",
+      "isDefault": true
+    },
+    {
+      "id": "22:evm-native",
+      "platform": "ethereum",
+      "networkId": "22",
+      "type": "evm-native",
+      "symbol": "ELA",
+      "decimals": 18,
+      "name": "Elastos",
+      "coingeckoId": "elastos",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/elastos.webp",
       "isDefault": true
     },
     {
@@ -193254,17 +193214,6 @@
       "name": "Nexpace",
       "coingeckoId": "nexpace",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/nexpace.webp",
-      "isDefault": true
-    },
-    {
-      "id": "685685:evm-native",
-      "platform": "ethereum",
-      "networkId": "685685",
-      "type": "evm-native",
-      "symbol": "ETH",
-      "decimals": 18,
-      "name": "Ether",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
       "isDefault": true
     },
     {

@@ -3516,7 +3516,8 @@
       "rpcs": [
         "https://rpc.talisman.xyz/bittensor-evm",
         "https://lite.chain.opentensor.ai",
-        "https://entrypoint-finney.opentensor.ai"
+        "https://entrypoint-finney.opentensor.ai",
+        "https://rpc.iteradian.com/rpc/public/bittensor-evm"
       ]
     },
     {
@@ -4413,7 +4414,7 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "substrateChainId": "vflow",
-      "rpcs": ["https://vflow-rpc.zkverify.io"]
+      "rpcs": ["https://vflow-rpc.zkverify.io", "https://vflow-rpc.n.dwellir.com", "https://rpc.ankr.com/vflow_mainnet"]
     },
     {
       "id": "1409",
@@ -5296,26 +5297,6 @@
       "rpcs": ["https://rpc.lydiacoins.com"]
     },
     {
-      "id": "1996",
-      "name": "Sanko",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/1996.webp",
-      "nativeTokenId": "1996:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "DMT",
-        "name": "DMT",
-        "coingeckoId": "dream-machine-token",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dream-machine-token.webp"
-      },
-      "themeColor": "#c3b650",
-      "blockExplorerUrls": ["https://explorer.sanko.xyz"],
-      "platform": "ethereum",
-      "rpcs": ["https://mainnet.sanko.xyz"],
-      "contracts": {
-        "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
-      }
-    },
-    {
       "id": "2000",
       "name": "Dogechain Mainnet",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/2000.webp",
@@ -5484,21 +5465,6 @@
       "blockExplorerUrls": ["https://testnet.edgscan.live"],
       "platform": "ethereum",
       "rpcs": ["https://beresheet-evm.jelliedowl.net"]
-    },
-    {
-      "id": "2024",
-      "isTestnet": true,
-      "name": "Swan Saturn Testnet",
-      "nativeTokenId": "2024:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "sETH",
-        "name": "SWANETH"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": [],
-      "platform": "ethereum",
-      "rpcs": ["https://saturn-rpc.swanchain.io"]
     },
     {
       "id": "2025",
@@ -9028,11 +8994,11 @@
       "blockExplorerUrls": ["https://escan.live"],
       "platform": "ethereum",
       "rpcs": [
-        "https://rpc.swiftnodes.io/rpc/evmos",
         "https://jsonrpc-evmos.goldenratiostaking.net",
         "https://json-rpc.evmos.blockhunters.org",
         "https://evmos-json.qubelabs.io",
-        "https://evmosevm.rpc.stakin-nodes.com"
+        "https://evmosevm.rpc.stakin-nodes.com",
+        "https://alphab.ai/rpc/eth/evmos"
       ]
     },
     {
@@ -18930,8 +18896,8 @@
         "wss://rpc-collectives-polkadot.luckyfriday.io",
         "wss://polkadot-collectives-rpc.polkadot.io",
         "wss://dot-rpc.stakeworld.io/collectives",
-        "wss://collectives.api.onfinality.io/public-ws",
-        "wss://collectives-polkadot-rpc.n.dwellir.com"
+        "wss://collectives-polkadot-rpc.n.dwellir.com",
+        "wss://collectives-polkadot.rotko.net"
       ],
       "hasCheckMetadataHash": true,
       "topology": {
@@ -114761,54 +114727,6 @@
       "isDefault": true
     },
     {
-      "id": "1996:evm-erc20:0x13d675bc5e659b11cfa331594cf35a20815dcf02",
-      "platform": "ethereum",
-      "networkId": "1996",
-      "type": "evm-erc20",
-      "symbol": "USDC",
-      "decimals": 6,
-      "name": "USD Coin",
-      "coingeckoId": "sanko-bridged-usdc-sanko",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sanko-bridged-usdc-sanko.webp",
-      "contractAddress": "0x13d675bc5e659b11cfa331594cf35a20815dcf02"
-    },
-    {
-      "id": "1996:evm-erc20:0x754cdad6f5821077d6915004be2ce05f93d176f8",
-      "platform": "ethereum",
-      "networkId": "1996",
-      "type": "evm-erc20",
-      "symbol": "WDMT",
-      "decimals": 18,
-      "name": "Wrapped DMT",
-      "coingeckoId": "wrapped-dmt",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-dmt.webp",
-      "contractAddress": "0x754cdad6f5821077d6915004be2ce05f93d176f8"
-    },
-    {
-      "id": "1996:evm-erc20:0xe01e3b20c5819cf919f7f1a2b4c18bbfd222f376",
-      "platform": "ethereum",
-      "networkId": "1996",
-      "type": "evm-erc20",
-      "symbol": "WETH",
-      "decimals": 18,
-      "name": "Wrapped Ether",
-      "coingeckoId": "sanko-bridged-weth-sanko",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/sanko-bridged-weth-sanko.webp",
-      "contractAddress": "0xe01e3b20c5819cf919f7f1a2b4c18bbfd222f376"
-    },
-    {
-      "id": "1996:evm-native",
-      "platform": "ethereum",
-      "networkId": "1996",
-      "type": "evm-native",
-      "symbol": "DMT",
-      "decimals": 18,
-      "name": "DMT",
-      "coingeckoId": "dream-machine-token",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dream-machine-token.webp",
-      "isDefault": true
-    },
-    {
       "id": "19991:evm-native",
       "platform": "ethereum",
       "networkId": "19991",
@@ -116064,16 +115982,6 @@
       "symbol": "XN",
       "decimals": 18,
       "name": "XN",
-      "isDefault": true
-    },
-    {
-      "id": "2024:evm-native",
-      "platform": "ethereum",
-      "networkId": "2024",
-      "type": "evm-native",
-      "symbol": "sETH",
-      "decimals": 18,
-      "name": "SWANETH",
       "isDefault": true
     },
     {

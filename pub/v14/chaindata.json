@@ -280,6 +280,23 @@
       "rpcs": ["https://api-testnet.elastos.io/eth"]
     },
     {
+      "id": "22",
+      "name": "ELA-DID-Sidechain Mainnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/elastos.webp",
+      "nativeTokenId": "22:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "ELA",
+        "name": "Elastos",
+        "coingeckoId": "elastos",
+        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/elastos.webp"
+      },
+      "themeColor": "#ffffff",
+      "blockExplorerUrls": [],
+      "platform": "ethereum",
+      "rpcs": ["https://api.elastos.io/eid"]
+    },
+    {
       "id": "25",
       "name": "Cronos Mainnet",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/25.webp",
@@ -2570,7 +2587,7 @@
       "themeColor": "#505050",
       "blockExplorerUrls": ["https://explorer.goliath.net"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc.goliath.net"]
+      "rpcs": ["https://rpc.onyx.org", "https://rpc.goliath.net"]
     },
     {
       "id": "329",
@@ -4253,7 +4270,8 @@
       "rpcs": [
         "https://rpc.talisman.xyz/bittensor-evm",
         "https://lite.chain.opentensor.ai",
-        "https://entrypoint-finney.opentensor.ai"
+        "https://entrypoint-finney.opentensor.ai",
+        "https://rpc.iteradian.com/rpc/public/bittensor-evm"
       ],
       "contracts": {
         "Erc20Aggregator": "0xa70254484A7C1AD788413bb9814728bD9F297337",
@@ -5617,7 +5635,7 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "substrateChainId": "vflow",
-      "rpcs": ["https://vflow-rpc.zkverify.io"]
+      "rpcs": ["https://vflow-rpc.zkverify.io", "https://vflow-rpc.n.dwellir.com", "https://rpc.ankr.com/vflow_mainnet"]
     },
     {
       "id": "1409",
@@ -6939,26 +6957,6 @@
       "rpcs": ["https://main.ekta.io"]
     },
     {
-      "id": "1996",
-      "name": "Sanko",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/1996.webp",
-      "nativeTokenId": "1996:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "DMT",
-        "name": "DMT",
-        "coingeckoId": "dream-machine-token",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dream-machine-token.webp"
-      },
-      "themeColor": "#c3b650",
-      "blockExplorerUrls": ["https://explorer.sanko.xyz"],
-      "platform": "ethereum",
-      "rpcs": ["https://mainnet.sanko.xyz"],
-      "contracts": {
-        "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
-      }
-    },
-    {
       "id": "1999",
       "isTestnet": true,
       "name": "STO Chain Testnet",
@@ -7044,23 +7042,6 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "rpcs": ["https://polytopia.org:8545"]
-    },
-    {
-      "id": "2016",
-      "name": "MainnetZ Mainnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/2016.webp",
-      "nativeTokenId": "2016:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "NetZ",
-        "name": "MainnetZ",
-        "coingeckoId": "mainnetz",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mainnetz.webp"
-      },
-      "themeColor": "#fbf8ee",
-      "blockExplorerUrls": ["https://explorer.mainnetz.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://mainnet-rpc.mainnetz.io"]
     },
     {
       "id": "2017",
@@ -7157,21 +7138,6 @@
       "blockExplorerUrls": ["https://testnet.edgscan.live"],
       "platform": "ethereum",
       "rpcs": ["https://beresheet-evm.jelliedowl.net"]
-    },
-    {
-      "id": "2024",
-      "isTestnet": true,
-      "name": "Swan Saturn Testnet",
-      "nativeTokenId": "2024:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "sETH",
-        "name": "SWANETH"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": [],
-      "platform": "ethereum",
-      "rpcs": ["https://saturn-rpc.swanchain.io"]
     },
     {
       "id": "2025",
@@ -7287,21 +7253,6 @@
       "platform": "ethereum",
       "substrateChainId": "neuroweb",
       "rpcs": ["https://astrosat.origintrail.network"]
-    },
-    {
-      "id": "2049",
-      "name": "Movo Smart Chain Mainnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/movo.webp",
-      "nativeTokenId": "2049:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "MOVO",
-        "name": "Movo Smart Chain"
-      },
-      "themeColor": "#eb1a23",
-      "blockExplorerUrls": ["https://movoscan.com"],
-      "platform": "ethereum",
-      "rpcs": ["https://msc-rpc.movoscan.com"]
     },
     {
       "id": "2064",
@@ -9050,7 +9001,7 @@
       "themeColor": "#505050",
       "blockExplorerUrls": ["https://haustscan.com"],
       "platform": "ethereum",
-      "rpcs": ["https://haust-network-rpc.eu-north-2.gateway.fm"]
+      "rpcs": ["https://rpc.haust.gateway.fm"]
     },
     {
       "id": "3885",
@@ -12497,11 +12448,11 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "rpcs": [
-        "https://rpc.swiftnodes.io/rpc/evmos",
         "https://jsonrpc-evmos.goldenratiostaking.net",
         "https://json-rpc.evmos.blockhunters.org",
         "https://evmos-json.qubelabs.io",
-        "https://evmosevm.rpc.stakin-nodes.com"
+        "https://evmosevm.rpc.stakin-nodes.com",
+        "https://alphab.ai/rpc/eth/evmos"
       ]
     },
     {
@@ -18872,22 +18823,6 @@
       "rpcs": ["https://gtn.stabilityprotocol.com"]
     },
     {
-      "id": "101089",
-      "isTestnet": true,
-      "name": "Xitcoin Testnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xitcoin.webp",
-      "nativeTokenId": "101089:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "XTC",
-        "name": "Xitcoin"
-      },
-      "themeColor": "#fb8d05",
-      "blockExplorerUrls": ["https://evm-explorer-testnet.xitcoin.org"],
-      "platform": "ethereum",
-      "rpcs": ["https://evm-rpc-testnet.xitchain.com"]
-    },
-    {
       "id": "101101",
       "name": "Vordium",
       "nativeTokenId": "101101:evm-native",
@@ -21172,22 +21107,6 @@
       "blockExplorerUrls": ["https://testnet-blockexplorer.helachain.com"],
       "platform": "ethereum",
       "rpcs": ["https://testnet-rpc.helachain.com"]
-    },
-    {
-      "id": "685685",
-      "isTestnet": true,
-      "name": "Gensyn Testnet",
-      "nativeTokenId": "685685:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ETH",
-        "name": "Ether",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://gensyn-testnet.explorer.alchemy.com"],
-      "platform": "ethereum",
-      "rpcs": ["https://gensyn-testnet.g.alchemy.com/public"]
     },
     {
       "id": "685689",
@@ -24031,22 +23950,6 @@
       }
     },
     {
-      "id": "1570754601",
-      "isTestnet": true,
-      "name": "Haust Testnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/haust.svg",
-      "nativeTokenId": "1570754601:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "HAUST",
-        "name": "HAUST"
-      },
-      "themeColor": "#46fff4",
-      "blockExplorerUrls": ["https://haust-testnet-blockscout.eu-north-2.gateway.fm"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc-test.haust.network"]
-    },
-    {
       "id": "1666600000",
       "name": "Harmony Mainnet Shard 0",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/1666600000.webp",
@@ -26840,8 +26743,8 @@
         "wss://rpc-collectives-polkadot.luckyfriday.io",
         "wss://polkadot-collectives-rpc.polkadot.io",
         "wss://dot-rpc.stakeworld.io/collectives",
-        "wss://collectives.api.onfinality.io/public-ws",
-        "wss://collectives-polkadot-rpc.n.dwellir.com"
+        "wss://collectives-polkadot-rpc.n.dwellir.com",
+        "wss://collectives-polkadot.rotko.net"
       ],
       "hasCheckMetadataHash": true,
       "topology": {
@@ -115200,17 +115103,6 @@
       "isDefault": true
     },
     {
-      "id": "101089:evm-native",
-      "platform": "ethereum",
-      "networkId": "101089",
-      "type": "evm-native",
-      "symbol": "XTC",
-      "decimals": 18,
-      "name": "Xitcoin",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xitcoin.webp",
-      "isDefault": true
-    },
-    {
       "id": "101101:evm-native",
       "platform": "ethereum",
       "networkId": "101101",
@@ -136937,17 +136829,6 @@
       "isDefault": true
     },
     {
-      "id": "1570754601:evm-native",
-      "platform": "ethereum",
-      "networkId": "1570754601",
-      "type": "evm-native",
-      "symbol": "HAUST",
-      "decimals": 18,
-      "name": "HAUST",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/haust.svg",
-      "isDefault": true
-    },
-    {
       "id": "1576:evm-native",
       "platform": "ethereum",
       "networkId": "1576",
@@ -150496,18 +150377,6 @@
       "isDefault": true
     },
     {
-      "id": "1996:evm-native",
-      "platform": "ethereum",
-      "networkId": "1996",
-      "type": "evm-native",
-      "symbol": "DMT",
-      "decimals": 18,
-      "name": "DMT",
-      "coingeckoId": "dream-machine-token",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/dream-machine-token.webp",
-      "isDefault": true
-    },
-    {
       "id": "19966:evm-native",
       "platform": "ethereum",
       "networkId": "19966",
@@ -151228,18 +151097,6 @@
       "isDefault": true
     },
     {
-      "id": "2016:evm-native",
-      "platform": "ethereum",
-      "networkId": "2016",
-      "type": "evm-native",
-      "symbol": "NetZ",
-      "decimals": 18,
-      "name": "MainnetZ",
-      "coingeckoId": "mainnetz",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/mainnetz.webp",
-      "isDefault": true
-    },
-    {
       "id": "2017:evm-native",
       "platform": "ethereum",
       "networkId": "2017",
@@ -151786,16 +151643,6 @@
       "isDefault": true
     },
     {
-      "id": "2024:evm-native",
-      "platform": "ethereum",
-      "networkId": "2024",
-      "type": "evm-native",
-      "symbol": "sETH",
-      "decimals": 18,
-      "name": "SWANETH",
-      "isDefault": true
-    },
-    {
       "id": "20240603:evm-native",
       "platform": "ethereum",
       "networkId": "20240603",
@@ -152304,17 +152151,6 @@
       "name": "sFUEL",
       "coingeckoId": "skale",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/skale.webp",
-      "isDefault": true
-    },
-    {
-      "id": "2049:evm-native",
-      "platform": "ethereum",
-      "networkId": "2049",
-      "type": "evm-native",
-      "symbol": "MOVO",
-      "decimals": 18,
-      "name": "Movo Smart Chain",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/movo.webp",
       "isDefault": true
     },
     {
@@ -152918,6 +152754,18 @@
       "name": "Sama Token",
       "coingeckoId": "exosama-network",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/exosama-network.webp",
+      "isDefault": true
+    },
+    {
+      "id": "22:evm-native",
+      "platform": "ethereum",
+      "networkId": "22",
+      "type": "evm-native",
+      "symbol": "ELA",
+      "decimals": 18,
+      "name": "Elastos",
+      "coingeckoId": "elastos",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/elastos.webp",
       "isDefault": true
     },
     {
@@ -324788,17 +324636,6 @@
       "name": "Nexpace",
       "coingeckoId": "nexpace",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/nexpace.webp",
-      "isDefault": true
-    },
-    {
-      "id": "685685:evm-native",
-      "platform": "ethereum",
-      "networkId": "685685",
-      "type": "evm-native",
-      "symbol": "ETH",
-      "decimals": 18,
-      "name": "Ether",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
       "isDefault": true
     },
     {
