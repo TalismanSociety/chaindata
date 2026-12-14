@@ -3145,21 +3145,6 @@
       "rpcs": ["https://mainnet.rpc.river.build", "https://towns-mainnet.calderachain.xyz/http"]
     },
     {
-      "id": "565",
-      "isTestnet": true,
-      "name": "Prometheuz Testnet",
-      "nativeTokenId": "565:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "PYRE",
-        "name": "Pyre"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://explorer.testnet.prometheuz.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://explorer.testnet.prometheuz.io"]
-    },
-    {
       "id": "567",
       "name": "Validium Network",
       "nativeTokenId": "567:evm-native",
@@ -11722,11 +11707,7 @@
       "themeColor": "#686e6e",
       "blockExplorerUrls": ["https://plasmascan.to"],
       "platform": "ethereum",
-      "rpcs": [
-        "https://plasma.api.onfinality.io/public",
-        "https://rpc.swiftnodes.io/rpc/plasma",
-        "https://rpc.plasma.to"
-      ]
+      "rpcs": ["https://plasma.api.onfinality.io/public", "https://rpc.plasma.to"]
     },
     {
       "id": "9746",
@@ -12266,6 +12247,21 @@
       "blockExplorerUrls": ["https://blockscout-test.anq.world"],
       "platform": "ethereum",
       "rpcs": ["https://rpc-public-test.anq.world"]
+    },
+    {
+      "id": "11451",
+      "name": "eGold Chain",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/egoldchain.webp",
+      "nativeTokenId": "11451:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "XAU",
+        "name": "Aurum"
+      },
+      "themeColor": "#f3b548",
+      "blockExplorerUrls": ["https://egoldscan.io"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.egoldchain.com"]
     },
     {
       "id": "11501",
@@ -13401,10 +13397,10 @@
       "blockExplorerUrls": ["https://www.1moneynetwork.com/explorer"],
       "platform": "ethereum",
       "rpcs": [
-        "https://rpc3.mainnet.1money.network",
         "https://rpc.mainnet.1money.network",
         "https://rpc1.mainnet.1money.network",
-        "https://rpc2.mainnet.1money.network"
+        "https://rpc2.mainnet.1money.network",
+        "https://rpc3.mainnet.1money.network"
       ]
     },
     {
@@ -23623,7 +23619,7 @@
       "specVersion": 132,
       "account": "*25519",
       "prefix": 2,
-      "rpcs": ["wss://rpc.kreivo.bloque.sh", "wss://kreivo.kippu.rocks/"],
+      "rpcs": ["wss://kreivo.kippu.rocks/", "wss://rpc.kreivo.bloque.sh"],
       "topology": {
         "type": "parachain",
         "relayId": "kusama",
@@ -95301,6 +95297,17 @@
       "symbol": "ION",
       "decimals": 4,
       "name": "ION",
+      "isDefault": true
+    },
+    {
+      "id": "11451:evm-native",
+      "platform": "ethereum",
+      "networkId": "11451",
+      "type": "evm-native",
+      "symbol": "XAU",
+      "decimals": 18,
+      "name": "Aurum",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/egoldchain.webp",
       "isDefault": true
     },
     {
@@ -206285,16 +206292,6 @@
       "symbol": "tEVO",
       "decimals": 18,
       "name": "Testnet EVO",
-      "isDefault": true
-    },
-    {
-      "id": "565:evm-native",
-      "platform": "ethereum",
-      "networkId": "565",
-      "type": "evm-native",
-      "symbol": "PYRE",
-      "decimals": 18,
-      "name": "Pyre",
       "isDefault": true
     },
     {
