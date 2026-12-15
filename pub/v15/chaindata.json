@@ -11352,21 +11352,6 @@
       ]
     },
     {
-      "id": "5169",
-      "isDefault": false,
-      "name": "Smart Layer Network",
-      "nativeTokenId": "5169:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "SU",
-        "name": "Service Unit Token"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://explorer.main.smartlayer.network"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.main.smartlayer.network"]
-    },
-    {
       "id": "5232",
       "isDefault": false,
       "name": "LiterMark Chain",
@@ -12533,30 +12518,7 @@
       "themeColor": "#ffffff",
       "blockExplorerUrls": ["https://zetascan.com"],
       "platform": "ethereum",
-      "rpcs": [
-        "https://zetachain-evm.blockpi.network/v1/rpc/public",
-        "https://zetachain-mainnet.g.allthatnode.com/archive/evm"
-      ],
-      "contracts": {
-        "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
-      }
-    },
-    {
-      "id": "7001",
-      "isTestnet": true,
-      "isDefault": false,
-      "name": "ZetaChain Testnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zetachain.webp",
-      "nativeTokenId": "7001:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ZETA",
-        "name": "Zeta"
-      },
-      "themeColor": "#005740",
-      "blockExplorerUrls": ["https://testnet.zetascan.com"],
-      "platform": "ethereum",
-      "rpcs": ["https://zetachain-athens.g.allthatnode.com/archive/evm"],
+      "rpcs": ["https://zetachain-evm.blockpi.network/v1/rpc/public"],
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
       }
@@ -13039,7 +13001,11 @@
       "themeColor": "#06fd9a",
       "blockExplorerUrls": ["https://www.oklink.com/canto"],
       "platform": "ethereum",
-      "rpcs": ["https://jsonrpc.canto.nodestake.top", "https://canto.slingshot.finance"],
+      "rpcs": [
+        "https://canto.gravitychain.io",
+        "https://jsonrpc.canto.nodestake.top",
+        "https://canto.slingshot.finance"
+      ],
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
       }
@@ -31303,8 +31269,8 @@
         "wss://rpc-collectives-polkadot.luckyfriday.io",
         "wss://polkadot-collectives-rpc.polkadot.io",
         "wss://dot-rpc.stakeworld.io/collectives",
-        "wss://collectives-polkadot-rpc.n.dwellir.com",
-        "wss://collectives-polkadot.rotko.net"
+        "wss://collectives.api.onfinality.io/public-ws",
+        "wss://collectives-polkadot-rpc.n.dwellir.com"
       ],
       "hasCheckMetadataHash": true,
       "topology": {
@@ -256936,16 +256902,6 @@
       "isDefault": true
     },
     {
-      "id": "5169:evm-native",
-      "platform": "ethereum",
-      "networkId": "5169",
-      "type": "evm-native",
-      "symbol": "SU",
-      "decimals": 18,
-      "name": "Service Unit Token",
-      "isDefault": true
-    },
-    {
       "id": "51712:evm-native",
       "platform": "ethereum",
       "networkId": "51712",
@@ -284252,6 +284208,18 @@
       "coingeckoId": "guidewire-software-xstock",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/guidewire-software-xstock.webp",
       "contractAddress": "0x7d72510babc131d74440392c0f249aaa2bed3e7f"
+    },
+    {
+      "id": "56:evm-erc20:0x7d73496d792fa2c8144788e88217fa4e9a7e18ea",
+      "platform": "ethereum",
+      "networkId": "56",
+      "type": "evm-erc20",
+      "symbol": "CC",
+      "decimals": 18,
+      "name": "Canton Coin",
+      "coingeckoId": "canton-network",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/canton-network.webp",
+      "contractAddress": "0x7d73496d792fa2c8144788e88217fa4e9a7e18ea"
     },
     {
       "id": "56:evm-erc20:0x7d74a3497856d0f463af55cd489823a98dfa6666",
@@ -323873,17 +323841,6 @@
       "decimals": 18,
       "name": "JMDT",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/7000700.webp",
-      "isDefault": true
-    },
-    {
-      "id": "7001:evm-native",
-      "platform": "ethereum",
-      "networkId": "7001",
-      "type": "evm-native",
-      "symbol": "ZETA",
-      "decimals": 18,
-      "name": "Zeta",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zetachain.webp",
       "isDefault": true
     },
     {
@@ -391907,6 +391864,20 @@
       "isDefault": true,
       "netuid": 723,
       "subnetName": "RTLForge",
+      "isTransferable": true
+    },
+    {
+      "id": "bittensor-testnet:substrate-dtao:724",
+      "platform": "polkadot",
+      "networkId": "bittensor-testnet",
+      "type": "substrate-dtao",
+      "symbol": "Τ",
+      "decimals": 9,
+      "name": "SN724 GateZero",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
+      "isDefault": true,
+      "netuid": 724,
+      "subnetName": "GateZero",
       "isTransferable": true
     },
     {
