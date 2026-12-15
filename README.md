@@ -53,7 +53,7 @@ The frozen original of each old version is kept next to it as `chaindata.backup.
 | `v13`     | 2026-08 |                                                                                 |
 | `v14`     | 2026-09 |                                                                                 |
 | `v15`     | 2026-10 | `hasFrontierMirrorWithdraw` flag on Polkadot networks                           |
-| `v16`     | 2026-11 | `substrate-gamma` tokens for Bittensor gamma credits                            |
+| `v16`     | 2026-12 | `substrate-gamma` tokens for Bittensor gamma credits                            |
 
 ## How it works
 
