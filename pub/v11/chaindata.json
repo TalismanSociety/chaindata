@@ -17,11 +17,11 @@
       "blockExplorerUrls": ["https://etherscan.io"],
       "platform": "ethereum",
       "rpcs": [
+        "https://mempool.merkle.io/rpc/eth/pk_mbs_1412a7392bd47753ca2b4bb3d123f6a1",
         "https://ethereum-rpc.publicnode.com",
         "https://xrpc.cl/eth",
         "https://one.valve.city/rpc/vk_demo/evm/1",
-        "https://rpc.mevblocker.io",
-        "https://rpc.flashbots.net"
+        "https://rpc.mevblocker.io"
       ],
       "feeType": "eip-1559",
       "contracts": {
@@ -100,10 +100,10 @@
       "platform": "ethereum",
       "rpcs": [
         "https://mainnet.optimism.io",
+        "https://optimism.publicnode.com",
         "https://optimism.gateway.tenderly.co",
         "https://xrpc.cl/optimism",
-        "https://public.1rpc.io/op",
-        "https://optimism-rpc.publicnode.com"
+        "https://public.1rpc.io/op"
       ],
       "feeType": "eip-1559",
       "l2FeeType": {
@@ -1390,7 +1390,7 @@
       "themeColor": "#f28c36",
       "blockExplorerUrls": ["https://puppyscan.shib.io"],
       "platform": "ethereum",
-      "rpcs": ["https://puppynet.shibrpc.com"],
+      "rpcs": ["https://puppynet.shibrpc.com", "https://rpc.puppynet.shib.io"],
       "contracts": {
         "Multicall3": "0xA4029b74FBA366c926eDFA7Dd10B21C621170a4c"
       }
@@ -1962,7 +1962,7 @@
       "themeColor": "#904f92",
       "blockExplorerUrls": ["https://explorer.tac.build"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc.tac.build"],
+      "rpcs": ["https://rpc.tac.build", "https://rpc-public.tac.build"],
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
       }
@@ -2814,7 +2814,7 @@
       "themeColor": "#505050",
       "blockExplorerUrls": ["https://explorer.nutriemp-chain.link"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc.nutriemp.com"]
+      "rpcs": ["https://rpc.nutriemp-chain.link", "https://rpc.nutriemp.com"]
     },
     {
       "id": "434",
@@ -6551,11 +6551,7 @@
       "blockExplorerUrls": ["https://edgscan.live"],
       "platform": "ethereum",
       "substrateChainId": "edgeware",
-      "rpcs": [
-        "https://edgeware-evm1.jelliedowl.net",
-        "https://edgeware-evm2.jelliedowl.net",
-        "https://edgeware-evm3.jelliedowl.net"
-      ],
+      "rpcs": ["https://edgeware-evm1.jelliedowl.net", "https://edgeware-evm3.jelliedowl.net"],
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
       }
@@ -7061,7 +7057,7 @@
       "themeColor": "#ffffff",
       "blockExplorerUrls": ["https://scope.silicon.network"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc.silicon.network", "https://silicon-mainnet.nodeinfra.com"]
+      "rpcs": ["https://rpc.silicon.network"]
     },
     {
       "id": "2366",
@@ -7095,22 +7091,6 @@
       "blockExplorerUrls": ["https://testnet.kitescan.ai"],
       "platform": "ethereum",
       "rpcs": ["https://rpc-testnet.gokite.ai"]
-    },
-    {
-      "id": "2370",
-      "isTestnet": true,
-      "name": "Nexis Network Testnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nexis.webp",
-      "nativeTokenId": "2370:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "NZT",
-        "name": "Nexis"
-      },
-      "themeColor": "#fafcfe",
-      "blockExplorerUrls": ["https://evm-testnet.nexscan.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://evm-testnet.nexis.network"]
     },
     {
       "id": "2372",
@@ -8159,6 +8139,23 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "rpcs": ["https://rpc.kalychain.io/rpc"]
+    },
+    {
+      "id": "3912",
+      "name": "DRAC Network",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
+      "nativeTokenId": "3912:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "DRAC",
+        "name": "DRAC",
+        "coingeckoId": "drac-network",
+        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/drac-network.webp"
+      },
+      "themeColor": "#ffffff",
+      "blockExplorerUrls": [],
+      "platform": "ethereum",
+      "rpcs": ["https://www.dracscan.com/rpc"]
     },
     {
       "id": "3989",
@@ -18522,7 +18519,7 @@
       "themeColor": "#fbd8d0",
       "blockExplorerUrls": ["https://gensyn-mainnet.explorer.alchemy.com"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc-gensyn-mainnet.t.conduit.xyz", "https://gensyn-mainnet.g.alchemy.com/public"]
+      "rpcs": ["https://rpc-gensyn-mainnet.t.conduit.xyz"]
     },
     {
       "id": "688689",
@@ -19329,7 +19326,8 @@
         "https://rpc.testnet.arc.io",
         "https://rpc.blockdaemon.testnet.arc.io",
         "https://rpc.drpc.testnet.arc.io",
-        "https://arc-testnet-rpc.publicnode.com"
+        "https://arc-testnet-rpc.publicnode.com",
+        "https://rpc.quicknode.testnet.arc.io"
       ]
     },
     {
@@ -116390,17 +116388,6 @@
       "isDefault": true
     },
     {
-      "id": "2370:evm-native",
-      "platform": "ethereum",
-      "networkId": "2370",
-      "type": "evm-native",
-      "symbol": "NZT",
-      "decimals": 18,
-      "name": "Nexis",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/nexis.webp",
-      "isDefault": true
-    },
-    {
       "id": "2372:evm-erc20:0x00f222eac47f45937832e0bc9525d8db81081585",
       "platform": "ethereum",
       "networkId": "2372",
@@ -127876,6 +127863,18 @@
       "decimals": 18,
       "name": "U2U Network",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/u2u.webp",
+      "isDefault": true
+    },
+    {
+      "id": "3912:evm-native",
+      "platform": "ethereum",
+      "networkId": "3912",
+      "type": "evm-native",
+      "symbol": "DRAC",
+      "decimals": 18,
+      "name": "DRAC",
+      "coingeckoId": "drac-network",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/drac-network.webp",
       "isDefault": true
     },
     {
