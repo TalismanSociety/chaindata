@@ -7602,21 +7602,6 @@
       "rpcs": ["https://rpc.duckchain.io", "https://rpc-hk.duckchain.io"]
     },
     {
-      "id": "5555",
-      "name": "Chain Verse Mainnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/chain_verse.webp",
-      "nativeTokenId": "5555:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "OAS",
-        "name": "Oasys"
-      },
-      "themeColor": "#0cbad1",
-      "blockExplorerUrls": ["https://explorer.chainverse.info"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.chainverse.info"]
-    },
-    {
       "id": "5589",
       "name": "Jamton",
       "nativeTokenId": "5589:evm-native",
@@ -8448,7 +8433,8 @@
       "rpcs": [
         "https://canto.gravitychain.io",
         "https://jsonrpc.canto.nodestake.top",
-        "https://canto.slingshot.finance"
+        "https://canto.slingshot.finance",
+        "https://mainnode.plexnode.org:8545"
       ],
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
@@ -8658,6 +8644,22 @@
       "blockExplorerUrls": ["https://explorer.shardeum.org"],
       "platform": "ethereum",
       "rpcs": ["https://api.shardeum.org"]
+    },
+    {
+      "id": "8131",
+      "isTestnet": true,
+      "name": "Qitmeer Network Testnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meer.webp",
+      "nativeTokenId": "8131:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "MEER-T",
+        "name": "Qitmeer Testnet"
+      },
+      "themeColor": "#58e7a2",
+      "blockExplorerUrls": ["https://testnet-qng.qitmeer.io"],
+      "platform": "ethereum",
+      "rpcs": ["https://testnet.meerlabs.com"]
     },
     {
       "id": "8217",
@@ -9352,7 +9354,7 @@
       "themeColor": "#b49434",
       "blockExplorerUrls": ["https://mainnet.mindscan.info"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc-msc.mindchain.info", "https://archive.mindchain.info", "https://seednode.mindchain.info"]
+      "rpcs": ["https://rpc-msc.mindchain.info", "https://seednode.mindchain.info", "https://archive.mindchain.info"]
     },
     {
       "id": "10000",
@@ -11034,21 +11036,6 @@
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
       }
-    },
-    {
-      "id": "33333",
-      "name": "Aves Mainnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aves.webp",
-      "nativeTokenId": "33333:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "AVS",
-        "name": "Aves"
-      },
-      "themeColor": "#ffffff",
-      "blockExplorerUrls": ["https://avescan.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.avescoin.io"]
     },
     {
       "id": "33431",
@@ -16958,7 +16945,7 @@
       "latestMetadataQrUrl": "https://metadata.novasama.io/qr/astar_metadata_latest.apng",
       "prefix": 5,
       "oldPrefix": 5,
-      "rpcs": ["wss://rpc.astar.network", "wss://astar-rpc.n.dwellir.com"],
+      "rpcs": ["wss://rpc.astar.network", "wss://astar.api.onfinality.io/public-ws", "wss://astar-rpc.n.dwellir.com"],
       "hasCheckMetadataHash": true,
       "topology": {
         "type": "parachain",
@@ -18382,9 +18369,9 @@
       "rpcs": [
         "wss://rpc-coretime-kusama.luckyfriday.io",
         "wss://kusama-coretime-rpc.polkadot.io",
-        "wss://ksm-rpc.stakeworld.io/coretime",
         "wss://coretime-kusama.api.onfinality.io/public-ws",
-        "wss://coretime-kusama-rpc.n.dwellir.com"
+        "wss://coretime-kusama-rpc.n.dwellir.com",
+        "wss://coretime-kusama.rotko.net"
       ],
       "hasCheckMetadataHash": true,
       "topology": {
@@ -127185,17 +127172,6 @@
       "isDefault": true
     },
     {
-      "id": "33333:evm-native",
-      "platform": "ethereum",
-      "networkId": "33333",
-      "type": "evm-native",
-      "symbol": "AVS",
-      "decimals": 18,
-      "name": "Aves",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/aves.webp",
-      "isDefault": true
-    },
-    {
       "id": "3334:evm-native",
       "platform": "ethereum",
       "networkId": "3334",
@@ -155584,17 +155560,6 @@
       "name": "TON",
       "coingeckoId": "the-open-network",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/the-open-network.webp",
-      "isDefault": true
-    },
-    {
-      "id": "5555:evm-native",
-      "platform": "ethereum",
-      "networkId": "5555",
-      "type": "evm-native",
-      "symbol": "OAS",
-      "decimals": 18,
-      "name": "Oasys",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/chain_verse.webp",
       "isDefault": true
     },
     {
@@ -203734,6 +203699,17 @@
       "name": "Qitmeer",
       "coingeckoId": "qitmeer-network",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/qitmeer-network.webp",
+      "isDefault": true
+    },
+    {
+      "id": "8131:evm-native",
+      "platform": "ethereum",
+      "networkId": "8131",
+      "type": "evm-native",
+      "symbol": "MEER-T",
+      "decimals": 18,
+      "name": "Qitmeer Testnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meer.webp",
       "isDefault": true
     },
     {
