@@ -14197,6 +14197,21 @@
       "rpcs": ["https://tahoe.metalblockchain.org/ext/bc/C/rpc"]
     },
     {
+      "id": "420000",
+      "name": "Infinaeon",
+      "nativeTokenId": "420000:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://explorer.infinaeon.com"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.infinaeon.com"]
+    },
+    {
       "id": "420042",
       "name": "Vector Smart Chain",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/vectorsmartgas.webp",
@@ -14758,6 +14773,22 @@
       "blockExplorerUrls": ["https://explorer.codex-stg.xyz"],
       "platform": "ethereum",
       "rpcs": ["https://rpc.codex-stg.xyz"]
+    },
+    {
+      "id": "839320",
+      "isTestnet": true,
+      "name": "PRM Testnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/prmIcon.webp",
+      "nativeTokenId": "839320:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "PRM",
+        "name": "Primal Network"
+      },
+      "themeColor": "#f5e073",
+      "blockExplorerUrls": ["https://testnet-explorer.prmscan.org"],
+      "platform": "ethereum",
+      "rpcs": ["https://testnet-rpc.prmscan.org"]
     },
     {
       "id": "955305",
@@ -15578,21 +15609,6 @@
       "blockExplorerUrls": ["https://scan.dbkchain.io"],
       "platform": "ethereum",
       "rpcs": ["https://rpc.mainnet.dbkchain.io"]
-    },
-    {
-      "id": "20241133",
-      "isTestnet": true,
-      "name": "Swan Proxima Testnet",
-      "nativeTokenId": "20241133:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "sETH",
-        "name": "SWANETH"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://proxima-explorer.swanchain.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc-proxima.swanchain.io"]
     },
     {
       "id": "20250217",
@@ -17000,7 +17016,7 @@
       "specVersion": 50,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://turing-testnet.avail-rpc.com"],
+      "rpcs": ["wss://avail-turing.api.onfinality.io/public-ws", "wss://turing-testnet.avail-rpc.com"],
       "registryTypes": {
         "AppId": "Compact<u32>",
         "DataLookupItem": {
@@ -115872,16 +115888,6 @@
       "isDefault": true
     },
     {
-      "id": "20241133:evm-native",
-      "platform": "ethereum",
-      "networkId": "20241133",
-      "type": "evm-native",
-      "symbol": "sETH",
-      "decimals": 18,
-      "name": "SWANETH",
-      "isDefault": true
-    },
-    {
       "id": "2025:evm-native",
       "platform": "ethereum",
       "networkId": "2025",
@@ -130937,6 +130943,17 @@
       "name": "BTC",
       "coingeckoId": "wrapped-bitcoin",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-bitcoin.webp",
+      "isDefault": true
+    },
+    {
+      "id": "420000:evm-native",
+      "platform": "ethereum",
+      "networkId": "420000",
+      "type": "evm-native",
+      "symbol": "ETH",
+      "decimals": 18,
+      "name": "Ethereum",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
       "isDefault": true
     },
     {
@@ -204885,6 +204902,17 @@
       "name": "Zedxion",
       "coingeckoId": "zedxion-2",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zedxion-2.webp",
+      "isDefault": true
+    },
+    {
+      "id": "839320:evm-native",
+      "platform": "ethereum",
+      "networkId": "839320",
+      "type": "evm-native",
+      "symbol": "PRM",
+      "decimals": 18,
+      "name": "Primal Network",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/prmIcon.webp",
       "isDefault": true
     },
     {
