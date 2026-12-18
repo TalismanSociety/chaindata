@@ -931,7 +931,7 @@
       "themeColor": "#b67464",
       "blockExplorerUrls": ["https://www.gatescan.org"],
       "platform": "ethereum",
-      "rpcs": ["https://evm.gatenode.cc", "https://evm.nodeinfo.cc"]
+      "rpcs": ["https://evm.nodeinfo.cc", "https://evm.gatenode.cc"]
     },
     {
       "id": "88",
@@ -5006,7 +5006,7 @@
       "themeColor": "#ffffff",
       "blockExplorerUrls": ["https://hyperevmscan.io/", "https://purrsec.com/", "https://www.hyperscan.com/"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc.hyperliquid.xyz/evm", "https://rpc.hypurrscan.io", "https://rpc.hyperlend.finance"],
+      "rpcs": ["https://rpc.hyperliquid.xyz/evm", "https://rpc.hyperlend.finance", "https://rpc.hypurrscan.io"],
       "contracts": {
         "Erc20Aggregator": "0x7ce86B8ef96baa695C5981a7418E23d534Ab41e4",
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
@@ -14694,22 +14694,6 @@
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
       }
-    },
-    {
-      "id": "10321",
-      "isDefault": false,
-      "name": "TAO EVM Mainnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/taoevmIcon.webp",
-      "nativeTokenId": "10321:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "TAO",
-        "name": "TAO"
-      },
-      "themeColor": "#a7a6a7",
-      "blockExplorerUrls": ["https://taoscan.org"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.taoevm.io"]
     },
     {
       "id": "10323",
@@ -25023,22 +25007,6 @@
       "rpcs": ["https://fortyx-dashboard.zerolayer-tools-01.workers.dev/api/evm/rpc"]
     },
     {
-      "id": "936485",
-      "isTestnet": true,
-      "isDefault": false,
-      "name": "Zenith EVM Testnet",
-      "nativeTokenId": "936485:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ZTH",
-        "name": "Zenith token"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://explorer.testnet.zenith.network"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.testnet.zenith.network"]
-    },
-    {
       "id": "955305",
       "isDefault": false,
       "name": "Eluvio Content Fabric",
@@ -28405,11 +28373,7 @@
       "specVersion": 20,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": [
-        "wss://public-archive.mainnet.acurast.com",
-        "wss://rpc-mainnet-acurast.5elementsnodes.com",
-        "wss://acurast-rpc.paradoxxllc.com"
-      ],
+      "rpcs": ["wss://public-archive.mainnet.acurast.com", "wss://acurast-rpc.paradoxxllc.com"],
       "topology": {
         "type": "parachain",
         "relayId": "polkadot",
@@ -30148,7 +30112,7 @@
       "specVersion": 34,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://liberland-rpc.n.dwellir.com", "wss://mainnet.liberland.org"],
+      "rpcs": ["wss://liberland-rpc.n.dwellir.com"],
       "hasCheckMetadataHash": true,
       "topology": {
         "type": "standalone"
@@ -30650,9 +30614,9 @@
       "account": "*25519",
       "prefix": 42,
       "rpcs": [
-        "wss://people-paseo.rotko.net",
         "wss://people-paseo.gatotech.network",
-        "wss://rpc.interweb-it.com/people-paseo"
+        "wss://rpc.interweb-it.com/people-paseo",
+        "wss://people-paseo.rotko.net"
       ],
       "hasCheckMetadataHash": true,
       "topology": {
@@ -114975,17 +114939,6 @@
       "name": "CFX",
       "coingeckoId": "conflux-token",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/conflux-token.webp",
-      "isDefault": true
-    },
-    {
-      "id": "10321:evm-native",
-      "platform": "ethereum",
-      "networkId": "10321",
-      "type": "evm-native",
-      "symbol": "TAO",
-      "decimals": 18,
-      "name": "TAO",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/taoevmIcon.webp",
       "isDefault": true
     },
     {
@@ -365599,16 +365552,6 @@
       "symbol": "ZEL",
       "decimals": 18,
       "name": "Zel",
-      "isDefault": true
-    },
-    {
-      "id": "936485:evm-native",
-      "platform": "ethereum",
-      "networkId": "936485",
-      "type": "evm-native",
-      "symbol": "ZTH",
-      "decimals": 18,
-      "name": "Zenith token",
       "isDefault": true
     },
     {
