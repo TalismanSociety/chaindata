@@ -802,8 +802,8 @@
         "https://node.decimalchain.com/web3",
         "https://node1-mainnet.decimalchain.com/web3",
         "https://node2-mainnet.decimalchain.com/web3",
-        "https://node3-mainnet.decimalchain.com/web3",
-        "https://node4-mainnet.decimalchain.com/web3"
+        "https://node4-mainnet.decimalchain.com/web3",
+        "https://node3-mainnet.decimalchain.com/web3"
       ]
     },
     {
@@ -14448,35 +14448,6 @@
       "rpcs": ["https://testnet-rpc.callisto.network"]
     },
     {
-      "id": "20770",
-      "name": "Clutch",
-      "nativeTokenId": "20770:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "CLT",
-        "name": "Clutch"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://explorer.clutchprotocol.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://api.clutchprotocol.io/rpc"]
-    },
-    {
-      "id": "20771",
-      "isTestnet": true,
-      "name": "Clutch Testnet",
-      "nativeTokenId": "20771:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "CLT",
-        "name": "Clutch"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://explorer-stage.clutchprotocol.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://api-stage.clutchprotocol.io/rpc"]
-    },
-    {
       "id": "20993",
       "isTestnet": true,
       "name": "Fluent Developer Preview",
@@ -24270,7 +24241,11 @@
       "specVersion": 17,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://public-archive.mainnet.acurast.com", "wss://acurast-rpc.paradoxxllc.com"],
+      "rpcs": [
+        "wss://public-archive.mainnet.acurast.com",
+        "wss://rpc-mainnet-acurast.5elementsnodes.com",
+        "wss://acurast-rpc.paradoxxllc.com"
+      ],
       "topology": {
         "type": "parachain",
         "relayId": "polkadot",
@@ -25893,7 +25868,7 @@
       "specVersion": 34,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://liberland-rpc.n.dwellir.com"],
+      "rpcs": ["wss://liberland-rpc.n.dwellir.com", "wss://mainnet.liberland.org"],
       "hasCheckMetadataHash": true,
       "topology": {
         "type": "standalone"
@@ -26277,9 +26252,9 @@
       "account": "*25519",
       "prefix": 42,
       "rpcs": [
+        "wss://people-paseo.rotko.net",
         "wss://people-paseo.gatotech.network",
-        "wss://rpc.interweb-it.com/people-paseo",
-        "wss://people-paseo.rotko.net"
+        "wss://rpc.interweb-it.com/people-paseo"
       ],
       "hasCheckMetadataHash": true,
       "topology": {
@@ -151966,26 +151941,6 @@
       "symbol": "CLO",
       "decimals": 18,
       "name": "Callisto",
-      "isDefault": true
-    },
-    {
-      "id": "20770:evm-native",
-      "platform": "ethereum",
-      "networkId": "20770",
-      "type": "evm-native",
-      "symbol": "CLT",
-      "decimals": 18,
-      "name": "Clutch",
-      "isDefault": true
-    },
-    {
-      "id": "20771:evm-native",
-      "platform": "ethereum",
-      "networkId": "20771",
-      "type": "evm-native",
-      "symbol": "CLT",
-      "decimals": 18,
-      "name": "Clutch",
       "isDefault": true
     },
     {
