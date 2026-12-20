@@ -2416,6 +2416,22 @@
       ]
     },
     {
+      "id": "256",
+      "isTestnet": true,
+      "isDefault": false,
+      "name": "Huobi ECO Chain Testnet",
+      "nativeTokenId": "256:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "htt",
+        "name": "Huobi ECO Chain Test Native Token"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": [],
+      "platform": "ethereum",
+      "rpcs": ["https://hecotestapi.terminet.io/rpc"]
+    },
+    {
       "id": "262",
       "isDefault": false,
       "name": "SUR Blockchain Network",
@@ -5433,8 +5449,8 @@
       "platform": "ethereum",
       "rpcs": [
         "https://dymension.api.onfinality.io/public",
-        "https://rollapp.jrpc.cumulo.com.es",
-        "https://jsonrpc.dymension.nodestake.org"
+        "https://jsonrpc.dymension.nodestake.org",
+        "https://rollapp.jrpc.cumulo.com.es"
       ]
     },
     {
@@ -6800,22 +6816,6 @@
       "blockExplorerUrls": ["https://pharosscan.xyz"],
       "platform": "ethereum",
       "rpcs": ["https://infra.originstake.com/pharos/evm", "https://rpc.pharos.xyz"]
-    },
-    {
-      "id": "1688",
-      "isDefault": false,
-      "name": "LUDAN Mainnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ludan.webp",
-      "nativeTokenId": "1688:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "LUDAN",
-        "name": "LUDAN"
-      },
-      "themeColor": "#f8bd34",
-      "blockExplorerUrls": [],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.ludan.org"]
     },
     {
       "id": "1689",
@@ -28757,11 +28757,7 @@
       "specVersion": 20,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": [
-        "wss://public-archive.mainnet.acurast.com",
-        "wss://rpc-mainnet-acurast.5elementsnodes.com",
-        "wss://acurast-rpc.paradoxxllc.com"
-      ],
+      "rpcs": ["wss://public-archive.mainnet.acurast.com"],
       "topology": {
         "type": "parachain",
         "relayId": "polkadot",
@@ -137048,17 +137044,6 @@
       "isDefault": true
     },
     {
-      "id": "1688:evm-native",
-      "platform": "ethereum",
-      "networkId": "1688",
-      "type": "evm-native",
-      "symbol": "LUDAN",
-      "decimals": 18,
-      "name": "LUDAN",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ludan.webp",
-      "isDefault": true
-    },
-    {
       "id": "16888:evm-native",
       "platform": "ethereum",
       "networkId": "16888",
@@ -155978,6 +155963,16 @@
       "decimals": 18,
       "name": "FTN",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bahamut.webp",
+      "isDefault": true
+    },
+    {
+      "id": "256:evm-native",
+      "platform": "ethereum",
+      "networkId": "256",
+      "type": "evm-native",
+      "symbol": "htt",
+      "decimals": 18,
+      "name": "Huobi ECO Chain Test Native Token",
       "isDefault": true
     },
     {
@@ -392488,6 +392483,34 @@
       "isTransferable": true
     },
     {
+      "id": "bittensor-testnet:substrate-dtao:746",
+      "platform": "polkadot",
+      "networkId": "bittensor-testnet",
+      "type": "substrate-dtao",
+      "symbol": "Τ",
+      "decimals": 9,
+      "name": "SN746 SameRows",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
+      "isDefault": true,
+      "netuid": 746,
+      "subnetName": "SameRows",
+      "isTransferable": true
+    },
+    {
+      "id": "bittensor-testnet:substrate-dtao:747",
+      "platform": "polkadot",
+      "networkId": "bittensor-testnet",
+      "type": "substrate-dtao",
+      "symbol": "Τ",
+      "decimals": 9,
+      "name": "SN747 Subnet 747",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
+      "isDefault": true,
+      "netuid": 747,
+      "subnetName": "Subnet 747",
+      "isTransferable": true
+    },
+    {
       "id": "bittensor-testnet:substrate-dtao:75",
       "platform": "polkadot",
       "networkId": "bittensor-testnet",
@@ -393694,6 +393717,20 @@
       "isDefault": true,
       "netuid": 140,
       "subnetName": "Subnet 140",
+      "isTransferable": true
+    },
+    {
+      "id": "bittensor:substrate-dtao:141",
+      "platform": "polkadot",
+      "networkId": "bittensor",
+      "type": "substrate-dtao",
+      "symbol": "Ⰷ",
+      "decimals": 9,
+      "name": "SN141 TensorArx",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
+      "isDefault": true,
+      "netuid": 141,
+      "subnetName": "TensorArx",
       "isTransferable": true
     },
     {
@@ -395369,6 +395406,21 @@
       "netuid": 4,
       "subnetName": "Targon",
       "subnetSymbol": "δ",
+      "isTransferable": false
+    },
+    {
+      "id": "bittensor:substrate-gamma:41",
+      "platform": "polkadot",
+      "networkId": "bittensor",
+      "type": "substrate-gamma",
+      "symbol": "γSN41",
+      "decimals": 9,
+      "name": "SN41 Almanac Credits",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao/bittensor-sn41-6a2deec1.webp",
+      "isDefault": true,
+      "netuid": 41,
+      "subnetName": "Almanac",
+      "subnetSymbol": "נ",
       "isTransferable": false
     },
     {
