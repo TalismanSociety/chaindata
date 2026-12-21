@@ -4843,6 +4843,7 @@
         "https://rpc.talisman.xyz/bittensor-evm",
         "https://lite.chain.opentensor.ai",
         "https://entrypoint-finney.opentensor.ai",
+        "https://finney.taowarp.com",
         "https://rpc.iteradian.com/rpc/public/bittensor-evm"
       ],
       "contracts": {
@@ -7903,12 +7904,7 @@
       "themeColor": "#14c8ff",
       "blockExplorerUrls": ["https://adiri.telscan.io"],
       "platform": "ethereum",
-      "rpcs": [
-        "https://rpc.adiri.tel",
-        "https://rpc.adiri.telcoin.network",
-        "https://adiri.rpc.telcoin.network",
-        "https://rpc.telcoin.network"
-      ]
+      "rpcs": ["https://rpc.adiri.tel", "https://rpc.adiri.telcoin.network", "https://adiri.rpc.telcoin.network"]
     },
     {
       "id": "2019",
@@ -19653,36 +19649,6 @@
       "rpcs": ["https://rpc.testnet.ility.xyz"]
     },
     {
-      "id": "70001",
-      "isDefault": false,
-      "name": "Thinkium Mainnet Chain 1",
-      "nativeTokenId": "70001:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "TKM",
-        "name": "TKM"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://chain1.thinkiumscan.net"],
-      "platform": "ethereum",
-      "rpcs": ["https://proxy1.thinkiumrpc.net"]
-    },
-    {
-      "id": "70002",
-      "isDefault": false,
-      "name": "Thinkium Mainnet Chain 2",
-      "nativeTokenId": "70002:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "TKM",
-        "name": "TKM"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://chain2.thinkiumscan.net"],
-      "platform": "ethereum",
-      "rpcs": ["https://proxy2.thinkiumrpc.net"]
-    },
-    {
       "id": "70003",
       "isDefault": false,
       "name": "Pyra Chain",
@@ -19711,21 +19677,6 @@
       "blockExplorerUrls": ["https://theseven.meme/blockchain/explorer"],
       "platform": "ethereum",
       "rpcs": ["https://theseven.meme/api/seven-chain/jsonrpc"]
-    },
-    {
-      "id": "70103",
-      "isDefault": false,
-      "name": "Thinkium Mainnet Chain 103",
-      "nativeTokenId": "70103:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "TKM",
-        "name": "TKM"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://chain103.thinkiumscan.net"],
-      "platform": "ethereum",
-      "rpcs": ["https://proxy103.thinkiumrpc.net"]
     },
     {
       "id": "71111",
@@ -23935,23 +23886,6 @@
       "blockExplorerUrls": ["https://explorer.btcw.tech"],
       "platform": "ethereum",
       "rpcs": ["https://rpc.btcw.tech"]
-    },
-    {
-      "id": "485590",
-      "isTestnet": true,
-      "isDefault": false,
-      "name": "Gully Chain Testnet",
-      "nativeTokenId": "485590:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ETH",
-        "name": "Ether",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://testnet-explorer.gullychain.xyz"],
-      "platform": "ethereum",
-      "rpcs": ["https://testnet-rpc.gullychain.xyz"]
     },
     {
       "id": "486487",
@@ -29278,7 +29212,8 @@
       "rpcs": [
         "wss://rpc.talisman.xyz/bittensor",
         "wss://entrypoint-finney.opentensor.ai:443",
-        "wss://lite.chain.opentensor.ai"
+        "wss://lite.chain.opentensor.ai",
+        "wss://finney.taowarp.com"
       ],
       "hasCheckMetadataHash": true,
       "hasFrontierMirrorWithdraw": true,
@@ -239276,6 +239211,18 @@
       "contractAddress": "0xb0788f5f65a9f4c0d8a634c45c391234f46221ab"
     },
     {
+      "id": "4663:evm-erc20:0xb08efb3599b2fab3df19cef1009524fd168a8fa4",
+      "platform": "ethereum",
+      "networkId": "4663",
+      "type": "evm-erc20",
+      "symbol": "OMEGA",
+      "decimals": 18,
+      "name": "Omega",
+      "coingeckoId": "omega-4",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/omega-4.webp",
+      "contractAddress": "0xb08efb3599b2fab3df19cef1009524fd168a8fa4"
+    },
+    {
       "id": "4663:evm-erc20:0xb094d0d3221d7f7a9f14b0f78c34cd38d7acf6f2",
       "platform": "ethereum",
       "networkId": "4663",
@@ -245430,17 +245377,6 @@
       "symbol": "BSURE",
       "decimals": 18,
       "name": "BSURE",
-      "isDefault": true
-    },
-    {
-      "id": "485590:evm-native",
-      "platform": "ethereum",
-      "networkId": "485590",
-      "type": "evm-native",
-      "symbol": "ETH",
-      "decimals": 18,
-      "name": "Ether",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
       "isDefault": true
     },
     {
@@ -324049,26 +323985,6 @@
       "isDefault": true
     },
     {
-      "id": "70001:evm-native",
-      "platform": "ethereum",
-      "networkId": "70001",
-      "type": "evm-native",
-      "symbol": "TKM",
-      "decimals": 18,
-      "name": "TKM",
-      "isDefault": true
-    },
-    {
-      "id": "70002:evm-native",
-      "platform": "ethereum",
-      "networkId": "70002",
-      "type": "evm-native",
-      "symbol": "TKM",
-      "decimals": 18,
-      "name": "TKM",
-      "isDefault": true
-    },
-    {
       "id": "70003:evm-native",
       "platform": "ethereum",
       "networkId": "70003",
@@ -324097,16 +324013,6 @@
       "decimals": 18,
       "name": "JMDT",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/7000700.webp",
-      "isDefault": true
-    },
-    {
-      "id": "70103:evm-native",
-      "platform": "ethereum",
-      "networkId": "70103",
-      "type": "evm-native",
-      "symbol": "TKM",
-      "decimals": 18,
-      "name": "TKM",
       "isDefault": true
     },
     {
@@ -392226,6 +392132,34 @@
       "isDefault": true,
       "netuid": 750,
       "subnetName": "Subnet 750",
+      "isTransferable": true
+    },
+    {
+      "id": "bittensor-testnet:substrate-dtao:751",
+      "platform": "polkadot",
+      "networkId": "bittensor-testnet",
+      "type": "substrate-dtao",
+      "symbol": "Τ",
+      "decimals": 9,
+      "name": "SN751 Subnet 751",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
+      "isDefault": true,
+      "netuid": 751,
+      "subnetName": "Subnet 751",
+      "isTransferable": true
+    },
+    {
+      "id": "bittensor-testnet:substrate-dtao:752",
+      "platform": "polkadot",
+      "networkId": "bittensor-testnet",
+      "type": "substrate-dtao",
+      "symbol": "Τ",
+      "decimals": 9,
+      "name": "SN752 Subnet 752",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
+      "isDefault": true,
+      "netuid": 752,
+      "subnetName": "Subnet 752",
       "isTransferable": true
     },
     {
