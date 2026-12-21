@@ -7186,7 +7186,12 @@
       "themeColor": "#505050",
       "blockExplorerUrls": ["https://explorer-2.seismicdev.net"],
       "platform": "ethereum",
-      "rpcs": ["https://testnet-1.seismictest.net/rpc"]
+      "rpcs": [
+        "https://testnet-1.seismictest.net/rpc",
+        "https://gcp-1.seismictest.net/rpc",
+        "https://gcp-2.seismictest.net/rpc",
+        "https://node-2.seismicdev.net/rpc"
+      ]
     },
     {
       "id": "5165",
@@ -12604,6 +12609,20 @@
       "blockExplorerUrls": ["https://explorer.lambda.top"],
       "platform": "ethereum",
       "rpcs": ["https://evm.lambda.top"]
+    },
+    {
+      "id": "95432",
+      "name": "SRICHAIN",
+      "nativeTokenId": "95432:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "SRIX",
+        "name": "SRIX"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://sriscan.com"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.sriscan.com"]
     },
     {
       "id": "96370",
@@ -234403,6 +234422,16 @@
       "decimals": 18,
       "name": "Rangers Protocol Gas",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rangers.webp",
+      "isDefault": true
+    },
+    {
+      "id": "95432:evm-native",
+      "platform": "ethereum",
+      "networkId": "95432",
+      "type": "evm-native",
+      "symbol": "SRIX",
+      "decimals": 18,
+      "name": "SRIX",
       "isDefault": true
     },
     {

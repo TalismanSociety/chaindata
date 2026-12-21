@@ -8993,7 +8993,12 @@
       "themeColor": "#505050",
       "blockExplorerUrls": ["https://seismic-testnet.socialscan.io"],
       "platform": "ethereum",
-      "rpcs": ["https://testnet-1.seismictest.net/rpc"]
+      "rpcs": [
+        "https://testnet-1.seismictest.net/rpc",
+        "https://gcp-1.seismictest.net/rpc",
+        "https://gcp-2.seismictest.net/rpc",
+        "https://node-2.seismicdev.net/rpc"
+      ]
     },
     {
       "id": "5165",
@@ -15754,6 +15759,20 @@
       "rpcs": ["https://rpc.testnet.watr.org/ext/bc/2ZZiR6T2sJjebQguABb53rRpzme8zfK4R9zt5vMM8MX1oUm3g/rpc"]
     },
     {
+      "id": "95432",
+      "name": "SRICHAIN",
+      "nativeTokenId": "95432:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "SRIX",
+        "name": "SRIX"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://sriscan.com"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.sriscan.com"]
+    },
+    {
       "id": "96369",
       "name": "Lux Mainnet",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lux.webp",
@@ -16544,22 +16563,6 @@
       "rpcs": ["https://node.shadownet.etherlink.com"]
     },
     {
-      "id": "129514",
-      "isTestnet": true,
-      "name": "Fuel Sepolia Testnet",
-      "nativeTokenId": "129514:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://fuel-testnet-explorer.getzapped.org"],
-      "platform": "ethereum",
-      "rpcs": ["https://fuel-testnet-rpc.getzapped.org"]
-    },
-    {
       "id": "141491",
       "isTestnet": true,
       "name": "Bitharvest Chain Testnet",
@@ -16661,21 +16664,6 @@
       "contracts": {
         "Multicall3": "0xcb2436774C3e191c85056d248EF4260ce5f27A9D"
       }
-    },
-    {
-      "id": "167012",
-      "isTestnet": true,
-      "name": "Kasplex zkEVM Testnet",
-      "nativeTokenId": "167012:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "KAS",
-        "name": "KAS"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://explorer.testnet.kasplextest.xyz/"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.kasplextest.xyz"]
     },
     {
       "id": "167013",
@@ -92962,17 +92950,6 @@
       "mirrorOf": "moonbase-alpha-testnet:substrate-native"
     },
     {
-      "id": "129514:evm-native",
-      "platform": "ethereum",
-      "networkId": "129514",
-      "type": "evm-native",
-      "symbol": "ETH",
-      "decimals": 18,
-      "name": "Ethereum",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-      "isDefault": true
-    },
-    {
       "id": "13:evm-native",
       "platform": "ethereum",
       "networkId": "13",
@@ -110166,16 +110143,6 @@
       "name": "Ether",
       "coingeckoId": "ethereum",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-      "isDefault": true
-    },
-    {
-      "id": "167012:evm-native",
-      "platform": "ethereum",
-      "networkId": "167012",
-      "type": "evm-native",
-      "symbol": "KAS",
-      "decimals": 18,
-      "name": "KAS",
       "isDefault": true
     },
     {
@@ -233785,6 +233752,16 @@
       "decimals": 18,
       "name": "Rangers Protocol Gas",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/rangers.webp",
+      "isDefault": true
+    },
+    {
+      "id": "95432:evm-native",
+      "platform": "ethereum",
+      "networkId": "95432",
+      "type": "evm-native",
+      "symbol": "SRIX",
+      "decimals": 18,
+      "name": "SRIX",
       "isDefault": true
     },
     {
