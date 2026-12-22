@@ -1682,6 +1682,23 @@
       }
     },
     {
+      "id": "185",
+      "name": "Mint Mainnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/185.webp",
+      "nativeTokenId": "185:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "ETH",
+        "name": "Ether",
+        "coingeckoId": "weth",
+        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/weth.webp"
+      },
+      "themeColor": "#ffffff",
+      "blockExplorerUrls": ["https://explorer.mintchain.io"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.mintchain.io"]
+    },
+    {
       "id": "191",
       "name": "FileFileGo",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ffgIcon.webp",
@@ -1843,21 +1860,6 @@
       "rpcs": ["https://rpc.bitnetmoney.org", "https://rpc.bitnetmoney.com", "https://rpc.bitnet-community.org"]
     },
     {
-      "id": "212",
-      "isTestnet": true,
-      "name": "MAPO Makalu",
-      "nativeTokenId": "212:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "MAPO",
-        "name": "Makalu MAPO"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://testnet.maposcan.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://testnet-rpc.maplabs.io"]
-    },
-    {
       "id": "213",
       "name": "B2 Hub Mainnet",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/bsquare.webp",
@@ -1998,6 +2000,21 @@
       "blockExplorerUrls": ["https://testnet.ernscan.io"],
       "platform": "ethereum",
       "rpcs": ["https://testnet.ethernitychain.io"]
+    },
+    {
+      "id": "234",
+      "isTestnet": true,
+      "name": "ProtoJumbo Testnet",
+      "nativeTokenId": "234:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "JNFTC",
+        "name": "JNFTC"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://protojumbo.jumbochain.org"],
+      "platform": "ethereum",
+      "rpcs": ["https://testnode.jumbochain.org"]
     },
     {
       "id": "238",
@@ -3008,6 +3025,37 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "rpcs": ["https://13882-60301.pph-server.de"]
+    },
+    {
+      "id": "500",
+      "name": "Camino C-Chain",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/camino.webp",
+      "nativeTokenId": "500:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "CAM",
+        "name": "Camino"
+      },
+      "themeColor": "#f9fbfc",
+      "blockExplorerUrls": ["https://suite.camino.network/explorer"],
+      "platform": "ethereum",
+      "rpcs": ["https://api.camino.network/ext/bc/C/rpc"]
+    },
+    {
+      "id": "501",
+      "isTestnet": true,
+      "name": "Columbus Test Network",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/camino.webp",
+      "nativeTokenId": "501:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "CAM",
+        "name": "Camino"
+      },
+      "themeColor": "#f9fbfc",
+      "blockExplorerUrls": ["https://suite.camino.network/explorer"],
+      "platform": "ethereum",
+      "rpcs": ["https://columbus.camino.network/ext/bc/C/rpc"]
     },
     {
       "id": "504",
@@ -110169,6 +110217,42 @@
       "isDefault": true
     },
     {
+      "id": "185:evm-erc20:0x71052bae71c25c78e37fd12e5ff1101a71d9018f",
+      "platform": "ethereum",
+      "networkId": "185",
+      "type": "evm-erc20",
+      "symbol": "LINK",
+      "decimals": 18,
+      "name": "ChainLink Token",
+      "coingeckoId": "chainlink",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/chainlink.webp",
+      "contractAddress": "0x71052bae71c25c78e37fd12e5ff1101a71d9018f"
+    },
+    {
+      "id": "185:evm-erc20:0xa356c6c6dc0fec7eb14778269fa4fc38a4fb3d1f",
+      "platform": "ethereum",
+      "networkId": "185",
+      "type": "evm-erc20",
+      "symbol": "SLN",
+      "decimals": 18,
+      "name": "Smart Layer Network Token",
+      "coingeckoId": "smart-layer-network",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/smart-layer-network.webp",
+      "contractAddress": "0xa356c6c6dc0fec7eb14778269fa4fc38a4fb3d1f"
+    },
+    {
+      "id": "185:evm-native",
+      "platform": "ethereum",
+      "networkId": "185",
+      "type": "evm-native",
+      "symbol": "ETH",
+      "decimals": 18,
+      "name": "Ether",
+      "coingeckoId": "weth",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/weth.webp",
+      "isDefault": true
+    },
+    {
       "id": "1868:evm-erc20:0x0555e30da8f98308edb960aa94c0db47230d2b9c",
       "platform": "ethereum",
       "networkId": "1868",
@@ -114230,16 +114314,6 @@
       "isDefault": true
     },
     {
-      "id": "212:evm-native",
-      "platform": "ethereum",
-      "networkId": "212",
-      "type": "evm-native",
-      "symbol": "MAPO",
-      "decimals": 18,
-      "name": "Makalu MAPO",
-      "isDefault": true
-    },
-    {
       "id": "212013:evm-native",
       "platform": "ethereum",
       "networkId": "212013",
@@ -115149,6 +115223,16 @@
       "decimals": 18,
       "name": "Ether",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
+      "isDefault": true
+    },
+    {
+      "id": "234:evm-native",
+      "platform": "ethereum",
+      "networkId": "234",
+      "type": "evm-native",
+      "symbol": "JNFTC",
+      "decimals": 18,
+      "name": "JNFTC",
       "isDefault": true
     },
     {
@@ -148390,6 +148474,17 @@
       "isDefault": true
     },
     {
+      "id": "500:evm-native",
+      "platform": "ethereum",
+      "networkId": "500",
+      "type": "evm-native",
+      "symbol": "CAM",
+      "decimals": 18,
+      "name": "Camino",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/camino.webp",
+      "isDefault": true
+    },
+    {
       "id": "5000:evm-erc20:0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
       "platform": "ethereum",
       "networkId": "5000",
@@ -149384,6 +149479,17 @@
       "decimals": 18,
       "name": "UNIT",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/treasurenet.webp",
+      "isDefault": true
+    },
+    {
+      "id": "501:evm-native",
+      "platform": "ethereum",
+      "networkId": "501",
+      "type": "evm-native",
+      "symbol": "CAM",
+      "decimals": 18,
+      "name": "Camino",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/camino.webp",
       "isDefault": true
     },
     {
