@@ -17,11 +17,11 @@
       "blockExplorerUrls": ["https://etherscan.io"],
       "platform": "ethereum",
       "rpcs": [
+        "https://eth.blinklabs.xyz/v1/pk_mbs_1412a7392bd47753ca2b4bb3d123f6a1",
         "https://ethereum-rpc.publicnode.com",
         "https://xrpc.cl/eth",
         "https://one.valve.city/rpc/vk_demo/evm/1",
-        "https://rpc.mevblocker.io",
-        "https://rpc.flashbots.net"
+        "https://rpc.mevblocker.io"
       ],
       "feeType": "eip-1559",
       "contracts": {
@@ -119,7 +119,7 @@
         "https://optimism.publicnode.com",
         "https://optimism.gateway.tenderly.co",
         "https://xrpc.cl/optimism",
-        "https://public.1rpc.io/op"
+        "https://optimism-rpc.publicnode.com"
       ],
       "feeType": "eip-1559",
       "l2FeeType": {
@@ -313,10 +313,10 @@
       "platform": "ethereum",
       "rpcs": [
         "https://cronos-evm-rpc.publicnode.com",
-        "https://public.1rpc.io/cro",
         "https://evm.cronos.org",
         "https://rpc.vvs.finance",
-        "https://evm.cronos.com"
+        "https://evm.cronos.com",
+        "https://cronos-rpc.blockreq.com/v1/rpc/public"
       ],
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
@@ -443,7 +443,7 @@
       "themeColor": "#6d4ab5",
       "blockExplorerUrls": [],
       "platform": "ethereum",
-      "rpcs": ["https://public.1rpc.io/telos/evm", "https://rpc.telos.net"],
+      "rpcs": ["https://rpc.telos.net", "https://public.1rpc.io/telos/evm"],
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
       }
@@ -572,11 +572,11 @@
       "blockExplorerUrls": ["https://bscscan.com"],
       "platform": "ethereum",
       "rpcs": [
+        "https://bsc.blinklabs.xyz/v1/pk_mbs_1412a7392bd47753ca2b4bb3d123f6a1",
         "https://bsc-dataseed2.binance.org",
         "https://bsc-dataseed3.binance.org",
         "https://bsc-dataseed4.binance.org",
-        "https://xrpc.cl/bsc",
-        "https://bsc-rpc.publicnode.com"
+        "https://xrpc.cl/bsc"
       ],
       "contracts": {
         "Erc20Aggregator": "0x21741D68121db79Fd1e9eA34028D3B2e87056DBd",
@@ -712,7 +712,7 @@
       "themeColor": "#ffffff",
       "blockExplorerUrls": ["https://www.oklink.com/en/okc"],
       "platform": "ethereum",
-      "rpcs": ["https://public.1rpc.io/oktc", "https://exchainrpc.okex.org"],
+      "rpcs": ["https://exchainrpc.okex.org", "https://public.1rpc.io/oktc"],
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
       }
@@ -1043,9 +1043,9 @@
       "rpcs": [
         "https://rpc.gnosischain.com/",
         "https://gnosis-rpc.publicnode.com",
-        "https://public.1rpc.io/gnosis",
         "https://gnosis.api.pocket.network",
-        "https://rpc.gnosis.gateway.fm"
+        "https://rpc.gnosis.gateway.fm",
+        "https://rpc.ap-southeast-1.gateway.fm/v4/gnosis/non-archival/mainnet"
       ],
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
@@ -1296,9 +1296,9 @@
       "rpcs": [
         "https://mempool.merkle.io/rpc/polygon/pk_mbs_1412a7392bd47753ca2b4bb3d123f6a1",
         "https://xrpc.cl/polygon",
-        "https://public.1rpc.io/matic",
         "https://polygon-bor-rpc.publicnode.com",
-        "https://poly.api.pocket.network"
+        "https://poly.api.pocket.network",
+        "https://api.zan.top/polygon-mainnet"
       ],
       "contracts": {
         "Erc20Aggregator": "0xb1EFd1407104Cf00F7b9983C1Fa474A2702B5874",
@@ -1538,11 +1538,11 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "rpcs": [
-        "https://public.1rpc.io/manta",
         "https://pacific-rpc.manta.network/http",
         "https://manta-pacific-gascap.calderachain.xyz/http",
         "https://r1.pacific.manta.systems/http",
-        "https://manta-pacific.calderachain.xyz/http"
+        "https://manta-pacific.calderachain.xyz/http",
+        "https://public.1rpc.io/manta"
       ],
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
@@ -1819,10 +1819,10 @@
       "platform": "ethereum",
       "rpcs": [
         "https://opbnb-rpc.publicnode.com",
-        "https://public.1rpc.io/opbnb",
         "https://opbnb.api.pocket.network",
         "https://opbnb-mainnet-rpc.bnbchain.org",
-        "https://opbnb-mainnet.nodereal.io/v1/64a9df0874fb4a93b9d0a3849de012d3"
+        "https://opbnb-mainnet.nodereal.io/v1/64a9df0874fb4a93b9d0a3849de012d3",
+        "https://opbnb-mainnet.nodereal.io/v1/e9a36765eb8a40b9bd12e680a1fd2bc5"
       ],
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
@@ -2027,6 +2027,21 @@
       "blockExplorerUrls": ["https://explorer.bsquared.network"],
       "platform": "ethereum",
       "rpcs": ["https://rpc.bsquared.network", "https://b2-mainnet.alt.technology"]
+    },
+    {
+      "id": "225",
+      "name": "LACHAIN Mainnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lachain-io.webp",
+      "nativeTokenId": "225:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "LA",
+        "name": "LA"
+      },
+      "themeColor": "#5e48bf",
+      "blockExplorerUrls": ["https://scan.lachain.io"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc-mainnet.lachain.io"]
     },
     {
       "id": "227",
@@ -2251,6 +2266,22 @@
       ]
     },
     {
+      "id": "261",
+      "isTestnet": true,
+      "name": "Guru Network Testnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/GuruNetwork.svg",
+      "nativeTokenId": "261:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "tGURU",
+        "name": "testGURU"
+      },
+      "themeColor": "#9488f0",
+      "blockExplorerUrls": ["https://sepolia.gurunetwork.ai"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc-test.gurunetwork.ai"]
+    },
+    {
       "id": "262",
       "name": "SUR Blockchain Network",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
@@ -2343,10 +2374,10 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "rpcs": [
-        "https://public.1rpc.io/boba/eth",
         "https://boba-ethereum.gateway.tenderly.co",
         "https://gateway.tenderly.co/public/boba-ethereum",
-        "https://mainnet.boba.network"
+        "https://mainnet.boba.network",
+        "https://public.1rpc.io/boba/eth"
       ],
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
@@ -2448,7 +2479,7 @@
       "themeColor": "#ffffff",
       "blockExplorerUrls": ["https://sepolia.explorer.zksync.io"],
       "platform": "ethereum",
-      "rpcs": ["https://sepolia.era.zksync.dev", "https://zksync-sepolia.api.onfinality.io/public"],
+      "rpcs": ["https://zksync-sepolia.api.onfinality.io/public"],
       "contracts": {
         "Multicall3": "0xF9cda624FBC7e059355ce98a31693d299FACd963"
       }
@@ -2596,11 +2627,11 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "rpcs": [
-        "https://public.1rpc.io/zksync2-era",
         "https://zksync-era.api.pocket.network",
         "https://rpc.driftguard.live/zksync",
         "https://api.zan.top/zksync-mainnet",
-        "https://mainnet.era.zksync.io"
+        "https://mainnet.era.zksync.io",
+        "https://public.1rpc.io/zksync2-era"
       ],
       "contracts": {
         "Multicall3": "0xF9cda624FBC7e059355ce98a31693d299FACd963"
@@ -8820,7 +8851,7 @@
       "themeColor": "#777002",
       "blockExplorerUrls": ["https://alveyscan.com"],
       "platform": "ethereum",
-      "rpcs": ["https://elves-core1.alvey.io"]
+      "rpcs": ["https://elves-core1.alvey.io", "https://elves-core2.alvey.io", "https://elves-core3.alvey.io"]
     },
     {
       "id": "3838",
@@ -9513,11 +9544,11 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "rpcs": [
+        "https://robinhood.blinklabs.xyz/v1/pk_mbs_1412a7392bd47753ca2b4bb3d123f6a1",
         "https://robinhood-rpc.publicnode.com",
         "https://robinhood.api.pocket.network",
         "https://rpc.degenprotocol.io/robinhood",
-        "https://robinhood.daybreak-rpc.network",
-        "https://robinhood.rpc.blxrbdn.com"
+        "https://robinhood.daybreak-rpc.network"
       ],
       "contracts": {
         "Erc20Aggregator": "0x951d5f07Afc1704CeAc760Fa632801674469845f"
@@ -9808,11 +9839,11 @@
       "blockExplorerUrls": ["https://explorer.arc.io"],
       "platform": "ethereum",
       "rpcs": [
+        "https://arc.blinklabs.xyz/v1/pk_mbs_1412a7392bd47753ca2b4bb3d123f6a1",
         "https://rpc.mainnet.arc.io",
         "https://rpc.blockdaemon.mainnet.arc.io",
         "https://rpc.drpc.mainnet.arc.io",
-        "https://rpc.quicknode.mainnet.arc.io",
-        "https://arc-rpc.publicnode.com"
+        "https://rpc.quicknode.mainnet.arc.io"
       ],
       "feeType": "eip-1559",
       "contracts": {
@@ -11661,7 +11692,7 @@
       "themeColor": "#bff009",
       "blockExplorerUrls": ["https://kaiascan.io"],
       "platform": "ethereum",
-      "rpcs": ["https://kaia.api.pocket.network", "https://public.1rpc.io/klay", "https://public-en.node.kaia.io"],
+      "rpcs": ["https://kaia.api.pocket.network", "https://public-en.node.kaia.io", "https://public.1rpc.io/klay"],
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
       }
@@ -11747,9 +11778,9 @@
       "blockExplorerUrls": ["https://basescan.org"],
       "platform": "ethereum",
       "rpcs": [
+        "https://base.blinklabs.xyz/v1/pk_mbs_1412a7392bd47753ca2b4bb3d123f6a1",
         "https://base.publicnode.com",
         "https://xrpc.cl/base",
-        "https://public.1rpc.io/base",
         "https://base.meowrpc.com",
         "https://base-rpc.publicnode.com"
       ],
@@ -13648,6 +13679,26 @@
       "rpcs": ["https://testnet-rpc.ivarex.com"]
     },
     {
+      "id": "17000",
+      "isTestnet": true,
+      "name": "Holesky",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ethereum.webp",
+      "nativeTokenId": "17000:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "ETH",
+        "name": "Testnet ETH",
+        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg"
+      },
+      "themeColor": "#ffffff",
+      "blockExplorerUrls": ["https://holesky.beaconcha.in"],
+      "platform": "ethereum",
+      "rpcs": ["https://public.1rpc.io/holesky"],
+      "contracts": {
+        "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
+      }
+    },
+    {
       "id": "17117",
       "isTestnet": true,
       "name": "DeFiVerse Testnet",
@@ -14386,7 +14437,7 @@
       "themeColor": "#ffffff",
       "blockExplorerUrls": ["https://explorer.oasis.io/mainnet/sapphire"],
       "platform": "ethereum",
-      "rpcs": ["https://public.1rpc.io/oasis/sapphire", "https://sapphire.oasis.io"],
+      "rpcs": ["https://sapphire.oasis.io", "https://public.1rpc.io/oasis/sapphire"],
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
       }
@@ -14969,7 +15020,7 @@
       "themeColor": "#ffffff",
       "blockExplorerUrls": ["https://explorer.mode.network"],
       "platform": "ethereum",
-      "rpcs": ["https://public.1rpc.io/mode", "https://mainnet.mode.network"],
+      "rpcs": ["https://mainnet.mode.network", "https://public.1rpc.io/mode"],
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
       }
@@ -15319,11 +15370,11 @@
       "blockExplorerUrls": ["https://arbiscan.io/"],
       "platform": "ethereum",
       "rpcs": [
+        "https://arb.blinklabs.xyz/v1/pk_mbs_1412a7392bd47753ca2b4bb3d123f6a1",
         "https://arb1.arbitrum.io/rpc",
         "https://xrpc.cl/arbitrum",
         "https://arbitrum-one-rpc.publicnode.com",
-        "https://arbitrum.meowrpc.com",
-        "https://arb-one.api.pocket.network"
+        "https://arbitrum.meowrpc.com"
       ],
       "contracts": {
         "Erc20Aggregator": "0x180c2f0A65788258524Ab1e5c3c398EC46211b89",
@@ -15406,7 +15457,7 @@
       "themeColor": "#ffffff",
       "blockExplorerUrls": ["https://explorer.oasis.io/mainnet/emerald"],
       "platform": "ethereum",
-      "rpcs": ["https://public.1rpc.io/oasis/emerald", "https://emerald.oasis.io"]
+      "rpcs": ["https://emerald.oasis.io", "https://public.1rpc.io/oasis/emerald"]
     },
     {
       "id": "42355",
@@ -15583,9 +15634,9 @@
       "rpcs": [
         "https://xrpc.cl/avalanche",
         "https://avalanche-c-chain-rpc.publicnode.com",
-        "https://public.1rpc.io/avax/c",
         "https://avax.api.pocket.network",
-        "https://rpc.driftguard.live/avax"
+        "https://rpc.driftguard.live/avax",
+        "https://avalanche.api.onfinality.io/public/ext/bc/C/rpc"
       ],
       "contracts": {
         "Erc20Aggregator": "0xe6af6D72372Aee70523a52Ece60F26329C0dEBDA",
@@ -16258,11 +16309,11 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "rpcs": [
-        "https://public.1rpc.io/linea",
         "https://linea.api.pocket.network",
         "https://linea-rpc.publicnode.com",
         "https://rpc.driftguard.live/linea",
-        "https://rpc.linea.build"
+        "https://rpc.linea.build",
+        "https://api.blockvectra.com/v1/linea_mainnet/public"
       ],
       "contracts": {
         "Erc20Aggregator": "0x951d5f07Afc1704CeAc760Fa632801674469845f",
@@ -20047,11 +20098,11 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "rpcs": [
-        "https://public.1rpc.io/scroll",
         "https://scroll.api.pocket.network",
         "https://rpc.driftguard.live/scroll",
         "https://rpc.scroll.io",
-        "https://scroll-rpc.publicnode.com"
+        "https://scroll-rpc.publicnode.com",
+        "https://api.blockvectra.com/v1/scroll_mainnet/public"
       ],
       "feeType": "eip-1559",
       "l2FeeType": {
@@ -21717,9 +21768,9 @@
       "rpcs": [
         "https://xrpc.cl/sepolia",
         "https://ethereum-sepolia-rpc.publicnode.com",
-        "https://public.1rpc.io/sepolia",
         "https://eth-sepolia-testnet.api.pocket.network",
-        "https://ethereum-sepolia.rpc.thyme.sh/public"
+        "https://ethereum-sepolia.rpc.thyme.sh/public",
+        "https://api.zan.top/eth-sepolia"
       ],
       "contracts": {
         "Erc20Aggregator": "0x060999f53B88e1967558D8B9eBde876c8876b60d",
@@ -26677,7 +26728,10 @@
       "blockExplorerUrls": ["https://explorer.solana.com"],
       "platform": "solana",
       "genesisHash": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
-      "rpcs": ["https://solana-mainnet.g.alchemy.com/v2/FlflUnY6iZ98J9likA0ZdLSMfa6SqMya"]
+      "rpcs": [
+        "https://sol.blinklabs.xyz/v1/pk_mbs_1412a7392bd47753ca2b4bb3d123f6a1",
+        "https://solana-mainnet.g.alchemy.com/v2/FlflUnY6iZ98J9likA0ZdLSMfa6SqMya"
+      ]
     },
     {
       "id": "solana-devnet",
@@ -134294,6 +134348,17 @@
       "isDefault": true
     },
     {
+      "id": "17000:evm-native",
+      "platform": "ethereum",
+      "networkId": "17000",
+      "type": "evm-native",
+      "symbol": "ETH",
+      "decimals": 18,
+      "name": "Testnet ETH",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
+      "isDefault": true
+    },
+    {
       "id": "1707:evm-native",
       "platform": "ethereum",
       "networkId": "1707",
@@ -147350,6 +147415,17 @@
       "isDefault": true
     },
     {
+      "id": "225:evm-native",
+      "platform": "ethereum",
+      "networkId": "225",
+      "type": "evm-native",
+      "symbol": "LA",
+      "decimals": 18,
+      "name": "LA",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lachain-io.webp",
+      "isDefault": true
+    },
+    {
       "id": "2255:evm-native",
       "platform": "ethereum",
       "networkId": "2255",
@@ -151797,6 +151873,17 @@
       "decimals": 18,
       "name": "Climate awaReness Coin",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pocr.webp",
+      "isDefault": true
+    },
+    {
+      "id": "261:evm-native",
+      "platform": "ethereum",
+      "networkId": "261",
+      "type": "evm-native",
+      "symbol": "tGURU",
+      "decimals": 18,
+      "name": "testGURU",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/GuruNetwork.svg",
       "isDefault": true
     },
     {
