@@ -5869,6 +5869,22 @@
       "rpcs": ["https://rpc.joachain.live"]
     },
     {
+      "id": "1201",
+      "isTestnet": true,
+      "isDefault": false,
+      "name": "Evanesco Testnet",
+      "nativeTokenId": "1201:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "AVIS",
+        "name": "AVIS"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": [],
+      "platform": "ethereum",
+      "rpcs": ["https://seed5.evanesco.org:8547"]
+    },
+    {
       "id": "1213",
       "isDefault": false,
       "name": "Popcateum Mainnet",
@@ -19893,22 +19909,6 @@
       "rpcs": ["https://rpc.lidex.tech"]
     },
     {
-      "id": "72344",
-      "isTestnet": true,
-      "isDefault": false,
-      "name": "Radius Test Network",
-      "nativeTokenId": "72344:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "RUSD",
-        "name": "Radius USD"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://testnet.radiustech.xyz"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.testnet.radiustech.xyz"]
-    },
-    {
       "id": "72957",
       "isDefault": false,
       "name": "Rayls Mainnet",
@@ -28684,11 +28684,7 @@
       "specVersion": 21,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": [
-        "wss://public-archive.mainnet.acurast.com",
-        "wss://rpc-mainnet-acurast.5elementsnodes.com",
-        "wss://acurast-rpc.paradoxxllc.com"
-      ],
+      "rpcs": ["wss://public-archive.mainnet.acurast.com", "wss://acurast-rpc.paradoxxllc.com"],
       "topology": {
         "type": "parachain",
         "relayId": "polkadot",
@@ -31654,7 +31650,7 @@
       "platform": "polkadot",
       "chainName": "Vara Network",
       "specName": "vara",
-      "specVersion": 20200,
+      "specVersion": 20201,
       "account": "*25519",
       "chainspecQrUrl": "https://metadata.novasama.io/qr/vara_specs.png",
       "latestMetadataQrUrl": "https://metadata.novasama.io/qr/vara_metadata_latest.apng",
@@ -32060,7 +32056,7 @@
       "platform": "polkadot",
       "chainName": "zkVerify Volta",
       "specName": "tzkv-runtime",
-      "specVersion": 2001000,
+      "specVersion": 2002000,
       "account": "*25519",
       "prefix": 251,
       "rpcs": ["wss://zkverify-volta-rpc.zkverify.io"],
@@ -55650,6 +55646,18 @@
       "coingeckoId": "smiling-dolphin-2",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/smiling-dolphin-2.webp",
       "contractAddress": "0x5981e98440e41fa993b26912b080922b8ed023c3"
+    },
+    {
+      "id": "1:evm-erc20:0x59863989d080b22476db95656d0c3cc18be92214",
+      "platform": "ethereum",
+      "networkId": "1",
+      "type": "evm-erc20",
+      "symbol": "ARGt",
+      "decimals": 18,
+      "name": "Argentine Peso token",
+      "coingeckoId": "twin-argt",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/twin-argt.webp",
+      "contractAddress": "0x59863989d080b22476db95656d0c3cc18be92214"
     },
     {
       "id": "1:evm-erc20:0x599955aa9fbc197a1b717d8da6a7012cafe70ab3",
@@ -99075,6 +99083,18 @@
       "contractAddress": "0xfee293840d23b0b2de8c55e1cf7a9f01c157767c"
     },
     {
+      "id": "1:evm-erc20:0xfee29845569570f8e0119291dff77b7b93283aab",
+      "platform": "ethereum",
+      "networkId": "1",
+      "type": "evm-erc20",
+      "symbol": "BRAt",
+      "decimals": 18,
+      "name": "Brazilian Real token",
+      "coingeckoId": "twin-brat",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/twin-brat.webp",
+      "contractAddress": "0xfee29845569570f8e0119291dff77b7b93283aab"
+    },
+    {
       "id": "1:evm-erc20:0xfeebbddda97d26605050e85099e697fd9567d597",
       "platform": "ethereum",
       "networkId": "1",
@@ -116854,6 +116874,16 @@
       "isDefault": true
     },
     {
+      "id": "1201:evm-native",
+      "platform": "ethereum",
+      "networkId": "1201",
+      "type": "evm-native",
+      "symbol": "AVIS",
+      "decimals": 18,
+      "name": "AVIS",
+      "isDefault": true
+    },
+    {
       "id": "12020:evm-native",
       "platform": "ethereum",
       "networkId": "12020",
@@ -122962,6 +122992,18 @@
       "contractAddress": "0x4fe515c67eeeadb3282780325f09bb7c244fe774"
     },
     {
+      "id": "137:evm-erc20:0x50464be58912745447e24eb3bbdedcee10d3e056",
+      "platform": "ethereum",
+      "networkId": "137",
+      "type": "evm-erc20",
+      "symbol": "ARGt",
+      "decimals": 18,
+      "name": "Argentine Peso token",
+      "coingeckoId": "twin-argt",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/twin-argt.webp",
+      "contractAddress": "0x50464be58912745447e24eb3bbdedcee10d3e056"
+    },
+    {
       "id": "137:evm-erc20:0x50b728d8d964fd00c2d0aad81718b71311fef68a",
       "platform": "ethereum",
       "networkId": "137",
@@ -123249,6 +123291,18 @@
       "coingeckoId": "jarvis-reward-token",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/jarvis-reward-token.webp",
       "contractAddress": "0x596ebe76e2db4470966ea395b0d063ac6197a8c5"
+    },
+    {
+      "id": "137:evm-erc20:0x59863989d080b22476db95656d0c3cc18be92214",
+      "platform": "ethereum",
+      "networkId": "137",
+      "type": "evm-erc20",
+      "symbol": "BRAt",
+      "decimals": 18,
+      "name": "Brazilian Real token",
+      "coingeckoId": "twin-brat",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/twin-brat.webp",
+      "contractAddress": "0x59863989d080b22476db95656d0c3cc18be92214"
     },
     {
       "id": "137:evm-erc20:0x598e49f01befeb1753737934a5b11fea9119c796",
@@ -135368,6 +135422,18 @@
       "contractAddress": "0x1757522e9e9fd77a8ae094b87077e5b9fa86876b"
     },
     {
+      "id": "1672:evm-erc20:0x1b490661efe37064c34329887711eafbbbd78198",
+      "platform": "ethereum",
+      "networkId": "1672",
+      "type": "evm-erc20",
+      "symbol": "CNQs",
+      "decimals": 18,
+      "name": "Canadian Natural Resources",
+      "coingeckoId": "canadian-natural-resources-stove-tokenized-stock",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/canadian-natural-resources-stove-tokenized-stock.webp",
+      "contractAddress": "0x1b490661efe37064c34329887711eafbbbd78198"
+    },
+    {
       "id": "1672:evm-erc20:0x1b642588fb171f5544fbce56d70d98a205840952",
       "platform": "ethereum",
       "networkId": "1672",
@@ -135560,6 +135626,18 @@
       "contractAddress": "0x38e82ff8bb03216cef1d20520044fcdc31d864dc"
     },
     {
+      "id": "1672:evm-erc20:0x391127ee526818f88dce3e6bc2a5c67d00f69a26",
+      "platform": "ethereum",
+      "networkId": "1672",
+      "type": "evm-erc20",
+      "symbol": "APOs",
+      "decimals": 18,
+      "name": "Apollo Global Management",
+      "coingeckoId": "apollo-global-management-stove-tokenized-stock",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/apollo-global-management-stove-tokenized-stock.webp",
+      "contractAddress": "0x391127ee526818f88dce3e6bc2a5c67d00f69a26"
+    },
+    {
       "id": "1672:evm-erc20:0x3ad5e97f9028022332261627282a5c9cee0e4b0a",
       "platform": "ethereum",
       "networkId": "1672",
@@ -135690,6 +135768,18 @@
       "coingeckoId": "btcvc",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/btcvc.webp",
       "contractAddress": "0x4b01436d82dff601281f7ebdf44e73a47d77ee3d"
+    },
+    {
+      "id": "1672:evm-erc20:0x4cb7510ed7dfd5c94ffd1941f0a9fed52882f326",
+      "platform": "ethereum",
+      "networkId": "1672",
+      "type": "evm-erc20",
+      "symbol": "CELHs",
+      "decimals": 18,
+      "name": "Celsius Holdings",
+      "coingeckoId": "celsius-holdings-stove-tokenized-stock",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/celsius-holdings-stove-tokenized-stock.webp",
+      "contractAddress": "0x4cb7510ed7dfd5c94ffd1941f0a9fed52882f326"
     },
     {
       "id": "1672:evm-erc20:0x4fc7acba917052f24fc2423c9cb408d809751d32",
@@ -136100,6 +136190,30 @@
       "contractAddress": "0x7fea813978029ecfbf5c9dec4ed138d166305e65"
     },
     {
+      "id": "1672:evm-erc20:0x822c3bf9e27ce9fb7231c44212b5e2a9205d11b4",
+      "platform": "ethereum",
+      "networkId": "1672",
+      "type": "evm-erc20",
+      "symbol": "PGs",
+      "decimals": 18,
+      "name": "Procter & Gamble",
+      "coingeckoId": "procter-gamble-stove-tokenized-stock",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/procter-gamble-stove-tokenized-stock.webp",
+      "contractAddress": "0x822c3bf9e27ce9fb7231c44212b5e2a9205d11b4"
+    },
+    {
+      "id": "1672:evm-erc20:0x83e238c0a42ef9ade60513611e7757fc3e98406c",
+      "platform": "ethereum",
+      "networkId": "1672",
+      "type": "evm-erc20",
+      "symbol": "KGCs",
+      "decimals": 18,
+      "name": "Kinross Gold",
+      "coingeckoId": "kinross-gold-stove-tokenized-stock",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kinross-gold-stove-tokenized-stock.webp",
+      "contractAddress": "0x83e238c0a42ef9ade60513611e7757fc3e98406c"
+    },
+    {
       "id": "1672:evm-erc20:0x845150250d33af9e6079f91f46e6fbffc9217a44",
       "platform": "ethereum",
       "networkId": "1672",
@@ -136182,6 +136296,18 @@
       "coingeckoId": "ast-spacemobile-stove-tokenized-stock",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ast-spacemobile-stove-tokenized-stock.webp",
       "contractAddress": "0x8b3e58adda42e760450ae451fb43c67571ed6e72"
+    },
+    {
+      "id": "1672:evm-erc20:0x8b9b0a66f56223031fb14126f94e3357e556db78",
+      "platform": "ethereum",
+      "networkId": "1672",
+      "type": "evm-erc20",
+      "symbol": "UALs",
+      "decimals": 18,
+      "name": "United Airlines",
+      "coingeckoId": "united-airlines-stove-tokenized-stock",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/united-airlines-stove-tokenized-stock.webp",
+      "contractAddress": "0x8b9b0a66f56223031fb14126f94e3357e556db78"
     },
     {
       "id": "1672:evm-erc20:0x8d2ef4dffb746b9baa24b300218a04f4629ce45f",
@@ -136506,6 +136632,18 @@
       "coingeckoId": "meta-platforms-stove-tokenized-stock",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/meta-platforms-stove-tokenized-stock.webp",
       "contractAddress": "0xb024fa8770a6a0c490e81ad14cf9a57f316b51fc"
+    },
+    {
+      "id": "1672:evm-erc20:0xb2f4f20d500c77c0cc53a7f4df3419b341fbb631",
+      "platform": "ethereum",
+      "networkId": "1672",
+      "type": "evm-erc20",
+      "symbol": "TSCOs",
+      "decimals": 18,
+      "name": "Tractor Supply",
+      "coingeckoId": "tractor-supply-stove-tokenized-stock",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/tractor-supply-stove-tokenized-stock.webp",
+      "contractAddress": "0xb2f4f20d500c77c0cc53a7f4df3419b341fbb631"
     },
     {
       "id": "1672:evm-erc20:0xb42a4170e05a3ebfd1f475ebeea8ad78fcdab736",
@@ -136856,6 +136994,18 @@
       "contractAddress": "0xd60002a2a2ff095c0ef207df31bba6453fdc07a4"
     },
     {
+      "id": "1672:evm-erc20:0xd7139d264090c679e01f11eaa43cd4d68cbf31f3",
+      "platform": "ethereum",
+      "networkId": "1672",
+      "type": "evm-erc20",
+      "symbol": "KKRs",
+      "decimals": 18,
+      "name": "KKR & Co",
+      "coingeckoId": "kkr-co-stove-tokenized-stock",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/kkr-co-stove-tokenized-stock.webp",
+      "contractAddress": "0xd7139d264090c679e01f11eaa43cd4d68cbf31f3"
+    },
+    {
       "id": "1672:evm-erc20:0xd74df74b9f976ee03c6bb94ef8a2a74de45d4fe8",
       "platform": "ethereum",
       "networkId": "1672",
@@ -136878,6 +137028,18 @@
       "coingeckoId": "cisco-stove-tokenized-stock",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/cisco-stove-tokenized-stock.webp",
       "contractAddress": "0xd96234331c941aa93be4dbe65a6fabb6850607a6"
+    },
+    {
+      "id": "1672:evm-erc20:0xd987392899dce8332d7607b2d2d72f80ca69c983",
+      "platform": "ethereum",
+      "networkId": "1672",
+      "type": "evm-erc20",
+      "symbol": "FISVs",
+      "decimals": 18,
+      "name": "Fiserv",
+      "coingeckoId": "fiserv-stove-tokenized-stock",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/fiserv-stove-tokenized-stock.webp",
+      "contractAddress": "0xd987392899dce8332d7607b2d2d72f80ca69c983"
     },
     {
       "id": "1672:evm-erc20:0xd990cf81e9aea2417326fdfac12b19aa66f8b6c2",
@@ -137154,6 +137316,18 @@
       "coingeckoId": "spacex-stove-tokenized-stock",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/spacex-stove-tokenized-stock.webp",
       "contractAddress": "0xf9d3b3183a972abfd213404e8411f961e41b2571"
+    },
+    {
+      "id": "1672:evm-erc20:0xfc71f48323fa123a1cd82e055e4904a1905b94f5",
+      "platform": "ethereum",
+      "networkId": "1672",
+      "type": "evm-erc20",
+      "symbol": "IBMs",
+      "decimals": 18,
+      "name": "IBM Corp",
+      "coingeckoId": "ibm-corp-stove-tokenized-stock",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ibm-corp-stove-tokenized-stock.webp",
+      "contractAddress": "0xfc71f48323fa123a1cd82e055e4904a1905b94f5"
     },
     {
       "id": "1672:evm-erc20:0xfe6b58b39b7f726eaa47de1efff62b140db6ffa0",
@@ -191515,6 +191689,18 @@
       "contractAddress": "0x5979d7b546e38e414f7e9822514be443a4800529"
     },
     {
+      "id": "42161:evm-erc20:0x59863989d080b22476db95656d0c3cc18be92214",
+      "platform": "ethereum",
+      "networkId": "42161",
+      "type": "evm-erc20",
+      "symbol": "ARGt",
+      "decimals": 18,
+      "name": "Argentine Peso token",
+      "coingeckoId": "twin-argt",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/twin-argt.webp",
+      "contractAddress": "0x59863989d080b22476db95656d0c3cc18be92214"
+    },
+    {
       "id": "42161:evm-erc20:0x598ece1f84de48664ce6d5b55efa07557d152f12",
       "platform": "ethereum",
       "networkId": "42161",
@@ -207388,6 +207574,18 @@
       "contractAddress": "0xc4e61904b1f3dc2a05ad47915694fe4ca533806a"
     },
     {
+      "id": "42161:evm-erc20:0xc4ed6aba5373d78e160f4df39e011f078be54df8",
+      "platform": "ethereum",
+      "networkId": "42161",
+      "type": "evm-erc20",
+      "symbol": "BRAt",
+      "decimals": 18,
+      "name": "Brazilian Real token",
+      "coingeckoId": "twin-brat",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/twin-brat.webp",
+      "contractAddress": "0xc4ed6aba5373d78e160f4df39e011f078be54df8"
+    },
+    {
       "id": "42161:evm-erc20:0xc5050b23d4441f80023ec8847db0b7d1ed0868da",
       "platform": "ethereum",
       "networkId": "42161",
@@ -220094,6 +220292,18 @@
       "contractAddress": "0x2cf96cc07ae6ada66bf92a8c49aaafecd945c04c"
     },
     {
+      "id": "43114:evm-erc20:0x2e4e93eca2e16e4989b894e188b7f7fc0175703b",
+      "platform": "ethereum",
+      "networkId": "43114",
+      "type": "evm-erc20",
+      "symbol": "ARGt",
+      "decimals": 18,
+      "name": "Argentine Peso token",
+      "coingeckoId": "twin-argt",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/twin-argt.webp",
+      "contractAddress": "0x2e4e93eca2e16e4989b894e188b7f7fc0175703b"
+    },
+    {
       "id": "43114:evm-erc20:0x2ebbd389bf504fa9f0600361ef70c15eb62cc93b",
       "platform": "ethereum",
       "networkId": "43114",
@@ -224748,6 +224958,18 @@
       "coingeckoId": "aave-v3-frax",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/aave-v3-frax.webp",
       "contractAddress": "0xc45a479877e1e9dfe9fcd4056c699575a1045daa"
+    },
+    {
+      "id": "43114:evm-erc20:0xc4ed6aba5373d78e160f4df39e011f078be54df8",
+      "platform": "ethereum",
+      "networkId": "43114",
+      "type": "evm-erc20",
+      "symbol": "BRAt",
+      "decimals": 18,
+      "name": "Brazilian Real token",
+      "coingeckoId": "twin-brat",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/twin-brat.webp",
+      "contractAddress": "0xc4ed6aba5373d78e160f4df39e011f078be54df8"
     },
     {
       "id": "43114:evm-erc20:0xc5668c968f2fd3b56c190cb3abbbc7a6ad52ce06",
@@ -262346,6 +262568,18 @@
       "coingeckoId": "radio-caca",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/radio-caca.webp",
       "contractAddress": "0x12bb890508c125661e03b09ec06e404bc9289040"
+    },
+    {
+      "id": "56:evm-erc20:0x12c45413746fd1c294b6ab0a6a30852801b3546d",
+      "platform": "ethereum",
+      "networkId": "56",
+      "type": "evm-erc20",
+      "symbol": "WCMXR",
+      "decimals": 18,
+      "name": "Wrapped CMX-R",
+      "coingeckoId": "wrapped-cmx-r",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-cmx-r.webp",
+      "contractAddress": "0x12c45413746fd1c294b6ab0a6a30852801b3546d"
     },
     {
       "id": "56:evm-erc20:0x12c9220c70d6997c0b23f6b0b98f29ae1c99e42d",
@@ -324935,16 +325169,6 @@
       "isDefault": true
     },
     {
-      "id": "72344:evm-native",
-      "platform": "ethereum",
-      "networkId": "72344",
-      "type": "evm-native",
-      "symbol": "RUSD",
-      "decimals": 18,
-      "name": "Radius USD",
-      "isDefault": true
-    },
-    {
       "id": "723487:evm-native",
       "platform": "ethereum",
       "networkId": "723487",
@@ -353389,6 +353613,18 @@
       "contractAddress": "0xb4e017223fd3d639d0264de4da1b9e080325cb5e"
     },
     {
+      "id": "8453:evm-erc20:0xb4e63e6bb561754c8e8b4fc0704775fe4ed8fb42",
+      "platform": "ethereum",
+      "networkId": "8453",
+      "type": "evm-erc20",
+      "symbol": "OHLB",
+      "decimals": 18,
+      "name": "OpenHilbert",
+      "coingeckoId": "openhilbert",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/openhilbert.webp",
+      "contractAddress": "0xb4e63e6bb561754c8e8b4fc0704775fe4ed8fb42"
+    },
+    {
       "id": "8453:evm-erc20:0xb5068ad7e4ad8f7fe2fcf5abe2c043ab8866569c",
       "platform": "ethereum",
       "networkId": "8453",
@@ -360526,6 +360762,18 @@
       "contractAddress": "0xeffc8815487084a97edfdff968b56ea123421acb"
     },
     {
+      "id": "8453:evm-erc20:0xf016413834e6d1a14f3d628b11d6ef725a6bdbdd",
+      "platform": "ethereum",
+      "networkId": "8453",
+      "type": "evm-erc20",
+      "symbol": "ARGt",
+      "decimals": 18,
+      "name": "Argentine Peso token",
+      "coingeckoId": "twin-argt",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/twin-argt.webp",
+      "contractAddress": "0xf016413834e6d1a14f3d628b11d6ef725a6bdbdd"
+    },
+    {
       "id": "8453:evm-erc20:0xf0197f10ea542a67914ecc0ec5304dc9df1faf6f",
       "platform": "ethereum",
       "networkId": "8453",
@@ -362289,6 +362537,18 @@
       "coingeckoId": "wisdomtree-500-digital-fund",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wisdomtree-500-digital-fund.webp",
       "contractAddress": "0xfec440fdf48860ff6e2265bd1ef9cae8bb2cce8a"
+    },
+    {
+      "id": "8453:evm-erc20:0xfee29845569570f8e0119291dff77b7b93283aab",
+      "platform": "ethereum",
+      "networkId": "8453",
+      "type": "evm-erc20",
+      "symbol": "BRAt",
+      "decimals": 18,
+      "name": "Brazilian Real token",
+      "coingeckoId": "twin-brat",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/twin-brat.webp",
+      "contractAddress": "0xfee29845569570f8e0119291dff77b7b93283aab"
     },
     {
       "id": "8453:evm-erc20:0xfee9bee35fa54bf037ea3b49a6c791b989172dd0",
@@ -394513,7 +394773,7 @@
       "decimals": 9,
       "name": "SN41 Almanac",
       "coingeckoId": "sportstensor",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao/bittensor-sn41-6a2deec1.webp",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao/bittensor-sn41-80bbf69d.webp",
       "isDefault": true,
       "netuid": 41,
       "subnetName": "Almanac",
@@ -395857,7 +396117,7 @@
       "symbol": "γSN41",
       "decimals": 9,
       "name": "SN41 Almanac Credits",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao/bittensor-sn41-6a2deec1.webp",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao/bittensor-sn41-80bbf69d.webp",
       "isDefault": true,
       "netuid": 41,
       "subnetName": "Almanac",
@@ -439802,6 +440062,18 @@
       "mintAddress": "HoQYRCnUeyZZyFiPtYDw48kHyGwjsaUXJxDVtxcK4yPg"
     },
     {
+      "id": "solana-mainnet:sol-spl:HoYZYZFAvEZrGoKKJKSiCNTBAJu1uYGzBMMdVwd4ZPAD",
+      "platform": "solana",
+      "networkId": "solana-mainnet",
+      "type": "sol-spl",
+      "symbol": "ZPAD",
+      "decimals": 6,
+      "name": "zpad",
+      "coingeckoId": "zpad",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zpad.webp",
+      "mintAddress": "HoYZYZFAvEZrGoKKJKSiCNTBAJu1uYGzBMMdVwd4ZPAD"
+    },
+    {
       "id": "solana-mainnet:sol-spl:HoZsDYnsna4LJJoQE7yqzrRTSj5eDhe4hFecqmawMeRW",
       "platform": "solana",
       "networkId": "solana-mainnet",
@@ -449521,6 +449793,18 @@
       "mintAddress": "4rLx5rzCp4Bb8Zvz9pQECPzPTKdJQ9p8arKMTh22pump"
     },
     {
+      "id": "solana-mainnet:sol-token2022:4rS8TV8wNz6enktAkgXRXRrwgFCr4MHYxNcUdTwapump",
+      "platform": "solana",
+      "networkId": "solana-mainnet",
+      "type": "sol-token2022",
+      "symbol": "NULL403",
+      "decimals": 6,
+      "name": "NULL403 Protocol",
+      "coingeckoId": "null403-protocol",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/null403-protocol.webp",
+      "mintAddress": "4rS8TV8wNz6enktAkgXRXRrwgFCr4MHYxNcUdTwapump"
+    },
+    {
       "id": "solana-mainnet:sol-token2022:4rWuWZei2iFNHYpnz5wjMeSvimsJcj5EgpSNvNS1pump",
       "platform": "solana",
       "networkId": "solana-mainnet",
@@ -451621,6 +451905,18 @@
       "mintAddress": "6MFiqqkS4MUwmkoa8sj5UJcFzJGVxHD1yEpoyRRUdoge"
     },
     {
+      "id": "solana-mainnet:sol-token2022:6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
+      "platform": "solana",
+      "networkId": "solana-mainnet",
+      "type": "sol-token2022",
+      "symbol": "GRINCH",
+      "decimals": 6,
+      "name": "Between Breaths",
+      "coingeckoId": "between-breaths",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/between-breaths.webp",
+      "mintAddress": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump"
+    },
+    {
       "id": "solana-mainnet:sol-token2022:6NiPa13GKdgd8kmvaSibCSAVdsGgViVgRCtP7iLapump",
       "platform": "solana",
       "networkId": "solana-mainnet",
@@ -451787,6 +452083,18 @@
       "coingeckoId": "justice-for-poppy",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/justice-for-poppy.webp",
       "mintAddress": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8"
+    },
+    {
+      "id": "solana-mainnet:sol-token2022:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
+      "platform": "solana",
+      "networkId": "solana-mainnet",
+      "type": "sol-token2022",
+      "symbol": "OBLIT",
+      "decimals": 6,
+      "name": "Oblit",
+      "coingeckoId": "oblit",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/oblit.webp",
+      "mintAddress": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR"
     },
     {
       "id": "solana-mainnet:sol-token2022:6uQQGTmjEDKP8Ag1ST3UoXkLjjzuU4Ax7mYcnu9Tpump",
@@ -464603,6 +464911,18 @@
       "coingeckoId": "anchat",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/anchat.webp",
       "mintAddress": "EZGb7aaSbCHbE6DcfynezKRc9Bkzxs8stP97H6WEpump"
+    },
+    {
+      "id": "solana-mainnet:sol-token2022:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+      "platform": "solana",
+      "networkId": "solana-mainnet",
+      "type": "sol-token2022",
+      "symbol": "Qavvi",
+      "decimals": 6,
+      "name": "Qavvi",
+      "coingeckoId": "qavvi",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/qavvi.webp",
+      "mintAddress": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump"
     },
     {
       "id": "solana-mainnet:sol-token2022:F1ppSHedBsGGwEKH78JVgoqr4xkQHswtsGGLpgM7bCP2",
@@ -484114,6 +484434,15 @@
   ],
   "miniMetadatas": [
     {
+      "id": "000cac2bceaaf43fe8d041374eea82f7",
+      "source": "substrate-dtao",
+      "chainId": "zkverify-volta-testnet",
+      "specVersion": 2002000,
+      "version": "v16",
+      "data": null,
+      "extra": null
+    },
+    {
       "id": "005871113361a9ac88807c5908199d31",
       "source": "substrate-foreignassets",
       "chainId": "polymesh",
@@ -484236,6 +484565,15 @@
       "extra": {
         "palletId": "Tokens"
       }
+    },
+    {
+      "id": "04da1a0464c2eb5792fc523c2ac35cbf",
+      "source": "substrate-assets",
+      "chainId": "zkverify-volta-testnet",
+      "specVersion": 2002000,
+      "version": "v16",
+      "data": null,
+      "extra": null
     },
     {
       "id": "05908b04fb109a957188c5c4020b1ec8",
@@ -484855,15 +485193,6 @@
       "extra": null
     },
     {
-      "id": "1708faf0a8c1479b715e2a16ff743067",
-      "source": "substrate-foreignassets",
-      "chainId": "vara",
-      "specVersion": 20200,
-      "version": "v16",
-      "data": null,
-      "extra": null
-    },
-    {
       "id": "17927aeb0ff7bcb4ef802f4f22558d68",
       "source": "substrate-foreignassets",
       "chainId": "bittensor",
@@ -485097,15 +485426,6 @@
       "extra": null
     },
     {
-      "id": "1caa3cdbabfb0a05253486059048299f",
-      "source": "substrate-foreignassets",
-      "chainId": "zkverify-volta-testnet",
-      "specVersion": 2001000,
-      "version": "v16",
-      "data": null,
-      "extra": null
-    },
-    {
       "id": "1cad2ea1ff63a58e6f67ed51c9fed0eb",
       "source": "substrate-gamma",
       "chainId": "xode-polkadot",
@@ -485113,6 +485433,17 @@
       "version": "v16",
       "data": null,
       "extra": null
+    },
+    {
+      "id": "1df0ee8b30a8654819478e9032e34364",
+      "source": "substrate-tokens",
+      "chainId": "zkverify-volta-testnet",
+      "specVersion": 2002000,
+      "version": "v16",
+      "data": null,
+      "extra": {
+        "palletId": "Tokens"
+      }
     },
     {
       "id": "1e765a85d03295301569b736cda7f584",
@@ -485124,18 +485455,6 @@
       "extra": {
         "useLegacyTransferableCalculation": false,
         "existentialDeposit": "33333333"
-      }
-    },
-    {
-      "id": "1e830c32bbf3893825bba9f0393af422",
-      "source": "substrate-native",
-      "chainId": "zkverify-volta-testnet",
-      "specVersion": 2001000,
-      "version": "v16",
-      "data": "0x6d6574610fb4000c1c73705f636f72651863727970746f2c4163636f756e7449643332000004000401205b75383b2033325d0000040000032000000008000800000503000c0000050500100000061400140000050700180000060c001c0000020c00200c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401240453000004002801185665633c543e000024083870616c6c65745f7374616b696e672c556e6c6f636b4368756e6b041c42616c616e636501140008011476616c756510011c42616c616e636500010c657261180120457261496e64657800002800000224002c0000050400300000030800000008003408306672616d655f73797374656d2c4163636f756e74496e666f08144e6f6e6365010c2c4163636f756e74446174610138001401146e6f6e63650c01144e6f6e6365000124636f6e73756d6572730c0120526566436f756e7400012470726f7669646572730c0120526566436f756e7400012c73756666696369656e74730c0120526566436f756e740001106461746138012c4163636f756e74446174610000380c3c70616c6c65745f62616c616e6365731474797065732c4163636f756e7444617461041c42616c616e63650114001001106672656514011c42616c616e6365000120726573657276656414011c42616c616e636500011866726f7a656e14011c42616c616e6365000114666c6167733c01284578747261466c61677300003c0c3c70616c6c65745f62616c616e636573147479706573284578747261466c6167730000040014011075313238000040082c7a6b765f72756e74696d654452756e74696d65486f6c64526561736f6e00011820507265696d616765040044016c70616c6c65745f707265696d6167653a3a486f6c64526561736f6e0002001c5374616b696e67040048016870616c6c65745f7374616b696e673a3a486f6c64526561736f6e0007001c53657373696f6e04004c016870616c6c65745f73657373696f6e3a3a486f6c64526561736f6e000b0024416767726567617465040050017070616c6c65745f6167677265676174653a3a486f6c64526561736f6e0051002458636d50616c6c6574040054015870616c6c65745f78636d3a3a486f6c64526561736f6e008c003c436f6d6d6f6e566572696669657273040058019070616c6c65745f7665726966696572733a3a636f6d6d6f6e3a3a486f6c64526561736f6e00a00000440c3c70616c6c65745f707265696d6167651870616c6c657428486f6c64526561736f6e00010420507265696d6167650000000048103870616c6c65745f7374616b696e671870616c6c65741870616c6c657428486f6c64526561736f6e0001041c5374616b696e67000000004c0c3870616c6c65745f73657373696f6e1870616c6c657428486f6c64526561736f6e000104104b65797300000000500c4070616c6c65745f6167677265676174651870616c6c657428486f6c64526561736f6e0001102c4167677265676174696f6e00000018446f6d61696e0001002044656c697665727900020024416c6c6f776c69737400030000540c2870616c6c65745f78636d1870616c6c657428486f6c64526561736f6e00010438417574686f72697a65416c6961730000000058104070616c6c65745f76657269666965727318636f6d6d6f6e1870616c6c657428486f6c64526561736f6e00010438566b526567697374726174696f6e000000005c040c436f7704045401600004006000000060000005020064082873705f76657273696f6e3852756e74696d6556657273696f6e0000200124737065635f6e616d655c0144436f773c277374617469632c207374723e000124696d706c5f6e616d655c0144436f773c277374617469632c207374723e000144617574686f72696e675f76657273696f6e0c010c753332000130737065635f76657273696f6e0c010c753332000130696d706c5f76657273696f6e0c010c7533320001106170697368011c4170697356656300014c7472616e73616374696f6e5f76657273696f6e0c010c75333200013873797374656d5f76657273696f6e0801087538000068040c436f77040454016c0004006c0000006c00000270007000000408300c00740c4c626f756e6465645f636f6c6c656374696f6e73407765616b5f626f756e6465645f766563385765616b426f756e64656456656308045401780453000004008001185665633c543e0000780c3c70616c6c65745f62616c616e6365731474797065732c42616c616e63654c6f636b041c42616c616e63650114000c010869643001384c6f636b4964656e746966696572000118616d6f756e7414011c42616c616e636500011c726561736f6e737c011c526561736f6e7300007c0c3c70616c6c65745f62616c616e6365731474797065731c526561736f6e7300010c0c466565000000104d6973630001000c416c6c00020000800000027800840c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401880453000004008c01185665633c543e0000880c3c70616c6c65745f62616c616e6365731474797065732c52657365727665446174610844526573657276654964656e74696669657201301c42616c616e63650114000801086964300144526573657276654964656e746966696572000118616d6f756e7414011c42616c616e636500008c0000028800900c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401940453000004009801185665633c543e00009414346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e740808496401401c42616c616e636501140008010869644001084964000118616d6f756e7414011c42616c616e636500009800000294009c0c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401a0045300000400a801185665633c543e0000a014346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e740808496401a41c42616c616e63650114000801086964a401084964000118616d6f756e7414011c42616c616e63650000a4082c7a6b765f72756e74696d654c52756e74696d65467265657a65526561736f6e00010000a8000002a000ac083870616c6c65745f7374616b696e67345374616b696e674c656467657204045400001401147374617368000130543a3a4163636f756e744964000114746f74616c10013042616c616e63654f663c543e00011861637469766510013042616c616e63654f663c543e000124756e6c6f636b696e672001f0426f756e6465645665633c556e6c6f636b4368756e6b3c42616c616e63654f663c543e3e2c20543a3a4d6178556e6c6f636b696e674368756e6b733e0001586c65676163795f636c61696d65645f72657761726473b00194426f756e6465645665633c457261496e6465782c20543a3a486973746f727944657074683e0000b00c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e646564566563080454010c0453000004001c01185665633c543e00000c1853797374656d011853797374656d041c4163636f756e740101040200344101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008004e8205468652066756c6c206163636f756e7420696e666f726d6174696f6e20666f72206120706172746963756c6172206163636f756e742049442e0000081c56657273696f6e64910430747a6b762d72756e74696d65207a6b762d6e6f64650100000068881e000100000054df6acb689907609b0500000037e397fc7c91f5e40200000040fe3ad401f8959a06000000d2bc9897eed08f1503000000f78b278be53f454c02000000cbca25e39f14238702000000687ad44ad37f03c201000000ab3c0572291feb8b01000000ed99c5acb25eedf503000000bc9d89904f5b923f0100000037c8bb1350a9a2a804000000f3ff14d5ab5270590300000018ef58a3b67ba77001000000ccd9de6396c899ca010000009ffb505aa738d69c0100000091b1c8b16328eb92020000006ff52ee858e6c5bd020000004353432ceab01d1001000000af2c0297a23e6d3d0f000000fbc577b9d747efd6010000007dc23ff6bf0f15ca0100000001000000010484204765742074686520636861696e277320696e2d636f64652076657273696f6e2e28535335385072656669782c08fb0014a8205468652064657369676e61746564205353353820707265666978206f66207468697320636861696e2e0039012054686973207265706c6163657320746865202273733538466f726d6174222070726f7065727479206465636c6172656420696e2074686520636861696e20737065632e20526561736f6e20697331012074686174207468652072756e74696d652073686f756c64206b6e6f772061626f7574207468652070726566697820696e206f7264657220746f206d616b6520757365206f662069742061737020616e206964656e746966696572206f662074686520636861696e2e0000002042616c616e636573012042616c616e63657310144c6f636b73010104020074040010b820416e79206c6971756964697479206c6f636b73206f6e20736f6d65206163636f756e742062616c616e6365732e2501204e4f54453a2053686f756c64206f6e6c79206265206163636573736564207768656e2073657474696e672c206368616e67696e6720616e642066726565696e672061206c6f636b2e00ad0120557365206f66206c6f636b73206973206465707265636174656420696e206661766f7572206f6620667265657a65732e20536565206068747470733a2f2f6769746875622e636f6d2f706172697479746563682f7375627374726174652f70756c6c2f31323935312f6020526573657276657301010402008404000ca4204e616d6564207265736572766573206f6e20736f6d65206163636f756e742062616c616e6365732e00b10120557365206f66207265736572766573206973206465707265636174656420696e206661766f7572206f6620686f6c64732e20536565206068747470733a2f2f6769746875622e636f6d2f706172697479746563682f7375627374726174652f70756c6c2f31323935312f6014486f6c64730101040200900400046c20486f6c6473206f6e206163636f756e742062616c616e6365732e1c467265657a657301010402009c0400048820467265657a65206c6f636b73206f6e206163636f756e742062616c616e6365732e0000000004001c5374616b696e67011c5374616b696e6704184c65646765720001040200ac0400104501204d61702066726f6d20616c6c2028756e6c6f636b6564292022636f6e74726f6c6c657222206163636f756e747320746f2074686520696e666f20726567617264696e6720746865207374616b696e672e007501204e6f74653a20416c6c2074686520726561647320616e64206d75746174696f6e7320746f20746869732073746f72616765202a4d5553542a20626520646f6e65207468726f75676820746865206d6574686f6473206578706f736564e8206279205b605374616b696e674c6564676572605d20746f20656e73757265206461746120616e64206c6f636b20636f6e73697374656e63792e000000000700040000000000210e0000000000",
-      "extra": {
-        "useLegacyTransferableCalculation": false,
-        "existentialDeposit": "10000000000000000"
       }
     },
     {
@@ -485270,6 +485589,15 @@
       "source": "substrate-dtao",
       "chainId": "ajuna",
       "specVersion": 809,
+      "version": "v16",
+      "data": null,
+      "extra": null
+    },
+    {
+      "id": "22d23cc0985a161a35ed622f0b710aad",
+      "source": "substrate-dtao",
+      "chainId": "vara",
+      "specVersion": 20201,
       "version": "v16",
       "data": null,
       "extra": null
@@ -485446,6 +485774,19 @@
       "extra": null
     },
     {
+      "id": "2b9362304aece6e263295cf60a07c86c",
+      "source": "substrate-native",
+      "chainId": "vara",
+      "specVersion": 20201,
+      "version": "v16",
+      "data": "0x6d6574610ff8000c1c73705f636f72651863727970746f2c4163636f756e7449643332000004000401205b75383b2033325d0000040000032000000008000800000503000c08306672616d655f73797374656d2c4163636f756e74496e666f08144e6f6e636501102c4163636f756e74446174610114001401146e6f6e63651001144e6f6e6365000124636f6e73756d657273100120526566436f756e7400012470726f766964657273100120526566436f756e7400012c73756666696369656e7473100120526566436f756e740001106461746114012c4163636f756e74446174610000100000050500140c3c70616c6c65745f62616c616e6365731474797065732c4163636f756e7444617461041c42616c616e63650118001001106672656518011c42616c616e6365000120726573657276656418011c42616c616e636500011866726f7a656e18011c42616c616e6365000114666c6167731c01284578747261466c61677300001800000507001c0c3c70616c6c65745f62616c616e636573147479706573284578747261466c61677300000400180110753132380000200000020800240000061800280c3473705f61726974686d65746963287065725f7468696e67731c50657262696c6c0000040010010c75333200002c00000504003000000610003400000210003804184f7074696f6e04045401000108104e6f6e6500000010536f6d6504000000000100003c0c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401400453000004004401185665633c543e000040083870616c6c65745f7374616b696e672c556e6c6f636b4368756e6b041c42616c616e636501180008011476616c756524011c42616c616e636500010c657261300120457261496e64657800004400000240004804184f7074696f6e04045401100108104e6f6e6500000010536f6d6504001000000100004c00000308000000080050085c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c7324506f6f6c537461746500010c104f70656e0000001c426c6f636b65640001002844657374726f79696e67000200005404184f7074696f6e04045401580108104e6f6e6500000010536f6d65040058000001000058000004082800005c085c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c7350436f6d6d697373696f6e4368616e676552617465042c426c6f636b4e756d6265720110000801306d61785f696e63726561736528011c50657262696c6c0001246d696e5f64656c617910012c426c6f636b4e756d62657200006004184f7074696f6e04045401640108104e6f6e6500000010536f6d65040064000001000064085c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c7364436f6d6d697373696f6e436c61696d5065726d697373696f6e04244163636f756e74496401000108385065726d697373696f6e6c6573730000001c4163636f756e7404000001244163636f756e744964000100006800000502006c082873705f76657273696f6e3852756e74696d6556657273696f6e0000200124737065635f6e616d6568013452756e74696d65537472696e67000124696d706c5f6e616d6568013452756e74696d65537472696e67000144617574686f72696e675f76657273696f6e10010c753332000130737065635f76657273696f6e10010c753332000130696d706c5f76657273696f6e10010c7533320001106170697370011c4170697356656300014c7472616e73616374696f6e5f76657273696f6e10010c75333200013473746174655f76657273696f6e0801087538000070040c436f7704045401740004007400000074000002780078000004084c10007c0c4c626f756e6465645f636f6c6c656374696f6e73407765616b5f626f756e6465645f766563385765616b426f756e64656456656308045401800453000004008801185665633c543e0000800c3c70616c6c65745f62616c616e6365731474797065732c42616c616e63654c6f636b041c42616c616e63650118000c010869644c01384c6f636b4964656e746966696572000118616d6f756e7418011c42616c616e636500011c726561736f6e7384011c526561736f6e730000840c3c70616c6c65745f62616c616e6365731474797065731c526561736f6e7300010c0c466565000000104d6973630001000c416c6c000200008800000280008c0c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401900453000004009401185665633c543e0000900c3c70616c6c65745f62616c616e6365731474797065732c52657365727665446174610844526573657276654964656e746966696572014c1c42616c616e636501180008010869644c0144526573657276654964656e746966696572000118616d6f756e7418011c42616c616e63650000940000029000980c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e646564566563080454019c045300000400a801185665633c543e00009c14346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e740808496401a01c42616c616e63650118000801086964a001084964000118616d6f756e7418011c42616c616e63650000a00830766172615f72756e74696d654452756e74696d65486f6c64526561736f6e00010420507265696d6167650400a4016c70616c6c65745f707265696d6167653a3a486f6c64526561736f6e00170000a40c3c70616c6c65745f707265696d6167651870616c6c657428486f6c64526561736f6e00010420507265696d61676500000000a80000029c00ac0c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401b0045300000400bc01185665633c543e0000b014346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e740808496401b41c42616c616e63650118000801086964b401084964000118616d6f756e7418011c42616c616e63650000b40830766172615f72756e74696d654c52756e74696d65467265657a65526561736f6e0001043c4e6f6d696e6174696f6e506f6f6c730400b8019470616c6c65745f6e6f6d696e6174696f6e5f706f6f6c733a3a467265657a65526561736f6e001f0000b80c5c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c731870616c6c657430467265657a65526561736f6e00010438506f6f6c4d696e42616c616e636500000000bc000002b000c00c3473705f61726974686d657469632c66697865645f706f696e742446697865645531323800000400180110753132380000c4083870616c6c65745f7374616b696e67345374616b696e674c656467657204045400001401147374617368000130543a3a4163636f756e744964000114746f74616c24013042616c616e63654f663c543e00011861637469766524013042616c616e63654f663c543e000124756e6c6f636b696e673c01f0426f756e6465645665633c556e6c6f636b4368756e6b3c42616c616e63654f663c543e3e2c20543a3a4d6178556e6c6f636b696e674368756e6b733e0001586c65676163795f636c61696d65645f72657761726473c80194426f756e6465645665633c457261496e6465782c20543a3a486973746f727944657074683e0000c80c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401100453000004003401185665633c543e0000cc00000408101800d0000002cc00d4085c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c7328506f6f6c4d656d626572040454000010011c706f6f6c5f6964100118506f6f6c4964000118706f696e747318013042616c616e63654f663c543e0001706c6173745f7265636f726465645f7265776172645f636f756e746572c00140543a3a526577617264436f756e746572000138756e626f6e64696e675f65726173d801e0426f756e64656442547265654d61703c457261496e6465782c2042616c616e63654f663c543e2c20543a3a4d6178556e626f6e64696e673e0000d80c4c626f756e6465645f636f6c6c656374696f6e7344626f756e6465645f62747265655f6d61703c426f756e64656442547265654d61700c044b011004560118045300000400dc013842547265654d61703c4b2c20563e0000dc042042547265654d617008044b011004560118000400d0000000e0085c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c733c426f6e646564506f6f6c496e6e65720404540000140128636f6d6d697373696f6ee40134436f6d6d697373696f6e3c543e0001386d656d6265725f636f756e74657210010c753332000118706f696e747318013042616c616e63654f663c543e000114726f6c6573f0015c506f6f6c526f6c65733c543a3a4163636f756e7449643e0001147374617465500124506f6f6c53746174650000e4085c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c7328436f6d6d697373696f6e040454000014011c63757272656e7454017c4f7074696f6e3c2850657262696c6c2c20543a3a4163636f756e744964293e00010c6d6178e8013c4f7074696f6e3c50657262696c6c3e00012c6368616e67655f72617465ec01bc4f7074696f6e3c436f6d6d697373696f6e4368616e6765526174653c426c6f636b4e756d626572466f723c543e3e3e0001347468726f74746c655f66726f6d4801644f7074696f6e3c426c6f636b4e756d626572466f723c543e3e000140636c61696d5f7065726d697373696f6e6001bc4f7074696f6e3c436f6d6d697373696f6e436c61696d5065726d697373696f6e3c543a3a4163636f756e7449643e3e0000e804184f7074696f6e04045401280108104e6f6e6500000010536f6d650400280000010000ec04184f7074696f6e040454015c0108104e6f6e6500000010536f6d6504005c0000010000f0085c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c7324506f6f6c526f6c657304244163636f756e7449640100001001246465706f7369746f720001244163636f756e744964000110726f6f743801444f7074696f6e3c4163636f756e7449643e0001246e6f6d696e61746f723801444f7074696f6e3c4163636f756e7449643e00011c626f756e6365723801444f7074696f6e3c4163636f756e7449643e0000f40c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401080453000004002001185665633c543e0000101853797374656d011853797374656d041c4163636f756e7401010402000c4101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008004e8205468652066756c6c206163636f756e7420696e666f726d6174696f6e20666f72206120706172746963756c6172206163636f756e742049442e0000081c56657273696f6e6c91041076617261107661726101000000e94e00000100000058ed99c5acb25eedf503000000cbca25e39f1423870200000049eaaf1b548a0cb00500000091d5df18b0d2cf58020000002a5e924655399e6001000000687ad44ad37f03c201000000f3ff14d5ab5270590300000017a6bc0d0062aeb30100000018ef58a3b67ba7700100000029ca33476f4108aa01000000f757f704c8ea14fe01000000fe1bbc43de74baec01000000fbc577b9d747efd601000000df6acb689907609b0500000037e397fc7c91f5e40200000040fe3ad401f8959a06000000d2bc9897eed08f1503000000f78b278be53f454c02000000ab3c0572291feb8b02000000bc9d89904f5b923f0100000037c8bb1350a9a2a804000000ff8dc88037f262230200000001000000010484204765742074686520636861696e277320696e2d636f64652076657273696f6e2e28535335385072656669782c08890014a8205468652064657369676e61746564205353353820707265666978206f66207468697320636861696e2e0039012054686973207265706c6163657320746865202273733538466f726d6174222070726f7065727479206465636c6172656420696e2074686520636861696e20737065632e20526561736f6e20697331012074686174207468652072756e74696d652073686f756c64206b6e6f772061626f7574207468652070726566697820696e206f7264657220746f206d616b6520757365206f662069742061737020616e206964656e746966696572206f662074686520636861696e2e0000002042616c616e636573012042616c616e63657310144c6f636b7301010402007c040010b820416e79206c6971756964697479206c6f636b73206f6e20736f6d65206163636f756e742062616c616e6365732e2501204e4f54453a2053686f756c64206f6e6c79206265206163636573736564207768656e2073657474696e672c206368616e67696e6720616e642066726565696e672061206c6f636b2e00ad0120557365206f66206c6f636b73206973206465707265636174656420696e206661766f7572206f6620667265657a65732e20536565206068747470733a2f2f6769746875622e636f6d2f706172697479746563682f7375627374726174652f70756c6c2f31323935312f6020526573657276657301010402008c04000ca4204e616d6564207265736572766573206f6e20736f6d65206163636f756e742062616c616e6365732e00b10120557365206f66207265736572766573206973206465707265636174656420696e206661766f7572206f6620686f6c64732e20536565206068747470733a2f2f6769746875622e636f6d2f706172697479746563682f7375627374726174652f70756c6c2f31323935312f6014486f6c64730101040200980400046c20486f6c6473206f6e206163636f756e742062616c616e6365732e1c467265657a65730101040200ac0400048820467265657a65206c6f636b73206f6e206163636f756e742062616c616e6365732e0000000005001c5374616b696e67011c5374616b696e6704184c65646765720001040200c40400104501204d61702066726f6d20616c6c2028756e6c6f636b6564292022636f6e74726f6c6c657222206163636f756e747320746f2074686520696e666f20726567617264696e6720746865207374616b696e672e007501204e6f74653a20416c6c2074686520726561647320616e64206d75746174696f6e7320746f20746869732073746f72616765202a4d5553542a20626520646f6e65207468726f75676820746865206d6574686f6473206578706f736564e8206279205b605374616b696e674c6564676572605d20746f20656e73757265206461746120616e64206c6f636b20636f6e73697374656e63792e000000000d003c4e6f6d696e6174696f6e506f6f6c73013c4e6f6d696e6174696f6e506f6f6c730c2c506f6f6c4d656d626572730001040500d404000c4020416374697665206d656d626572732e00d02054574f582d4e4f54453a20534146452073696e636520604163636f756e7449646020697320612073656375726520686173682e2c426f6e646564506f6f6c730001040510e0040004682053746f7261676520666f7220626f6e64656420706f6f6c732e204d657461646174610101040510f40400045c204d6574616461746120666f722074686520706f6f6c2e000000001f00040000000000990a0000000000",
+      "extra": {
+        "useLegacyTransferableCalculation": false,
+        "existentialDeposit": "1000000000000",
+        "nominationPoolsPalletId": "py/nopls"
+      }
+    },
+    {
       "id": "2baa1e122763c7b1f8dbeef1d612643d",
       "source": "substrate-tokens",
       "chainId": "xode-polkadot",
@@ -485479,6 +485820,15 @@
       "source": "substrate-gamma",
       "chainId": "vflow",
       "specVersion": 2000000,
+      "version": "v16",
+      "data": null,
+      "extra": null
+    },
+    {
+      "id": "2c461867471943466c6370c211089835",
+      "source": "substrate-gamma",
+      "chainId": "zkverify-volta-testnet",
+      "specVersion": 2002000,
       "version": "v16",
       "data": null,
       "extra": null
@@ -485613,6 +485963,15 @@
       "extra": null
     },
     {
+      "id": "2fdf7446402e0fefc49a42c0a7a949c7",
+      "source": "substrate-psp22",
+      "chainId": "zkverify-volta-testnet",
+      "specVersion": 2002000,
+      "version": "v16",
+      "data": null,
+      "extra": null
+    },
+    {
       "id": "300a1a4376106ed7c2311983394c8d14",
       "source": "substrate-gamma",
       "chainId": "torus",
@@ -485704,15 +486063,6 @@
       "source": "substrate-hydration",
       "chainId": "rococo-ewx-testnet",
       "specVersion": 116,
-      "version": "v16",
-      "data": null,
-      "extra": null
-    },
-    {
-      "id": "334fa37a7aa27d0cf8d53611ba3fb35c",
-      "source": "substrate-gamma",
-      "chainId": "zkverify-volta-testnet",
-      "specVersion": 2001000,
       "version": "v16",
       "data": null,
       "extra": null
@@ -486380,15 +486730,6 @@
       "extra": null
     },
     {
-      "id": "4a6f5ee9381414e0f131030479ac97e0",
-      "source": "substrate-psp22",
-      "chainId": "zkverify-volta-testnet",
-      "specVersion": 2001000,
-      "version": "v16",
-      "data": null,
-      "extra": null
-    },
-    {
       "id": "4ba67e68a8b76c8140924471f9c867d8",
       "source": "substrate-foreignassets",
       "chainId": "autonomys",
@@ -487013,15 +487354,6 @@
       "extra": null
     },
     {
-      "id": "5cfa674459111063a1f55bb169e92de7",
-      "source": "substrate-hydration",
-      "chainId": "vara",
-      "specVersion": 20200,
-      "version": "v16",
-      "data": null,
-      "extra": null
-    },
-    {
       "id": "5d8ae2bdd200028230e08bd46310ad5a",
       "source": "substrate-assets",
       "chainId": "kreivo",
@@ -487328,6 +487660,15 @@
       "extra": null
     },
     {
+      "id": "670711643e0ed4b1b7ad3ffab8c61dcc",
+      "source": "substrate-assets",
+      "chainId": "vara",
+      "specVersion": 20201,
+      "version": "v16",
+      "data": null,
+      "extra": null
+    },
+    {
       "id": "675859039cf38a4d0bd497ab7fd5dae3",
       "source": "substrate-dtao",
       "chainId": "incentium",
@@ -487471,15 +487812,6 @@
       "source": "substrate-assets",
       "chainId": "westend-coretime-testnet",
       "specVersion": 1027001,
-      "version": "v16",
-      "data": null,
-      "extra": null
-    },
-    {
-      "id": "6baf05e2a3b251f04320cdd1d21ca3dd",
-      "source": "substrate-psp22",
-      "chainId": "vara",
-      "specVersion": 20200,
       "version": "v16",
       "data": null,
       "extra": null
@@ -487684,10 +488016,10 @@
       "extra": null
     },
     {
-      "id": "71e4127deaca4d4e1f148a848be9c9a7",
+      "id": "718adbc0b6b914ffc9b606fa5eb1cf2b",
       "source": "substrate-tokens",
-      "chainId": "zkverify-volta-testnet",
-      "specVersion": 2001000,
+      "chainId": "vara",
+      "specVersion": 20201,
       "version": "v16",
       "data": null,
       "extra": {
@@ -488109,15 +488441,6 @@
       "extra": null
     },
     {
-      "id": "7fab5d97a86a840d44a3105c5c5bd9ed",
-      "source": "substrate-dtao",
-      "chainId": "vara",
-      "specVersion": 20200,
-      "version": "v16",
-      "data": null,
-      "extra": null
-    },
-    {
       "id": "8013a18be02e09e7989c4377b1dcfe66",
       "source": "substrate-hydration",
       "chainId": "chainflip-testnet",
@@ -488300,15 +488623,6 @@
       "source": "substrate-foreignassets",
       "chainId": "paseo-people-chain",
       "specVersion": 2005005,
-      "version": "v16",
-      "data": null,
-      "extra": null
-    },
-    {
-      "id": "85de48e4750de13eff02e10dfdfca824",
-      "source": "substrate-dtao",
-      "chainId": "zkverify-volta-testnet",
-      "specVersion": 2001000,
       "version": "v16",
       "data": null,
       "extra": null
@@ -488937,15 +489251,6 @@
       "extra": null
     },
     {
-      "id": "953cb9dd77de02b47a25a24d31691b80",
-      "source": "substrate-gamma",
-      "chainId": "vara",
-      "specVersion": 20200,
-      "version": "v16",
-      "data": null,
-      "extra": null
-    },
-    {
       "id": "9548d9de5374073cac11385336f58160",
       "source": "substrate-tokens",
       "chainId": "incentium",
@@ -489038,6 +489343,15 @@
       "source": "substrate-gamma",
       "chainId": "kusama-asset-hub",
       "specVersion": 2007002,
+      "version": "v16",
+      "data": null,
+      "extra": null
+    },
+    {
+      "id": "9908cd9b7e722d202c8e7893dbe30938",
+      "source": "substrate-hydration",
+      "chainId": "vara",
+      "specVersion": 20201,
       "version": "v16",
       "data": null,
       "extra": null
@@ -489433,6 +489747,15 @@
       }
     },
     {
+      "id": "a1ed17fb6cac2286e377fa5ee8e6ff63",
+      "source": "substrate-hydration",
+      "chainId": "zkverify-volta-testnet",
+      "specVersion": 2002000,
+      "version": "v16",
+      "data": null,
+      "extra": null
+    },
+    {
       "id": "a1f90526bee7dd2add1f2c7bafc5f360",
       "source": "substrate-gamma",
       "chainId": "kusama-bridge-hub",
@@ -489603,15 +489926,6 @@
       "source": "substrate-hydration",
       "chainId": "paseo-people-next",
       "specVersion": 3007000,
-      "version": "v16",
-      "data": null,
-      "extra": null
-    },
-    {
-      "id": "a82b17440afd6f857b16eabed0ca076b",
-      "source": "substrate-assets",
-      "chainId": "zkverify-volta-testnet",
-      "specVersion": 2001000,
       "version": "v16",
       "data": null,
       "extra": null
@@ -489955,6 +490269,15 @@
       "extra": null
     },
     {
+      "id": "b1791f206dbfd66b8bd9689a1e72fb4b",
+      "source": "substrate-foreignassets",
+      "chainId": "vara",
+      "specVersion": 20201,
+      "version": "v16",
+      "data": null,
+      "extra": null
+    },
+    {
       "id": "b22df009403be78a52f2ee74b1b90c16",
       "source": "substrate-native",
       "chainId": "polkadot-people",
@@ -490056,17 +490379,13 @@
       "extra": null
     },
     {
-      "id": "b6f0911979ec2937910498073c566185",
-      "source": "substrate-native",
-      "chainId": "vara",
-      "specVersion": 20200,
+      "id": "b6a204ee5da38b4cd2335387628a6086",
+      "source": "substrate-foreignassets",
+      "chainId": "zkverify-volta-testnet",
+      "specVersion": 2002000,
       "version": "v16",
-      "data": "0x6d6574610ff8000c1c73705f636f72651863727970746f2c4163636f756e7449643332000004000401205b75383b2033325d0000040000032000000008000800000503000c08306672616d655f73797374656d2c4163636f756e74496e666f08144e6f6e636501102c4163636f756e74446174610114001401146e6f6e63651001144e6f6e6365000124636f6e73756d657273100120526566436f756e7400012470726f766964657273100120526566436f756e7400012c73756666696369656e7473100120526566436f756e740001106461746114012c4163636f756e74446174610000100000050500140c3c70616c6c65745f62616c616e6365731474797065732c4163636f756e7444617461041c42616c616e63650118001001106672656518011c42616c616e6365000120726573657276656418011c42616c616e636500011866726f7a656e18011c42616c616e6365000114666c6167731c01284578747261466c61677300001800000507001c0c3c70616c6c65745f62616c616e636573147479706573284578747261466c61677300000400180110753132380000200000020800240000061800280c3473705f61726974686d65746963287065725f7468696e67731c50657262696c6c0000040010010c75333200002c00000504003000000610003400000210003804184f7074696f6e04045401000108104e6f6e6500000010536f6d6504000000000100003c0c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401400453000004004401185665633c543e000040083870616c6c65745f7374616b696e672c556e6c6f636b4368756e6b041c42616c616e636501180008011476616c756524011c42616c616e636500010c657261300120457261496e64657800004400000240004804184f7074696f6e04045401100108104e6f6e6500000010536f6d6504001000000100004c00000308000000080050085c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c7324506f6f6c537461746500010c104f70656e0000001c426c6f636b65640001002844657374726f79696e67000200005404184f7074696f6e04045401580108104e6f6e6500000010536f6d65040058000001000058000004082800005c085c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c7350436f6d6d697373696f6e4368616e676552617465042c426c6f636b4e756d6265720110000801306d61785f696e63726561736528011c50657262696c6c0001246d696e5f64656c617910012c426c6f636b4e756d62657200006004184f7074696f6e04045401640108104e6f6e6500000010536f6d65040064000001000064085c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c7364436f6d6d697373696f6e436c61696d5065726d697373696f6e04244163636f756e74496401000108385065726d697373696f6e6c6573730000001c4163636f756e7404000001244163636f756e744964000100006800000502006c082873705f76657273696f6e3852756e74696d6556657273696f6e0000200124737065635f6e616d6568013452756e74696d65537472696e67000124696d706c5f6e616d6568013452756e74696d65537472696e67000144617574686f72696e675f76657273696f6e10010c753332000130737065635f76657273696f6e10010c753332000130696d706c5f76657273696f6e10010c7533320001106170697370011c4170697356656300014c7472616e73616374696f6e5f76657273696f6e10010c75333200013473746174655f76657273696f6e0801087538000070040c436f7704045401740004007400000074000002780078000004084c10007c0c4c626f756e6465645f636f6c6c656374696f6e73407765616b5f626f756e6465645f766563385765616b426f756e64656456656308045401800453000004008801185665633c543e0000800c3c70616c6c65745f62616c616e6365731474797065732c42616c616e63654c6f636b041c42616c616e63650118000c010869644c01384c6f636b4964656e746966696572000118616d6f756e7418011c42616c616e636500011c726561736f6e7384011c526561736f6e730000840c3c70616c6c65745f62616c616e6365731474797065731c526561736f6e7300010c0c466565000000104d6973630001000c416c6c000200008800000280008c0c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401900453000004009401185665633c543e0000900c3c70616c6c65745f62616c616e6365731474797065732c52657365727665446174610844526573657276654964656e746966696572014c1c42616c616e636501180008010869644c0144526573657276654964656e746966696572000118616d6f756e7418011c42616c616e63650000940000029000980c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e646564566563080454019c045300000400a801185665633c543e00009c14346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e740808496401a01c42616c616e63650118000801086964a001084964000118616d6f756e7418011c42616c616e63650000a00830766172615f72756e74696d654452756e74696d65486f6c64526561736f6e00010420507265696d6167650400a4016c70616c6c65745f707265696d6167653a3a486f6c64526561736f6e00170000a40c3c70616c6c65745f707265696d6167651870616c6c657428486f6c64526561736f6e00010420507265696d61676500000000a80000029c00ac0c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401b0045300000400bc01185665633c543e0000b014346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e740808496401b41c42616c616e63650118000801086964b401084964000118616d6f756e7418011c42616c616e63650000b40830766172615f72756e74696d654c52756e74696d65467265657a65526561736f6e0001043c4e6f6d696e6174696f6e506f6f6c730400b8019470616c6c65745f6e6f6d696e6174696f6e5f706f6f6c733a3a467265657a65526561736f6e001f0000b80c5c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c731870616c6c657430467265657a65526561736f6e00010438506f6f6c4d696e42616c616e636500000000bc000002b000c00c3473705f61726974686d657469632c66697865645f706f696e742446697865645531323800000400180110753132380000c4083870616c6c65745f7374616b696e67345374616b696e674c656467657204045400001401147374617368000130543a3a4163636f756e744964000114746f74616c24013042616c616e63654f663c543e00011861637469766524013042616c616e63654f663c543e000124756e6c6f636b696e673c01f0426f756e6465645665633c556e6c6f636b4368756e6b3c42616c616e63654f663c543e3e2c20543a3a4d6178556e6c6f636b696e674368756e6b733e0001586c65676163795f636c61696d65645f72657761726473c80194426f756e6465645665633c457261496e6465782c20543a3a486973746f727944657074683e0000c80c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401100453000004003401185665633c543e0000cc00000408101800d0000002cc00d4085c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c7328506f6f6c4d656d626572040454000010011c706f6f6c5f6964100118506f6f6c4964000118706f696e747318013042616c616e63654f663c543e0001706c6173745f7265636f726465645f7265776172645f636f756e746572c00140543a3a526577617264436f756e746572000138756e626f6e64696e675f65726173d801e0426f756e64656442547265654d61703c457261496e6465782c2042616c616e63654f663c543e2c20543a3a4d6178556e626f6e64696e673e0000d80c4c626f756e6465645f636f6c6c656374696f6e7344626f756e6465645f62747265655f6d61703c426f756e64656442547265654d61700c044b011004560118045300000400dc013842547265654d61703c4b2c20563e0000dc042042547265654d617008044b011004560118000400d0000000e0085c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c733c426f6e646564506f6f6c496e6e65720404540000140128636f6d6d697373696f6ee40134436f6d6d697373696f6e3c543e0001386d656d6265725f636f756e74657210010c753332000118706f696e747318013042616c616e63654f663c543e000114726f6c6573f0015c506f6f6c526f6c65733c543a3a4163636f756e7449643e0001147374617465500124506f6f6c53746174650000e4085c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c7328436f6d6d697373696f6e040454000014011c63757272656e7454017c4f7074696f6e3c2850657262696c6c2c20543a3a4163636f756e744964293e00010c6d6178e8013c4f7074696f6e3c50657262696c6c3e00012c6368616e67655f72617465ec01bc4f7074696f6e3c436f6d6d697373696f6e4368616e6765526174653c426c6f636b4e756d626572466f723c543e3e3e0001347468726f74746c655f66726f6d4801644f7074696f6e3c426c6f636b4e756d626572466f723c543e3e000140636c61696d5f7065726d697373696f6e6001bc4f7074696f6e3c436f6d6d697373696f6e436c61696d5065726d697373696f6e3c543a3a4163636f756e7449643e3e0000e804184f7074696f6e04045401280108104e6f6e6500000010536f6d650400280000010000ec04184f7074696f6e040454015c0108104e6f6e6500000010536f6d6504005c0000010000f0085c70616c6c65745f6e6f6d696e6174696f6e5f706f6f6c7324506f6f6c526f6c657304244163636f756e7449640100001001246465706f7369746f720001244163636f756e744964000110726f6f743801444f7074696f6e3c4163636f756e7449643e0001246e6f6d696e61746f723801444f7074696f6e3c4163636f756e7449643e00011c626f756e6365723801444f7074696f6e3c4163636f756e7449643e0000f40c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401080453000004002001185665633c543e0000101853797374656d011853797374656d041c4163636f756e7401010402000c4101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008004e8205468652066756c6c206163636f756e7420696e666f726d6174696f6e20666f72206120706172746963756c6172206163636f756e742049442e0000081c56657273696f6e6c91041076617261107661726101000000e84e00000100000058ed99c5acb25eedf503000000cbca25e39f1423870200000049eaaf1b548a0cb00500000091d5df18b0d2cf58020000002a5e924655399e6001000000687ad44ad37f03c201000000f3ff14d5ab5270590300000017a6bc0d0062aeb30100000018ef58a3b67ba7700100000029ca33476f4108aa01000000f757f704c8ea14fe01000000fe1bbc43de74baec01000000fbc577b9d747efd601000000df6acb689907609b0500000037e397fc7c91f5e40200000040fe3ad401f8959a06000000d2bc9897eed08f1503000000f78b278be53f454c02000000ab3c0572291feb8b02000000bc9d89904f5b923f0100000037c8bb1350a9a2a804000000ff8dc88037f262230200000001000000010484204765742074686520636861696e277320696e2d636f64652076657273696f6e2e28535335385072656669782c08890014a8205468652064657369676e61746564205353353820707265666978206f66207468697320636861696e2e0039012054686973207265706c6163657320746865202273733538466f726d6174222070726f7065727479206465636c6172656420696e2074686520636861696e20737065632e20526561736f6e20697331012074686174207468652072756e74696d652073686f756c64206b6e6f772061626f7574207468652070726566697820696e206f7264657220746f206d616b6520757365206f662069742061737020616e206964656e746966696572206f662074686520636861696e2e0000002042616c616e636573012042616c616e63657310144c6f636b7301010402007c040010b820416e79206c6971756964697479206c6f636b73206f6e20736f6d65206163636f756e742062616c616e6365732e2501204e4f54453a2053686f756c64206f6e6c79206265206163636573736564207768656e2073657474696e672c206368616e67696e6720616e642066726565696e672061206c6f636b2e00ad0120557365206f66206c6f636b73206973206465707265636174656420696e206661766f7572206f6620667265657a65732e20536565206068747470733a2f2f6769746875622e636f6d2f706172697479746563682f7375627374726174652f70756c6c2f31323935312f6020526573657276657301010402008c04000ca4204e616d6564207265736572766573206f6e20736f6d65206163636f756e742062616c616e6365732e00b10120557365206f66207265736572766573206973206465707265636174656420696e206661766f7572206f6620686f6c64732e20536565206068747470733a2f2f6769746875622e636f6d2f706172697479746563682f7375627374726174652f70756c6c2f31323935312f6014486f6c64730101040200980400046c20486f6c6473206f6e206163636f756e742062616c616e6365732e1c467265657a65730101040200ac0400048820467265657a65206c6f636b73206f6e206163636f756e742062616c616e6365732e0000000005001c5374616b696e67011c5374616b696e6704184c65646765720001040200c40400104501204d61702066726f6d20616c6c2028756e6c6f636b6564292022636f6e74726f6c6c657222206163636f756e747320746f2074686520696e666f20726567617264696e6720746865207374616b696e672e007501204e6f74653a20416c6c2074686520726561647320616e64206d75746174696f6e7320746f20746869732073746f72616765202a4d5553542a20626520646f6e65207468726f75676820746865206d6574686f6473206578706f736564e8206279205b605374616b696e674c6564676572605d20746f20656e73757265206461746120616e64206c6f636b20636f6e73697374656e63792e000000000d003c4e6f6d696e6174696f6e506f6f6c73013c4e6f6d696e6174696f6e506f6f6c730c2c506f6f6c4d656d626572730001040500d404000c4020416374697665206d656d626572732e00d02054574f582d4e4f54453a20534146452073696e636520604163636f756e7449646020697320612073656375726520686173682e2c426f6e646564506f6f6c730001040510e0040004682053746f7261676520666f7220626f6e64656420706f6f6c732e204d657461646174610101040510f40400045c204d6574616461746120666f722074686520706f6f6c2e000000001f00040000000000b10a0000000000",
-      "extra": {
-        "useLegacyTransferableCalculation": false,
-        "existentialDeposit": "1000000000000",
-        "nominationPoolsPalletId": "py/nopls"
-      }
+      "data": null,
+      "extra": null
     },
     {
       "id": "b74c950535f8839906d19ffa8eb83482",
@@ -490384,15 +490703,6 @@
       "source": "substrate-foreignassets",
       "chainId": "enjin-matrixchain",
       "specVersion": 1044,
-      "version": "v16",
-      "data": null,
-      "extra": null
-    },
-    {
-      "id": "c35b232f90c60edc76010eaa659706e3",
-      "source": "substrate-hydration",
-      "chainId": "zkverify-volta-testnet",
-      "specVersion": 2001000,
       "version": "v16",
       "data": null,
       "extra": null
@@ -490747,15 +491057,6 @@
       "source": "substrate-psp22",
       "chainId": "moonbeam",
       "specVersion": 4401,
-      "version": "v16",
-      "data": null,
-      "extra": null
-    },
-    {
-      "id": "cf0c2e8d461127251856ca7f2f0a8a9c",
-      "source": "substrate-assets",
-      "chainId": "vara",
-      "specVersion": 20200,
       "version": "v16",
       "data": null,
       "extra": null
@@ -491281,6 +491582,15 @@
       "extra": null
     },
     {
+      "id": "dcccb354ac024d83b8b6a06d163007f1",
+      "source": "substrate-gamma",
+      "chainId": "vara",
+      "specVersion": 20201,
+      "version": "v16",
+      "data": null,
+      "extra": null
+    },
+    {
       "id": "ddf07e4d85766b01cbaea43701a46b98",
       "source": "substrate-hydration",
       "chainId": "paseo-asset-hub-next",
@@ -491552,17 +491862,6 @@
       }
     },
     {
-      "id": "e4eb0da7dee43069f89f8c08d689599a",
-      "source": "substrate-tokens",
-      "chainId": "vara",
-      "specVersion": 20200,
-      "version": "v16",
-      "data": null,
-      "extra": {
-        "palletId": "Tokens"
-      }
-    },
-    {
       "id": "e54cbaeb8ecb658fd721cf21de01eb06",
       "source": "substrate-assets",
       "chainId": "orbinum-testnet",
@@ -491585,6 +491884,15 @@
       "source": "substrate-foreignassets",
       "chainId": "avail",
       "specVersion": 57,
+      "version": "v16",
+      "data": null,
+      "extra": null
+    },
+    {
+      "id": "e75e7948aa98e8f919a9902a5098f0a4",
+      "source": "substrate-psp22",
+      "chainId": "vara",
+      "specVersion": 20201,
       "version": "v16",
       "data": null,
       "extra": null
@@ -491868,6 +492176,18 @@
       "version": "v16",
       "data": null,
       "extra": null
+    },
+    {
+      "id": "f0c3797d77c1e916b8ac24e3ef494a03",
+      "source": "substrate-native",
+      "chainId": "zkverify-volta-testnet",
+      "specVersion": 2002000,
+      "version": "v16",
+      "data": "0x6d6574610fb4000c1c73705f636f72651863727970746f2c4163636f756e7449643332000004000401205b75383b2033325d0000040000032000000008000800000503000c0000050500100000061400140000050700180000060c001c0000020c00200c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401240453000004002801185665633c543e000024083870616c6c65745f7374616b696e672c556e6c6f636b4368756e6b041c42616c616e636501140008011476616c756510011c42616c616e636500010c657261180120457261496e64657800002800000224002c0000050400300000030800000008003408306672616d655f73797374656d2c4163636f756e74496e666f08144e6f6e6365010c2c4163636f756e74446174610138001401146e6f6e63650c01144e6f6e6365000124636f6e73756d6572730c0120526566436f756e7400012470726f7669646572730c0120526566436f756e7400012c73756666696369656e74730c0120526566436f756e740001106461746138012c4163636f756e74446174610000380c3c70616c6c65745f62616c616e6365731474797065732c4163636f756e7444617461041c42616c616e63650114001001106672656514011c42616c616e6365000120726573657276656414011c42616c616e636500011866726f7a656e14011c42616c616e6365000114666c6167733c01284578747261466c61677300003c0c3c70616c6c65745f62616c616e636573147479706573284578747261466c6167730000040014011075313238000040082c7a6b765f72756e74696d654452756e74696d65486f6c64526561736f6e00011820507265696d616765040044016c70616c6c65745f707265696d6167653a3a486f6c64526561736f6e0002001c5374616b696e67040048016870616c6c65745f7374616b696e673a3a486f6c64526561736f6e0007001c53657373696f6e04004c016870616c6c65745f73657373696f6e3a3a486f6c64526561736f6e000b0024416767726567617465040050017070616c6c65745f6167677265676174653a3a486f6c64526561736f6e0051002458636d50616c6c6574040054015870616c6c65745f78636d3a3a486f6c64526561736f6e008c003c436f6d6d6f6e566572696669657273040058019070616c6c65745f7665726966696572733a3a636f6d6d6f6e3a3a486f6c64526561736f6e00a00000440c3c70616c6c65745f707265696d6167651870616c6c657428486f6c64526561736f6e00010420507265696d6167650000000048103870616c6c65745f7374616b696e671870616c6c65741870616c6c657428486f6c64526561736f6e0001041c5374616b696e67000000004c0c3870616c6c65745f73657373696f6e1870616c6c657428486f6c64526561736f6e000104104b65797300000000500c4070616c6c65745f6167677265676174651870616c6c657428486f6c64526561736f6e0001102c4167677265676174696f6e00000018446f6d61696e0001002044656c697665727900020024416c6c6f776c69737400030000540c2870616c6c65745f78636d1870616c6c657428486f6c64526561736f6e00010438417574686f72697a65416c6961730000000058104070616c6c65745f76657269666965727318636f6d6d6f6e1870616c6c657428486f6c64526561736f6e00010438566b526567697374726174696f6e000000005c040c436f7704045401600004006000000060000005020064082873705f76657273696f6e3852756e74696d6556657273696f6e0000200124737065635f6e616d655c0144436f773c277374617469632c207374723e000124696d706c5f6e616d655c0144436f773c277374617469632c207374723e000144617574686f72696e675f76657273696f6e0c010c753332000130737065635f76657273696f6e0c010c753332000130696d706c5f76657273696f6e0c010c7533320001106170697368011c4170697356656300014c7472616e73616374696f6e5f76657273696f6e0c010c75333200013873797374656d5f76657273696f6e0801087538000068040c436f77040454016c0004006c0000006c00000270007000000408300c00740c4c626f756e6465645f636f6c6c656374696f6e73407765616b5f626f756e6465645f766563385765616b426f756e64656456656308045401780453000004008001185665633c543e0000780c3c70616c6c65745f62616c616e6365731474797065732c42616c616e63654c6f636b041c42616c616e63650114000c010869643001384c6f636b4964656e746966696572000118616d6f756e7414011c42616c616e636500011c726561736f6e737c011c526561736f6e7300007c0c3c70616c6c65745f62616c616e6365731474797065731c526561736f6e7300010c0c466565000000104d6973630001000c416c6c00020000800000027800840c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401880453000004008c01185665633c543e0000880c3c70616c6c65745f62616c616e6365731474797065732c52657365727665446174610844526573657276654964656e74696669657201301c42616c616e63650114000801086964300144526573657276654964656e746966696572000118616d6f756e7414011c42616c616e636500008c0000028800900c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401940453000004009801185665633c543e00009414346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e740808496401401c42616c616e636501140008010869644001084964000118616d6f756e7414011c42616c616e636500009800000294009c0c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e64656456656308045401a0045300000400a801185665633c543e0000a014346672616d655f737570706f72741874726169747318746f6b656e73106d697363204964416d6f756e740808496401a41c42616c616e63650114000801086964a401084964000118616d6f756e7414011c42616c616e63650000a4082c7a6b765f72756e74696d654c52756e74696d65467265657a65526561736f6e00010000a8000002a000ac083870616c6c65745f7374616b696e67345374616b696e674c656467657204045400001401147374617368000130543a3a4163636f756e744964000114746f74616c10013042616c616e63654f663c543e00011861637469766510013042616c616e63654f663c543e000124756e6c6f636b696e672001f0426f756e6465645665633c556e6c6f636b4368756e6b3c42616c616e63654f663c543e3e2c20543a3a4d6178556e6c6f636b696e674368756e6b733e0001586c65676163795f636c61696d65645f72657761726473b00194426f756e6465645665633c457261496e6465782c20543a3a486973746f727944657074683e0000b00c4c626f756e6465645f636f6c6c656374696f6e732c626f756e6465645f76656328426f756e646564566563080454010c0453000004001c01185665633c543e00000c1853797374656d011853797374656d041c4163636f756e740101040200344101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008004e8205468652066756c6c206163636f756e7420696e666f726d6174696f6e20666f72206120706172746963756c6172206163636f756e742049442e0000081c56657273696f6e64910430747a6b762d72756e74696d65207a6b762d6e6f646501000000508c1e000100000054df6acb689907609b0500000037e397fc7c91f5e40200000040fe3ad401f8959a06000000d2bc9897eed08f1503000000f78b278be53f454c02000000cbca25e39f14238702000000687ad44ad37f03c201000000ab3c0572291feb8b01000000ed99c5acb25eedf503000000bc9d89904f5b923f0100000037c8bb1350a9a2a804000000f3ff14d5ab5270590300000018ef58a3b67ba77001000000ccd9de6396c899ca010000009ffb505aa738d69c0100000091b1c8b16328eb92020000006ff52ee858e6c5bd020000004353432ceab01d1001000000af2c0297a23e6d3d0f000000fbc577b9d747efd6010000007dc23ff6bf0f15ca0100000001000000010484204765742074686520636861696e277320696e2d636f64652076657273696f6e2e28535335385072656669782c08fb0014a8205468652064657369676e61746564205353353820707265666978206f66207468697320636861696e2e0039012054686973207265706c6163657320746865202273733538466f726d6174222070726f7065727479206465636c6172656420696e2074686520636861696e20737065632e20526561736f6e20697331012074686174207468652072756e74696d652073686f756c64206b6e6f772061626f7574207468652070726566697820696e206f7264657220746f206d616b6520757365206f662069742061737020616e206964656e746966696572206f662074686520636861696e2e0000002042616c616e636573012042616c616e63657310144c6f636b73010104020074040010b820416e79206c6971756964697479206c6f636b73206f6e20736f6d65206163636f756e742062616c616e6365732e2501204e4f54453a2053686f756c64206f6e6c79206265206163636573736564207768656e2073657474696e672c206368616e67696e6720616e642066726565696e672061206c6f636b2e00ad0120557365206f66206c6f636b73206973206465707265636174656420696e206661766f7572206f6620667265657a65732e20536565206068747470733a2f2f6769746875622e636f6d2f706172697479746563682f7375627374726174652f70756c6c2f31323935312f6020526573657276657301010402008404000ca4204e616d6564207265736572766573206f6e20736f6d65206163636f756e742062616c616e6365732e00b10120557365206f66207265736572766573206973206465707265636174656420696e206661766f7572206f6620686f6c64732e20536565206068747470733a2f2f6769746875622e636f6d2f706172697479746563682f7375627374726174652f70756c6c2f31323935312f6014486f6c64730101040200900400046c20486f6c6473206f6e206163636f756e742062616c616e6365732e1c467265657a657301010402009c0400048820467265657a65206c6f636b73206f6e206163636f756e742062616c616e6365732e0000000004001c5374616b696e67011c5374616b696e6704184c65646765720001040200ac0400104501204d61702066726f6d20616c6c2028756e6c6f636b6564292022636f6e74726f6c6c657222206163636f756e747320746f2074686520696e666f20726567617264696e6720746865207374616b696e672e007501204e6f74653a20416c6c2074686520726561647320616e64206d75746174696f6e7320746f20746869732073746f72616765202a4d5553542a20626520646f6e65207468726f75676820746865206d6574686f6473206578706f736564e8206279205b605374616b696e674c6564676572605d20746f20656e73757265206461746120616e64206c6f636b20636f6e73697374656e63792e000000000700040000000000210e0000000000",
+      "extra": {
+        "useLegacyTransferableCalculation": false,
+        "existentialDeposit": "10000000000000000"
+      }
     },
     {
       "id": "f149e46874a2e5b2a500056a43d6fefd",
