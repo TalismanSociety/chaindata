@@ -7,7 +7,7 @@ on:
       environment:
         type: string
     secrets:
-      CHAINDATA_CI_SUPERUSER_ACCESS_TOKEN:
+      CHAINDATA_CI_SUPERUSER_PRIVATE_KEY:
         required: true
 
 jobs:
@@ -22,7 +22,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           # don't persist the default GITHUB_TOKEN auth, the commit step
-          # pushes with CHAINDATA_CI_SUPERUSER_ACCESS_TOKEN instead
+          # pushes with a token of the Chaindata CI Superuser app instead
           persist-credentials: false
       - name: Setup pnpm
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
@@ -35,11 +35,20 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Build chaindata
         run: pnpm build
+      # main only accepts changes through a pull request, except from this app: it's in the
+      # bypass list of the branch protection. The token expires after an hour.
+      - name: Create a token for the Chaindata CI Superuser app
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: Iv1.4d676ea84e86946a
+          private-key: ${{ secrets.CHAINDATA_CI_SUPERUSER_PRIVATE_KEY }}
+          permission-contents: write
       - name: Commit changes
         env:
-          CHAINDATA_CI_SUPERUSER_ACCESS_TOKEN: ${{ secrets.CHAINDATA_CI_SUPERUSER_ACCESS_TOKEN }}
+          APP_TOKEN: ${{ steps.app-token.outputs.token }}
         run: |
-          git remote set-url origin https://x-access-token:${CHAINDATA_CI_SUPERUSER_ACCESS_TOKEN}@github.com/TalismanSociety/chaindata
+          git remote set-url origin https://x-access-token:${APP_TOKEN}@github.com/TalismanSociety/chaindata
           git config user.name "chaindata-ci-superuser[bot]"
           git config user.email "146698419+chaindata-ci-superuser[bot]@users.noreply.github.com"
           if [[ "$(git status --porcelain=v2)" != "" ]]; then
