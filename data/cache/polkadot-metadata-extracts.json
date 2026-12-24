@@ -2420,9 +2420,14 @@
   },
   {
     "id": "centrifuge-polkadot",
-    "account": "*25519",
     "specVersion": 1506,
     "minimetadataVersion": "v16",
+    "balancesConfig": {
+      "substrate-tokens": {
+        "palletId": "OrmlTokens"
+      }
+    },
+    "account": "*25519",
     "ss58Prefix": 36,
     "hasCheckMetadataHash": true,
     "topology": {
@@ -5555,9 +5560,14 @@
   },
   {
     "id": "interlay",
-    "account": "*25519",
     "specVersion": 1025008,
     "minimetadataVersion": "v15",
+    "balancesConfig": {
+      "substrate-native": {
+        "disable": true
+      }
+    },
+    "account": "*25519",
     "ss58Prefix": 2032,
     "hasCheckMetadataHash": false,
     "topology": {
@@ -6241,9 +6251,14 @@
   },
   {
     "id": "kintsugi",
-    "account": "*25519",
     "specVersion": 1025007,
     "minimetadataVersion": "v13",
+    "balancesConfig": {
+      "substrate-native": {
+        "disable": true
+      }
+    },
+    "account": "*25519",
     "ss58Prefix": 2092,
     "hasCheckMetadataHash": false,
     "topology": {
@@ -7452,9 +7467,14 @@
   },
   {
     "id": "mangata",
-    "account": "*25519",
     "specVersion": 3200,
     "minimetadataVersion": "v5",
+    "balancesConfig": {
+      "substrate-native": {
+        "disable": true
+      }
+    },
+    "account": "*25519",
     "ss58Prefix": 42,
     "hasCheckMetadataHash": false,
     "topology": {

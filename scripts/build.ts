@@ -17,5 +17,7 @@ for (const [index, executeStep] of buildSteps.entries()) {
 console.log('Build completed in', ((performance.now() - start) / 1000).toFixed(2), 'seconds')
 
 // WsProvider keeps the thread open (╯°□°)╯︵ ┻━┻
-// as a workaround, force kill it (with a successful exit status) when we're done building
-process.exit(0)
+// as a workaround, force kill it when we're done building
+if (process.exitCode)
+  console.error('Some older versions were not updated or lost records, see "NOT updated" and "WITHOUT" above')
+process.exit()

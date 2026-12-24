@@ -9,6 +9,7 @@ import {
   type UnifiedMetadata,
   unifyMetadata,
 } from '@talismn/scale'
+import isEqual from 'lodash/isEqual'
 import keyBy from 'lodash/keyBy'
 
 import { connectFastestWithMetadata, type DotClient } from '../../shared/connectFastestWithMetadata'
@@ -59,7 +60,7 @@ export const fetchDotNetworksMetadataExtracts = async () => {
       if (!rpcs.length) return false // no rpcs available for this network - cant be updated
       if (!specs) return false // no specs available for this network - cant be updated
 
-      // we need to update only if specVersion or balancesConfigHash changed
+      // we need to update only if specVersion, minimetadata version or balances config changed
       const metadataExtract = metadataExtractsById[network.id]
       if (!metadataExtract) return true // no metadata extract yet, fetch it
 
@@ -69,8 +70,13 @@ export const fetchDotNetworksMetadataExtracts = async () => {
       // spec version changed, metadata will be different
       if (metadataExtract.specVersion !== specs.runtimeVersion.specVersion) return true
 
-      // balances config hash changed, miniMetadatas need to be updated
+      // minimetadata version or balances config changed, miniMetadatas need to be updated
       if (metadataExtract.minimetadataVersion !== MINIMETADATA_VERSION) return true
+      if (!isEqual(metadataExtract.balancesConfig, network.balancesConfig)) return true
+
+      // a balance module was added: wallets that have it build all of a network's miniMetadatas if one is missing
+      const sources = Object.values(metadataExtract.miniMetadatas).map((miniMetadata) => miniMetadata?.source)
+      if (BALANCE_MODULES.some((mod) => mod.platform === 'polkadot' && !sources.includes(mod.type))) return true
 
       const cachedRelayId = metadataExtract.topology.type === 'parachain' ? metadataExtract.topology.relayId : undefined
       if (metadataExtract.topology.type !== 'relay' && cachedRelayId !== network.relay) return true
@@ -155,6 +161,7 @@ const fetchMetadataExtract = async ({
         id: network.id,
         specVersion: specs.runtimeVersion.specVersion,
         minimetadataVersion: MINIMETADATA_VERSION,
+        balancesConfig: network.balancesConfig,
         account,
         ss58Prefix,
         hasCheckMetadataHash,
