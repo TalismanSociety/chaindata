@@ -1,7 +1,10 @@
+import { existsSync } from 'node:fs'
+
 import {
   AnyMiniMetadataSchema,
   ChaindataFileSchema,
   isNativeToken,
+  MINIMETADATA_VERSION,
   type Network,
   NetworkSchema,
   type Token,
@@ -11,6 +14,8 @@ import keyBy from 'lodash/keyBy'
 import { z } from 'zod/v4'
 
 import {
+  CURRENT_VERSION,
+  FILE_NETWORKS_METADATA_EXTRACTS_POLKADOT,
   FILE_OUTPUT_CHAINDATA,
   FILE_OUTPUT_CHAINDATA_MINIFIED,
   FILE_OUTPUT_MINI_METADATAS,
@@ -24,9 +29,34 @@ import {
   FILE_OUTPUT_TOKENS_SOLANA,
 } from '../../shared/constants'
 import { parseJsonFile } from '../../shared/parseFile'
+import { DotNetworkMetadataExtractsFileSchema } from '../../shared/schemas/DotNetworkMetadataExtract'
 import { writeJsonFile } from '../../shared/writeFile'
+import { assertAccepted, assertNotEmpty } from '../versions/assertAccepted'
+import { type ChaindataFile, getChaindataFilePaths } from '../versions/chaindataFile'
+import { getMiniMetadataVersion, loadReaders } from '../versions/readers'
+import { dropOutdatedConfigs, selectMiniMetadatas } from '../versions/selectMiniMetadatas'
+import { VERSIONS } from '../versions/versions'
 
 const MiniMetadatasFileSchema = z.array(AnyMiniMetadataSchema)
+
+/** The last published file: of the current folder or, on the first build of a new folder, of the one before it. */
+const getPreviousChaindata = () => {
+  const version = [CURRENT_VERSION, CURRENT_VERSION - 1].find((v) => existsSync(getChaindataFilePaths(v).formatted))
+  if (!version) throw new Error(`Neither v${CURRENT_VERSION} nor the version before it has a published file`)
+
+  return parseJsonFile<ChaindataFile>(getChaindataFilePaths(version).formatted)
+}
+
+const getCurrentReaders = () => {
+  const version = VERSIONS[CURRENT_VERSION]
+  if (!version) throw new Error(`Add v${CURRENT_VERSION} to versions.ts. VERSIONS.md explains how to cut a new folder`)
+
+  const { readers = [], firstRelease } = version
+  if (!readers.length && Object.keys(firstRelease).length)
+    throw new Error(`v${CURRENT_VERSION} has a firstRelease in versions.ts but no readers`)
+
+  return loadReaders(readers)
+}
 
 export const buildConsolidatedData = async () => {
   const ethTokens = parseJsonFile<Token[]>(FILE_OUTPUT_TOKENS_ETHEREUM)
@@ -89,11 +119,25 @@ export const buildConsolidatedData = async () => {
     if (network) token.logo = network.logo
   }
 
+  const previous = getPreviousChaindata()
+  const extracts = parseJsonFile(FILE_NETWORKS_METADATA_EXTRACTS_POLKADOT, DotNetworkMetadataExtractsFileSchema)
+  const candidates = [
+    ...dropOutdatedConfigs(previous.miniMetadatas, previous.networks, networks),
+    ...dropOutdatedConfigs(miniMetadatas, extracts, networks),
+  ]
+  const readers = await getCurrentReaders()
+  const minimetadataVersion = getMiniMetadataVersion([{ version: '(installed)', MINIMETADATA_VERSION }, ...readers])
+
   const chaindata = {
     networks,
     tokens,
-    miniMetadatas,
+    miniMetadatas: selectMiniMetadatas(candidates, networks, minimetadataVersion),
   }
+
+  assertNotEmpty(chaindata)
+  await assertAccepted(chaindata, readers).catch((cause) => {
+    throw new Error(`Releases that read v${CURRENT_VERSION} can't read the new data. It needs a new folder`, { cause })
+  })
 
   await writeJsonFile(FILE_OUTPUT_CHAINDATA, chaindata, { schema: ChaindataFileSchema })
   await writeJsonFile(FILE_OUTPUT_CHAINDATA_MINIFIED, chaindata, { schema: ChaindataFileSchema, format: false })

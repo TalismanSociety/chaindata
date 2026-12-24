@@ -34,6 +34,7 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
       - name: Build chaindata
+        id: build
         run: pnpm build
       # main only accepts changes through a pull request, except from this app: it's in the
       # bypass list of the branch protection. The token expires after an hour.
@@ -56,3 +57,11 @@ jobs:
             git commit -m 'chore: built chaindata'
             git push
           fi
+      # runs after the commit, so that the versions that could be updated are published
+      - name: Check that every supported version got all the data it can use
+        if: steps.build.outputs.failed_versions != ''
+        env:
+          FAILED_VERSIONS: ${{ steps.build.outputs.failed_versions }}
+        run: |
+          echo "::error::Not updated, or published without unreadable records: $FAILED_VERSIONS. The job summary has the reason, VERSIONS.md what to do about it."
+          exit 1

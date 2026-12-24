@@ -34,3 +34,37 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Validate YAML format & schema
         run: pnpm validate
+
+  build:
+    name: "Build chaindata & check older versions"
+    timeout-minutes: 15
+    runs-on: ubuntu-latest
+    # on main, the Chaindata Build workflow does the same
+    if: github.event_name == 'pull_request'
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Setup pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - name: Setup Node.js environment
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: package.json
+          cache: pnpm
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Test
+        run: pnpm test
+      - name: Build chaindata
+        id: build
+        run: pnpm build:dev
+      - name: Check that every supported version gets all the data it can use
+        if: steps.build.outputs.failed_versions != ''
+        env:
+          FAILED_VERSIONS: ${{ steps.build.outputs.failed_versions }}
+        run: |
+          echo "::error::Can't update, or only without unreadable records: $FAILED_VERSIONS. The job summary has the reason, VERSIONS.md what to do about it."
+          exit 1

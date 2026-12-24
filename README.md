@@ -21,7 +21,7 @@ The published files are consolidated JSON documents containing every network, to
 - `https://raw.githubusercontent.com/TalismanSociety/chaindata/main/pub/<version>/chaindata.min.json`
 
 `<version>` is the current `pub` version, `v16` at the time of writing.
-It changes whenever the format of the published files breaks, see [Chaindata `pub` versions](#chaindata-pub-versions) below for the version list and how to find the latest one.
+It changes when the published files change in a way that existing readers can't handle, see [Chaindata `pub` versions](#chaindata-pub-versions) below for the version list and how to find the latest one.
 
 Their shape is `{ networks: Network[], tokens: Token[], miniMetadatas: MiniMetadata[] }`.
 Types and Zod schemas for each object are exported by the `@talismn/chaindata-provider` package.
@@ -33,13 +33,16 @@ Logos are also served straight from this repo, e.g. https://raw.githubuserconten
 
 ## Chaindata `pub` versions
 
-Each `pub/vN` directory corresponds to a breaking change in the format of the published files.
-The version number is not stored in this repo: the build reads `MINIMETADATA_VERSION` from `@talismn/chaindata-provider`, so bumping that dependency is what moves the output to a new folder.
-The latest version is the highest `pub/vN` folder in this repo, or the `MINIMETADATA_VERSION` constant of the `@talismn/chaindata-provider` release you depend on.
+Each `pub/vN` directory is a format of the published files.
+A product reads the folder that was current when it was released, for as long as that release is in use.
+The latest version is the highest `pub/vN` folder in this repo, and is the one the installed `@talismn/chaindata-provider` reads (`DEFAULT_CHAINDATA_URL`).
 
-Old directories are never deleted, and wallet releases pinned to an older `@talismn/chaindata-provider` keep reading them.
-Their content is frozen at the last build of their version, except for RPCs: every build copies the current RPC list of each network into `pub/v4` and later, and drops networks that no longer exist (with their tokens and miniMetadatas).
-The frozen original of each old version is kept next to it as `chaindata.backup.json`.
+- The current folder gets every change.
+- Older folders that many people still use also get every change, converted to their format. What their format can't hold is left out.
+- The rest are retired: every build updates their RPCs and removes the networks that no longer exist, and nothing else changes. The original is kept next to each one as `chaindata.backup.json`.
+
+Directories are never deleted. `scripts/build/versions/versions.ts` lists which releases read each folder and which folders are still updated.
+[VERSIONS.md](VERSIONS.md) explains how this works, when a change needs a new folder, how to cut one and when to retire an old one. **Read it before you bump `@talismn/chaindata-provider`.**
 
 | Version   | Since   | Notes                                                                           |
 | --------- | ------- | ------------------------------------------------------------------------------- |
@@ -60,12 +63,12 @@ The frozen original of each old version is kept next to it as `chaindata.backup.
 Only the YAML files in `data/` are edited by hand.
 Everything else is produced by GitHub workflows that commit their output back to `main`:
 
-| Workflow                           | Trigger                | Command                       | Output                                                      |
-| ---------------------------------- | ---------------------- | ----------------------------- | ----------------------------------------------------------- |
-| `Chaindata Validate`               | every push and PR      | `pnpm validate`               | Fails the PR if YAML formatting or schema validation fails  |
-| `Chaindata Fetch External`         | every 6 hours, on main | `pnpm fetch-external`         | `data/cache`, `data/generated`, mirrored logos in `assets/` |
-| `Chaindata Build`                  | every push to main     | `pnpm build`                  | `pub/vN/chaindata.json` and `chaindata.min.json`            |
-| `Chaindata Fetch TAO Hotkey Logos` | every 6 hours, on main | `pnpm fetch-tao-hotkey-logos` | `assets/bittensor/hotkeys/`                                 |
+| Workflow                           | Trigger                | Command                       | Output                                                                                                                                                                     |
+| ---------------------------------- | ---------------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `Chaindata Validate`               | every push and PR      | `pnpm validate`               | Fails the PR if YAML formatting or schema validation fails. On a PR, also if the build or its tests fail, or if a supported version can't be updated or would lose records |
+| `Chaindata Fetch External`         | every 6 hours, on main | `pnpm fetch-external`         | `data/cache`, `data/generated`, mirrored logos in `assets/`                                                                                                                |
+| `Chaindata Build`                  | every push to main     | `pnpm build`                  | `chaindata.json` and `chaindata.min.json` of every `pub/vN`                                                                                                                |
+| `Chaindata Fetch TAO Hotkey Logos` | every 6 hours, on main | `pnpm fetch-tao-hotkey-logos` | `assets/bittensor/hotkeys/`                                                                                                                                                |
 
 `Chaindata Workflows Audit` also runs [zizmor](https://github.com/zizmorcore/zizmor) on the workflow files, on every change to them and weekly.
 
@@ -76,6 +79,7 @@ Pulls everything that needs network access or third-party data and caches it in 
 - Known EVM networks from [chainlist](https://chainlist.org), merged with `data/networks-ethereum.yaml` overrides
 - RPC health checks for Polkadot and Ethereum networks (`data/generated/rpc-health-*.json`)
 - Polkadot network specs (genesis hash, ss58 prefix, token decimals) and metadata extracts
+- miniMetadatas for the older releases that are still supported (see [VERSIONS.md](VERSIONS.md#mini-metadata))
 - Solana network specs
 - Token lists for each platform, resolved from on-chain data and the token configs in the YAML files
 - Novasama metadata portal URLs, Vana VRC20 tokens, foreign assets fixes
@@ -92,7 +96,8 @@ Assembles the published files from the YAML configs and the cached external data
 1. Substrate miniMetadatas
 1. Theme colors extracted from logos
 1. Consolidated `chaindata.json` and `chaindata.min.json`, validated against the `@talismn/chaindata-provider` schemas
-1. RPC lists copied into the older `pub` versions
+1. The same data converted for the older `pub` versions that are still supported, checked against the `@talismn/chaindata-provider` releases that read them
+1. RPC lists copied into the retired `pub` versions
 
 The RPCs of each network are sorted by the health check results: healthy RPCs first, then the ones that returned a non-fatal error.
 RPCs that failed the check are dropped, and at most 5 are kept for each network.

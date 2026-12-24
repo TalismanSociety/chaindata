@@ -3,7 +3,7 @@ import 'dotenv/config'
 import { execSync } from 'node:child_process'
 import { readFileSync } from 'node:fs'
 
-import { MINIMETADATA_VERSION } from '@talismn/chaindata-provider'
+import { DEFAULT_CHAINDATA_URL } from '@talismn/chaindata-provider'
 
 export const GITHUB_TOKEN = process.env.GITHUB_TOKEN ?? ''
 export const GITHUB_CDN = 'https://raw.githubusercontent.com'
@@ -17,7 +17,12 @@ export const DIR_ASSETS_CHAINS = 'assets/chains'
 export const DIR_ASSETS_TOKENS = 'assets/tokens'
 export const DIR_ASSETS_TOKENS_DTAO = 'assets/tokens/dtao'
 export const DIR_ASSETS_BITTENSOR_HOTKEYS = 'assets/bittensor/hotkeys'
-export const DIR_OUTPUT = `pub/${MINIMETADATA_VERSION}`
+
+/** Number of the `pub/vN` folder that the installed `@talismn/chaindata-provider` reads */
+export const CURRENT_VERSION = Number(DEFAULT_CHAINDATA_URL.match(/\/pub\/v(\d+)\//)?.[1])
+if (!CURRENT_VERSION) throw new Error(`No pub folder in DEFAULT_CHAINDATA_URL: ${DEFAULT_CHAINDATA_URL}`)
+
+export const DIR_OUTPUT = `pub/v${CURRENT_VERSION}`
 
 export const NOVASAMA_METADATA_PORTAL_CONFIG =
   'https://raw.githubusercontent.com/novasamatech/metadata-portal/master/config.toml'
@@ -47,6 +52,7 @@ export const FILE_RPC_HEALTH_SOLANA = 'data/generated/rpc-health-solana.json'
 export const FILE_NETWORKS_SPECS_POLKADOT = 'data/cache/polkadot-network-specs.json'
 export const FILE_NETWORKS_SPECS_SOLANA = 'data/cache/solana-network-specs.json'
 export const FILE_NETWORKS_METADATA_EXTRACTS_POLKADOT = 'data/cache/polkadot-metadata-extracts.json'
+export const FILE_POLKADOT_OLDER_MINI_METADATAS = 'data/cache/polkadot-older-mini-metadatas.json'
 export const FILE_NOVASAMA_METADATA_PORTAL_URLS = 'data/cache/novasama-metadata-portal-urls.json'
 export const FILE_KNOWN_EVM_NETWORKS = 'data/generated/known-evm-networks.json'
 export const FILE_KNOWN_EVM_NETWORKS_ICONS_CACHE = 'data/cache/known-evm-networks-icons-cache.json'
