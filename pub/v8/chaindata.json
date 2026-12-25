@@ -9080,7 +9080,7 @@
       "themeColor": "#686e6e",
       "blockExplorerUrls": ["https://plasmascan.to"],
       "platform": "ethereum",
-      "rpcs": ["https://plasma.api.onfinality.io/public", "https://rpc.plasma.to"]
+      "rpcs": ["https://rpc.plasma.to"]
     },
     {
       "id": "9746",
@@ -11831,21 +11831,6 @@
       }
     },
     {
-      "id": "61022",
-      "name": "Orange Chain Mainnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-      "nativeTokenId": "61022:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "BTC",
-        "name": "BTC"
-      },
-      "themeColor": "#ffffff",
-      "blockExplorerUrls": ["https://scan.orangechain.xyz"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.orangechain.xyz"]
-    },
-    {
       "id": "61803",
       "isTestnet": true,
       "name": "Etica Mainnet",
@@ -13369,20 +13354,6 @@
       "blockExplorerUrls": ["https://odysseyscan.com"],
       "platform": "ethereum",
       "rpcs": ["https://node.dioneprotocol.com/ext/bc/D/rpc"]
-    },
-    {
-      "id": "158245",
-      "name": "CryptoX",
-      "nativeTokenId": "158245:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "XCOIN",
-        "name": "XCOIN"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://cryptoxscan.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc-xcoin.cryptoxnetwork.io"]
     },
     {
       "id": "161201",
@@ -15781,23 +15752,6 @@
       "rpcs": ["https://autonity.rpc.web3cdn.network"]
     },
     {
-      "id": "68840142",
-      "isTestnet": true,
-      "name": "Frame Testnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/frameTestnet.webp",
-      "nativeTokenId": "68840142:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ETH",
-        "name": "Sepolia Ether",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg"
-      },
-      "themeColor": "#ffffff",
-      "blockExplorerUrls": ["https://explorer.testnet.frame.xyz"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.testnet.frame.xyz/http"]
-    },
-    {
       "id": "79479957",
       "isTestnet": true,
       "name": "SX Toronto Rollup",
@@ -15892,22 +15846,6 @@
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
       }
-    },
-    {
-      "id": "222000222",
-      "isTestnet": true,
-      "name": "Kanazawa",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meld.webp",
-      "nativeTokenId": "222000222:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "gMELD",
-        "name": "gMeld"
-      },
-      "themeColor": "#e71845",
-      "blockExplorerUrls": ["https://testnet.meldscan.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://testnet-rpc.meld.com"]
     },
     {
       "id": "311752642",
@@ -16385,23 +16323,6 @@
       "rpcs": ["https://frankenstein-rpc.oneledger.network"]
     },
     {
-      "id": "7078815900",
-      "isTestnet": true,
-      "name": "Mekong",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ethereum.webp",
-      "nativeTokenId": "7078815900:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ETH",
-        "name": "Testnet ETH",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg"
-      },
-      "themeColor": "#ffffff",
-      "blockExplorerUrls": ["https://explorer.mekong.ethpandaops.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.mekong.ethpandaops.io"]
-    },
-    {
       "id": "37714555429",
       "isTestnet": true,
       "name": "Xai Testnet v2",
@@ -16637,7 +16558,11 @@
       "specVersion": 6,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://public-archive.mainnet.acurast.com", "wss://acurast-rpc.paradoxxllc.com"],
+      "rpcs": [
+        "wss://public-archive.mainnet.acurast.com",
+        "wss://rpc-mainnet-acurast.5elementsnodes.com",
+        "wss://acurast-rpc.paradoxxllc.com"
+      ],
       "topology": {
         "type": "parachain",
         "relayId": "polkadot",
@@ -110455,16 +110380,6 @@
       "isDefault": true
     },
     {
-      "id": "158245:evm-native",
-      "platform": "ethereum",
-      "networkId": "158245",
-      "type": "evm-native",
-      "symbol": "XCOIN",
-      "decimals": 18,
-      "name": "XCOIN",
-      "isDefault": true
-    },
-    {
       "id": "159:evm-native",
       "platform": "ethereum",
       "networkId": "159",
@@ -116923,17 +116838,6 @@
       "decimals": 18,
       "name": "Excelon",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/xlon.webp",
-      "isDefault": true
-    },
-    {
-      "id": "222000222:evm-native",
-      "platform": "ethereum",
-      "networkId": "222000222",
-      "type": "evm-native",
-      "symbol": "gMELD",
-      "decimals": 18,
-      "name": "gMeld",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/meld.webp",
       "isDefault": true
     },
     {
@@ -198626,17 +198530,6 @@
       "isDefault": true
     },
     {
-      "id": "61022:evm-native",
-      "platform": "ethereum",
-      "networkId": "61022",
-      "type": "evm-native",
-      "symbol": "BTC",
-      "decimals": 18,
-      "name": "BTC",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-      "isDefault": true
-    },
-    {
       "id": "61022448:evm-native",
       "platform": "ethereum",
       "networkId": "61022448",
@@ -199249,17 +199142,6 @@
       "isDefault": true
     },
     {
-      "id": "68840142:evm-native",
-      "platform": "ethereum",
-      "networkId": "68840142",
-      "type": "evm-native",
-      "symbol": "ETH",
-      "decimals": 18,
-      "name": "Sepolia Ether",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-      "isDefault": true
-    },
-    {
       "id": "689:evm-native",
       "platform": "ethereum",
       "networkId": "689",
@@ -199784,17 +199666,6 @@
       "name": "Planq",
       "coingeckoId": "planq",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/planq.webp",
-      "isDefault": true
-    },
-    {
-      "id": "7078815900:evm-native",
-      "platform": "ethereum",
-      "networkId": "7078815900",
-      "type": "evm-native",
-      "symbol": "ETH",
-      "decimals": 18,
-      "name": "Testnet ETH",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
       "isDefault": true
     },
     {

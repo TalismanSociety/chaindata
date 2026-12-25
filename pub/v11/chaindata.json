@@ -6453,23 +6453,6 @@
       "rpcs": ["https://rpc1mainnet.qie.digital", "https://rpc5mainnet.qie.digital"]
     },
     {
-      "id": "1994",
-      "name": "Ekta",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/ekta.webp",
-      "nativeTokenId": "1994:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "EKTA",
-        "name": "EKTA",
-        "coingeckoId": "ekta-2",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ekta-2.webp"
-      },
-      "themeColor": "#dd5f55",
-      "blockExplorerUrls": [],
-      "platform": "ethereum",
-      "rpcs": ["https://main.ekta.io"]
-    },
-    {
       "id": "1999",
       "isTestnet": true,
       "name": "STO Chain Testnet",
@@ -8136,20 +8119,6 @@
       "blockExplorerUrls": ["https://alveyscan.com"],
       "platform": "ethereum",
       "rpcs": ["https://elves-core1.alvey.io", "https://elves-core2.alvey.io", "https://elves-core3.alvey.io"]
-    },
-    {
-      "id": "3838",
-      "name": "FAVO Mainnet",
-      "nativeTokenId": "3838:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "FAVO",
-        "name": "FAVO"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://www.favoscan.com"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.favoscan.com"]
     },
     {
       "id": "3864",
@@ -11230,7 +11199,7 @@
       "themeColor": "#686e6e",
       "blockExplorerUrls": ["https://plasmascan.to"],
       "platform": "ethereum",
-      "rpcs": ["https://plasma.api.onfinality.io/public", "https://rpc.plasma.to"]
+      "rpcs": ["https://rpc.plasma.to"]
     },
     {
       "id": "9746",
@@ -14729,21 +14698,6 @@
       }
     },
     {
-      "id": "61022",
-      "name": "Orange Chain Mainnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-      "nativeTokenId": "61022:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "BTC",
-        "name": "BTC"
-      },
-      "themeColor": "#ffffff",
-      "blockExplorerUrls": ["https://scan.orangechain.xyz"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.orangechain.xyz"]
-    },
-    {
       "id": "61564",
       "name": "Gelatine Network",
       "nativeTokenId": "61564:evm-native",
@@ -16688,20 +16642,6 @@
       "blockExplorerUrls": ["https://orquscan.io"],
       "platform": "ethereum",
       "rpcs": ["https://rpc-test.orqus.io"]
-    },
-    {
-      "id": "158245",
-      "name": "CryptoX",
-      "nativeTokenId": "158245:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "XCOIN",
-        "name": "XCOIN"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://cryptoxscan.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc-xcoin.cryptoxnetwork.io"]
     },
     {
       "id": "165279",
@@ -20145,23 +20085,6 @@
       "rpcs": ["https://rpc.sovra.io"]
     },
     {
-      "id": "68840142",
-      "isTestnet": true,
-      "name": "Frame Testnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/frameTestnet.webp",
-      "nativeTokenId": "68840142:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ETH",
-        "name": "Sepolia Ether",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg"
-      },
-      "themeColor": "#ffffff",
-      "blockExplorerUrls": ["https://explorer.testnet.frame.xyz"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.testnet.frame.xyz/http"]
-    },
-    {
       "id": "77777777",
       "isTestnet": true,
       "name": "Cryptos Testnet Beta",
@@ -21135,7 +21058,11 @@
       "specVersion": 13,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://public-archive.mainnet.acurast.com", "wss://acurast-rpc.paradoxxllc.com"],
+      "rpcs": [
+        "wss://public-archive.mainnet.acurast.com",
+        "wss://rpc-mainnet-acurast.5elementsnodes.com",
+        "wss://acurast-rpc.paradoxxllc.com"
+      ],
       "topology": {
         "type": "parachain",
         "relayId": "polkadot",
@@ -108884,16 +108811,6 @@
       "isDefault": true
     },
     {
-      "id": "158245:evm-native",
-      "platform": "ethereum",
-      "networkId": "158245",
-      "type": "evm-native",
-      "symbol": "XCOIN",
-      "decimals": 18,
-      "name": "XCOIN",
-      "isDefault": true
-    },
-    {
       "id": "1597:evm-native",
       "platform": "ethereum",
       "networkId": "1597",
@@ -113312,18 +113229,6 @@
       "symbol": "KGFe",
       "decimals": 18,
       "name": "KGFe",
-      "isDefault": true
-    },
-    {
-      "id": "1994:evm-native",
-      "platform": "ethereum",
-      "networkId": "1994",
-      "type": "evm-native",
-      "symbol": "EKTA",
-      "decimals": 18,
-      "name": "EKTA",
-      "coingeckoId": "ekta-2",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/ekta-2.webp",
       "isDefault": true
     },
     {
@@ -127534,16 +127439,6 @@
       "decimals": 18,
       "name": "Zeniq",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/zeniq.webp",
-      "isDefault": true
-    },
-    {
-      "id": "3838:evm-native",
-      "platform": "ethereum",
-      "networkId": "3838",
-      "type": "evm-native",
-      "symbol": "FAVO",
-      "decimals": 18,
-      "name": "FAVO",
       "isDefault": true
     },
     {
@@ -194772,17 +194667,6 @@
       "isDefault": true
     },
     {
-      "id": "61022:evm-native",
-      "platform": "ethereum",
-      "networkId": "61022",
-      "type": "evm-native",
-      "symbol": "BTC",
-      "decimals": 18,
-      "name": "BTC",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/unknown.svg",
-      "isDefault": true
-    },
-    {
       "id": "61022448:evm-native",
       "platform": "ethereum",
       "networkId": "61022448",
@@ -195701,17 +195585,6 @@
       "decimals": 18,
       "name": "MTT Network native coin",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/mttnetwork.webp",
-      "isDefault": true
-    },
-    {
-      "id": "68840142:evm-native",
-      "platform": "ethereum",
-      "networkId": "68840142",
-      "type": "evm-native",
-      "symbol": "ETH",
-      "decimals": 18,
-      "name": "Sepolia Ether",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
       "isDefault": true
     },
     {
