@@ -8061,7 +8061,7 @@
       "themeColor": "#505050",
       "blockExplorerUrls": ["https://ascscan.io/"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc.aifisc.io", "https://rpc.ascscan.io", "https://rpc.aifiv2.ai"]
+      "rpcs": ["https://rpc.aifisc.io", "https://rpc.ascscan.io"]
     },
     {
       "id": "3601",
@@ -9352,9 +9352,9 @@
       "platform": "ethereum",
       "rpcs": [
         "https://opbnb-testnet-rpc.bnbchain.org",
-        "https://opbnb-testnet.nodereal.io/v1/64a9df0874fb4a93b9d0a3849de012d3",
         "https://opbnb-testnet.nodereal.io/v1/e9a36765eb8a40b9bd12e680a1fd2bc5",
-        "https://opbnb-testnet-rpc.publicnode.com"
+        "https://opbnb-testnet-rpc.publicnode.com",
+        "https://opbnb-testnet.nodereal.io/v1/64a9df0874fb4a93b9d0a3849de012d3"
       ],
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
@@ -9961,26 +9961,6 @@
         "https://seed1.polysmartchain.com",
         "https://seed2.polysmartchain.com"
       ]
-    },
-    {
-      "id": "7000",
-      "name": "ZetaChain Mainnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/7000.webp",
-      "nativeTokenId": "7000:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ZETA",
-        "name": "Zeta",
-        "coingeckoId": "zetachain",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zetachain.webp"
-      },
-      "themeColor": "#ffffff",
-      "blockExplorerUrls": ["https://zetascan.com"],
-      "platform": "ethereum",
-      "rpcs": ["https://zetachain-evm.blockpi.network/v1/rpc/public"],
-      "contracts": {
-        "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
-      }
     },
     {
       "id": "7027",
@@ -23173,9 +23153,9 @@
       "rpcs": [
         "wss://polkadot-rpc.publicnode.com",
         "wss://rpc-polkadot.helixstreet.io",
-        "wss://rpc-polkadot.luckyfriday.io",
         "wss://dot-rpc.stakeworld.io",
-        "wss://polkadot.api.onfinality.io/public-ws"
+        "wss://polkadot.api.onfinality.io/public-ws",
+        "wss://polkadot-rpc.n.dwellir.com"
       ],
       "hasCheckMetadataHash": true,
       "topology": {
@@ -195910,150 +195890,6 @@
       "name": "Hoo Smart Chain Native Token",
       "coingeckoId": "hoo-token",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/70.webp",
-      "isDefault": true
-    },
-    {
-      "id": "7000:evm-erc20:0x05ba149a7bd6dc1f937fa9046a9e05c05f3b18b0",
-      "platform": "ethereum",
-      "networkId": "7000",
-      "type": "evm-erc20",
-      "symbol": "USDC.BSC",
-      "decimals": 18,
-      "name": "ZetaChain ZRC20 USDC on BSC",
-      "coingeckoId": "zetachain-bridged-usdc-bsc-zetachain",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zetachain-bridged-usdc-bsc-zetachain.webp",
-      "contractAddress": "0x05ba149a7bd6dc1f937fa9046a9e05c05f3b18b0"
-    },
-    {
-      "id": "7000:evm-erc20:0x0cbe0df132a6c6b4a2974fa1b7fb953cf0cc798a",
-      "platform": "ethereum",
-      "networkId": "7000",
-      "type": "evm-erc20",
-      "symbol": "USDC.ETH",
-      "decimals": 6,
-      "name": "ZetaChain ZRC20 USDC on Ethereum Mainnet",
-      "coingeckoId": "zetachain-bridged-usdc-eth-zetachain",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zetachain-bridged-usdc-eth-zetachain.webp",
-      "contractAddress": "0x0cbe0df132a6c6b4a2974fa1b7fb953cf0cc798a"
-    },
-    {
-      "id": "7000:evm-erc20:0x13a0c5930c028511dc02665e7285134b6d11a5f4",
-      "platform": "ethereum",
-      "networkId": "7000",
-      "type": "evm-erc20",
-      "symbol": "BTC.BTC",
-      "decimals": 8,
-      "name": "ZetaChain ZRC20 BTC on Bitcoin Mainnet",
-      "coingeckoId": "zetachain-bridged-btc-btc-zetachain",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zetachain-bridged-btc-btc-zetachain.webp",
-      "contractAddress": "0x13a0c5930c028511dc02665e7285134b6d11a5f4"
-    },
-    {
-      "id": "7000:evm-erc20:0x45334a5b0a01ce6c260f2b570ec941c680ea62c0",
-      "platform": "ethereum",
-      "networkId": "7000",
-      "type": "evm-erc20",
-      "symbol": "stZETA",
-      "decimals": 18,
-      "name": "Staked ZETA",
-      "coingeckoId": "zetaearn-staked-zeta",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zetaearn-staked-zeta.webp",
-      "contractAddress": "0x45334a5b0a01ce6c260f2b570ec941c680ea62c0"
-    },
-    {
-      "id": "7000:evm-erc20:0x48f80608b672dc30dc7e3dbbd0343c5f02c738eb",
-      "platform": "ethereum",
-      "networkId": "7000",
-      "type": "evm-erc20",
-      "symbol": "BNB.BSC",
-      "decimals": 18,
-      "name": "ZetaChain ZRC20 BNB on BSC Mainnet",
-      "coingeckoId": "zetachain-bridged-bnb-bsc-zetachain",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zetachain-bridged-bnb-bsc-zetachain.webp",
-      "contractAddress": "0x48f80608b672dc30dc7e3dbbd0343c5f02c738eb"
-    },
-    {
-      "id": "7000:evm-erc20:0x5f0b1a82749cb4e2278ec87f8bf6b618dc71a8bf",
-      "platform": "ethereum",
-      "networkId": "7000",
-      "type": "evm-erc20",
-      "symbol": "WZETA",
-      "decimals": 18,
-      "name": "Wrapped Zeta",
-      "coingeckoId": "wrapped-zetachain",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-zetachain.webp",
-      "contractAddress": "0x5f0b1a82749cb4e2278ec87f8bf6b618dc71a8bf"
-    },
-    {
-      "id": "7000:evm-erc20:0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
-      "platform": "ethereum",
-      "networkId": "7000",
-      "type": "evm-erc20",
-      "symbol": "uniBTC",
-      "decimals": 8,
-      "name": "Universal BTC",
-      "coingeckoId": "universal-btc",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/universal-btc.webp",
-      "contractAddress": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a"
-    },
-    {
-      "id": "7000:evm-erc20:0x7c8dda80bbbe1254a7aacf3219ebe1481c6e01d7",
-      "platform": "ethereum",
-      "networkId": "7000",
-      "type": "evm-erc20",
-      "symbol": "USDT.ETH",
-      "decimals": 6,
-      "name": "ZetaChain ZRC20 USDT on Ethereum Mainnet",
-      "coingeckoId": "zetachain-bridged-usdt-eth-zetachain",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zetachain-bridged-usdt-eth-zetachain.webp",
-      "contractAddress": "0x7c8dda80bbbe1254a7aacf3219ebe1481c6e01d7"
-    },
-    {
-      "id": "7000:evm-erc20:0x91d4f0d54090df2d81e834c3c8ce71c6c865e79f",
-      "platform": "ethereum",
-      "networkId": "7000",
-      "type": "evm-erc20",
-      "symbol": "USDT.BSC",
-      "decimals": 18,
-      "name": "ZetaChain ZRC20 USDT on BSC Mainnet",
-      "coingeckoId": "zetachain-bridged-usdt-bsc-zetachain",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zetachain-bridged-usdt-bsc-zetachain.webp",
-      "contractAddress": "0x91d4f0d54090df2d81e834c3c8ce71c6c865e79f"
-    },
-    {
-      "id": "7000:evm-erc20:0xadf73eba3ebaa7254e859549a44c74ef7cff7501",
-      "platform": "ethereum",
-      "networkId": "7000",
-      "type": "evm-erc20",
-      "symbol": "POL.POL",
-      "decimals": 18,
-      "name": "ZetaChain ZRC20 POL on Polygon Mainnet",
-      "coingeckoId": "zetachain-bridged-pol-pol-zetachain",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zetachain-bridged-pol-pol-zetachain.webp",
-      "contractAddress": "0xadf73eba3ebaa7254e859549a44c74ef7cff7501"
-    },
-    {
-      "id": "7000:evm-erc20:0xd97b1de3619ed2c6beb3860147e30ca8a7dc9891",
-      "platform": "ethereum",
-      "networkId": "7000",
-      "type": "evm-erc20",
-      "symbol": "ETH.ETH",
-      "decimals": 18,
-      "name": "ZetaChain ZRC20 ETH on Ethereum Mainnet",
-      "coingeckoId": "zetachain-eth-eth",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zetachain-eth-eth.webp",
-      "contractAddress": "0xd97b1de3619ed2c6beb3860147e30ca8a7dc9891"
-    },
-    {
-      "id": "7000:evm-native",
-      "platform": "ethereum",
-      "networkId": "7000",
-      "type": "evm-native",
-      "symbol": "ZETA",
-      "decimals": 18,
-      "name": "Zeta",
-      "coingeckoId": "zetachain",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zetachain.webp",
       "isDefault": true
     },
     {
