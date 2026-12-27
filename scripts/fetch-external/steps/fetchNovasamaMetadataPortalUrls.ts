@@ -1,7 +1,6 @@
 import { PromisePool } from '@supercharge/promise-pool'
 import TOML from 'toml'
 
-import type { MetadataPortalUrls } from '../../shared/types'
 import {
   FILE_INPUT_NETWORKS_POLKADOT,
   FILE_NOVASAMA_METADATA_PORTAL_URLS,
@@ -100,44 +99,76 @@ const novasamaNameToTalismanChainId: Record<string, string | undefined> = {
   zeitgeist: 'zeitgeist',
 }
 
+type PortalChain = { name?: string; title?: string; relay_chain?: string; testnet?: boolean }
+
+const fetchPortalChains = async (): Promise<PortalChain[]> => {
+  const response = await fetch(NOVASAMA_METADATA_PORTAL_CONFIG, { signal: AbortSignal.timeout(10_000) })
+  if (!response.ok) throw new Error(`HTTP ${response.status}`)
+
+  const { chains } = TOML.parse(await response.text())
+  if (!Array.isArray(chains) || !chains.length) throw new Error('No chains in the config')
+
+  return chains
+}
+
+/** Returns null if every attempt fails. */
+export const tryFetchPortalChains = async (retryDelays = [3_000, 5_000, 10_000]): Promise<PortalChain[] | null> => {
+  for (const delay of [...retryDelays, null]) {
+    try {
+      return await fetchPortalChains()
+    } catch (error) {
+      // fetch only says "fetch failed" for network errors, the reason is in the cause
+      const reason = error instanceof Error && error.cause ? `${error} (${error.cause})` : String(error)
+      const outcome = delay === null ? 'giving up' : `retrying in ${delay / 1000}s`
+      console.warn(`Failed to fetch ${NOVASAMA_METADATA_PORTAL_CONFIG}: ${outcome}`, reason)
+      if (delay !== null) await new Promise((resolve) => setTimeout(resolve, delay))
+    }
+  }
+
+  return null
+}
+
 export const fetchNovasamaMetadataPortalUrls = async () => {
   const dotNetworks = parseYamlFile(FILE_INPUT_NETWORKS_POLKADOT, DotNetworksConfigFileSchema)
-  const config = TOML.parse(await (await fetch(NOVASAMA_METADATA_PORTAL_CONFIG)).text())
 
-  const portalUrls: MetadataPortalUrls = config?.chains?.flatMap(
-    (chain: { name?: string; title?: string; relay_chain?: string; testnet?: boolean }) => {
-      const name = chain?.name?.toLowerCase() ?? ''
-      const title = chain?.title
-      const relayName = chain?.relay_chain
-      const isTestnet = chain?.testnet === true
+  const chains = await tryFetchPortalChains()
+  if (!chains) {
+    console.warn(`Keeping the existing ${FILE_NOVASAMA_METADATA_PORTAL_URLS}`)
+    return
+  }
 
-      let talismanId = novasamaNameToTalismanChainId[name]
-      if (!talismanId && dotNetworks.some((c) => c.id === name)) talismanId = name
+  const portalUrls = chains.flatMap((chain) => {
+    const name = chain?.name?.toLowerCase() ?? ''
+    const title = chain?.title
+    const relayName = chain?.relay_chain
+    const isTestnet = chain?.testnet === true
 
-      if (!talismanId) {
-        console.warn(`Missing novasamaNameToTalismanChainId map for '${name}'`)
-        return []
-      }
+    let talismanId = novasamaNameToTalismanChainId[name]
+    if (!talismanId && dotNetworks.some((c) => c.id === name)) talismanId = name
 
-      const urlId = [relayName, name].filter(Boolean).join('-').toLowerCase()
+    if (!talismanId) {
+      console.warn(`Missing novasamaNameToTalismanChainId map for '${name}'`)
+      return []
+    }
 
-      const chainspecQrUrl = `https://metadata.novasama.io/qr/${encodeURIComponent(urlId)}_specs.png`
-      const latestMetadataQrUrl = `https://metadata.novasama.io/qr/${encodeURIComponent(urlId)}_metadata_latest.apng`
+    const urlId = [relayName, name].filter(Boolean).join('-').toLowerCase()
 
-      return {
-        id: talismanId,
-        isTestnet,
-        meta: {
-          name,
-          title,
-        },
-        urls: {
-          chainspecQrUrl,
-          latestMetadataQrUrl,
-        },
-      }
-    },
-  )
+    const chainspecQrUrl = `https://metadata.novasama.io/qr/${encodeURIComponent(urlId)}_specs.png`
+    const latestMetadataQrUrl = `https://metadata.novasama.io/qr/${encodeURIComponent(urlId)}_metadata_latest.apng`
+
+    return {
+      id: talismanId,
+      isTestnet,
+      meta: {
+        name,
+        title,
+      },
+      urls: {
+        chainspecQrUrl,
+        latestMetadataQrUrl,
+      },
+    }
+  })
 
   const validPortalUrls = (
     await PromisePool.withConcurrency(4)
