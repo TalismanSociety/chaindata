@@ -8,9 +8,13 @@ allowBuilds:
   es5-ext: false
   esbuild: false
   utf-8-validate: false
-minimumReleaseAgeExclude:
-  # first-party Talisman libraries, bumped here as soon as they are published
-  - '@talismn/*'
 overrides:
-  # GHSA-37g9-w4hg-h9qr: viem pins ws 8.21.0 before 2.58.10, and @talismn/balances and @talismn/chain-connectors pin viem 2.57.14
+  # needed by older @talismn/balances and @talismn/chaindata-provider versions, which stay on their release (see VERSIONS.md)
+  # GHSA-37g9-w4hg-h9qr: viem pins ws 8.21.0 before 2.58.10
   'viem@<2.58.10>ws': ^8.23.2
+  # GHSA-r5fr-rjxr-66jc, GHSA-xxjr-mmjv-4gpg
+  'lodash-es@<4.18.1': ^4.18.1
+  # GHSA-ggr8-5vv4-36mx
+  'write-package>deepmerge-ts': ^8.0.2
+  # jayson 5 no longer depends on uuid (GHSA-w5hq-g745-h8pq) and stream-json (GHSA-mjw6-4jj6-33hc)
+  '@solana/web3.js>jayson': ^5.1.0
