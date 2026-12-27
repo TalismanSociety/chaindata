@@ -116,9 +116,11 @@ export const tryFetchPortalChains = async (retryDelays = [3_000, 5_000, 10_000])
   for (const delay of [...retryDelays, null]) {
     try {
       return await fetchPortalChains()
-    } catch (cause) {
+    } catch (error) {
+      // fetch only says "fetch failed" for network errors, the reason is in the cause
+      const reason = error instanceof Error && error.cause ? `${error} (${error.cause})` : String(error)
       const outcome = delay === null ? 'giving up' : `retrying in ${delay / 1000}s`
-      console.warn(`Failed to fetch ${NOVASAMA_METADATA_PORTAL_CONFIG}: ${outcome}`, String(cause))
+      console.warn(`Failed to fetch ${NOVASAMA_METADATA_PORTAL_CONFIG}: ${outcome}`, reason)
       if (delay !== null) await new Promise((resolve) => setTimeout(resolve, delay))
     }
   }
