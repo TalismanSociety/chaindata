@@ -23430,6 +23430,23 @@
       "rpcs": ["https://rpc.betaxchain.org"]
     },
     {
+      "id": "292003",
+      "isTestnet": true,
+      "isDefault": false,
+      "name": "Cipherem Testnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cipherem.svg",
+      "nativeTokenId": "292003:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "CIP",
+        "name": "CIP"
+      },
+      "themeColor": "#60aad0",
+      "blockExplorerUrls": ["https://cipherscan.net"],
+      "platform": "ethereum",
+      "rpcs": ["https://testnet.cipherem.com"]
+    },
+    {
       "id": "303030",
       "isDefault": false,
       "name": "AXION Mainnet",
@@ -27533,24 +27550,6 @@
       "rpcs": ["https://json-rpc.rh-testnet.crynux.io"]
     },
     {
-      "id": "192837465",
-      "isDefault": false,
-      "name": "Gather Mainnet Network",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/gather.svg",
-      "nativeTokenId": "192837465:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "GTH",
-        "name": "Gather",
-        "coingeckoId": "gather",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gather.webp"
-      },
-      "themeColor": "#394edd",
-      "blockExplorerUrls": ["https://explorer.gather.network"],
-      "platform": "ethereum",
-      "rpcs": ["https://mainnet.gather.network"]
-    },
-    {
       "id": "203204205",
       "isDefault": false,
       "name": "MyRx PQC Mainnet",
@@ -28712,11 +28711,7 @@
       "specVersion": 21,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": [
-        "wss://public-archive.mainnet.acurast.com",
-        "wss://rpc-mainnet-acurast.5elementsnodes.com",
-        "wss://acurast-rpc.paradoxxllc.com"
-      ],
+      "rpcs": ["wss://public-archive.mainnet.acurast.com", "wss://acurast-rpc.paradoxxllc.com"],
       "topology": {
         "type": "parachain",
         "relayId": "polkadot",
@@ -28866,7 +28861,7 @@
       "latestMetadataQrUrl": "https://metadata.novasama.io/qr/astar_metadata_latest.apng",
       "prefix": 5,
       "oldPrefix": 5,
-      "rpcs": ["wss://rpc.astar.network", "wss://astar-rpc.n.dwellir.com"],
+      "rpcs": ["wss://rpc.astar.network", "wss://astar.api.onfinality.io/public-ws", "wss://astar-rpc.n.dwellir.com"],
       "hasCheckMetadataHash": true,
       "hasFrontierMirrorWithdraw": true,
       "topology": {
@@ -139434,18 +139429,6 @@
       "isDefault": true
     },
     {
-      "id": "192837465:evm-native",
-      "platform": "ethereum",
-      "networkId": "192837465",
-      "type": "evm-native",
-      "symbol": "GTH",
-      "decimals": 18,
-      "name": "Gather",
-      "coingeckoId": "gather",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/gather.webp",
-      "isDefault": true
-    },
-    {
       "id": "1932:evm-native",
       "platform": "ethereum",
       "networkId": "1932",
@@ -170291,6 +170274,17 @@
       "decimals": 18,
       "name": "Ether",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
+      "isDefault": true
+    },
+    {
+      "id": "292003:evm-native",
+      "platform": "ethereum",
+      "networkId": "292003",
+      "type": "evm-native",
+      "symbol": "CIP",
+      "decimals": 18,
+      "name": "CIP",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/cipherem.svg",
       "isDefault": true
     },
     {
@@ -393587,6 +393581,34 @@
       "isTransferable": true
     },
     {
+      "id": "bittensor-testnet:substrate-dtao:812",
+      "platform": "polkadot",
+      "networkId": "bittensor-testnet",
+      "type": "substrate-dtao",
+      "symbol": "Τ",
+      "decimals": 9,
+      "name": "SN812 Subnet 812",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
+      "isDefault": true,
+      "netuid": 812,
+      "subnetName": "Subnet 812",
+      "isTransferable": true
+    },
+    {
+      "id": "bittensor-testnet:substrate-dtao:813",
+      "platform": "polkadot",
+      "networkId": "bittensor-testnet",
+      "type": "substrate-dtao",
+      "symbol": "Τ",
+      "decimals": 9,
+      "name": "SN813 Subnet 813",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
+      "isDefault": true,
+      "netuid": 813,
+      "subnetName": "Subnet 813",
+      "isTransferable": true
+    },
+    {
       "id": "bittensor-testnet:substrate-dtao:82",
       "platform": "polkadot",
       "networkId": "bittensor-testnet",
@@ -401300,6 +401322,50 @@
       "existentialDeposit": "0"
     },
     {
+      "id": "paseo-asset-hub-next:substrate-assets:1337",
+      "platform": "polkadot",
+      "networkId": "paseo-asset-hub-next",
+      "type": "substrate-assets",
+      "symbol": "USDC",
+      "decimals": 6,
+      "name": "USD Coin",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdc.svg",
+      "isDefault": true,
+      "assetId": "1337",
+      "isFrozen": false,
+      "isSufficient": true,
+      "existentialDeposit": "70000"
+    },
+    {
+      "id": "paseo-asset-hub-next:substrate-assets:1984",
+      "platform": "polkadot",
+      "networkId": "paseo-asset-hub-next",
+      "type": "substrate-assets",
+      "symbol": "USDt",
+      "decimals": 6,
+      "name": "Tether USD",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdt.svg",
+      "isDefault": true,
+      "assetId": "1984",
+      "isFrozen": false,
+      "isSufficient": true,
+      "existentialDeposit": "70000"
+    },
+    {
+      "id": "paseo-asset-hub-next:substrate-assets:50000413",
+      "platform": "polkadot",
+      "networkId": "paseo-asset-hub-next",
+      "type": "substrate-assets",
+      "symbol": "pUSD",
+      "decimals": 6,
+      "name": "Paseo USD",
+      "isDefault": true,
+      "assetId": "50000413",
+      "isFrozen": false,
+      "isSufficient": true,
+      "existentialDeposit": "1"
+    },
+    {
       "id": "paseo-asset-hub-next:substrate-native",
       "platform": "polkadot",
       "networkId": "paseo-asset-hub-next",
@@ -401568,7 +401634,37 @@
       "existentialDeposit": "10000000000000000"
     },
     {
-      "id": "paseo-people-chain:substrate-assets:[object Object]",
+      "id": "paseo-people-chain:substrate-assets:N4IgDghgTgpgdgFwM4gFwEYA0ICWiZQ4D2UaoCAnmDGiABoDMI2AbhADYCuNqA2uVR4gACtAgBjABYQ8zEGy490ABlUBfTAOq1R7djAQBJOEgQQ44mqw7c0AVmUatQgOLwCHYwBMYADzkKtqggAEY4AOZ4CBgAnAAcACwgagC6ampAA",
+      "platform": "polkadot",
+      "networkId": "paseo-people-chain",
+      "type": "substrate-assets",
+      "symbol": "USDt",
+      "decimals": 6,
+      "name": "Tether USD",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdt.svg",
+      "isDefault": true,
+      "assetId": "{\"parents\":1,\"interior\":{\"type\":\"X3\",\"value\":[{\"type\":\"Parachain\",\"value\":1000},{\"type\":\"PalletInstance\",\"value\":50},{\"type\":\"GeneralIndex\",\"value\":\"bigint:1984\"}]}}",
+      "isFrozen": false,
+      "isSufficient": true,
+      "existentialDeposit": "70000"
+    },
+    {
+      "id": "paseo-people-chain:substrate-assets:N4IgDghgTgpgdgFwM4gFwEYA0ICWiZQ4D2UaoCAnmDGiABoDMI2AbhADYCuNqA2uVR4gACtAgBjABYQ8zEGy490ABlUBfTAOq1R7djAQBJOEgQQ44mqw7c0AVmUatQgOLwCHYwBMYADzkKtqggAEY4AOZ4CBgMDADsIGoAumpqQA",
+      "platform": "polkadot",
+      "networkId": "paseo-people-chain",
+      "type": "substrate-assets",
+      "symbol": "USDC",
+      "decimals": 6,
+      "name": "USD Coin",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdc.svg",
+      "isDefault": true,
+      "assetId": "{\"parents\":1,\"interior\":{\"type\":\"X3\",\"value\":[{\"type\":\"Parachain\",\"value\":1000},{\"type\":\"PalletInstance\",\"value\":50},{\"type\":\"GeneralIndex\",\"value\":\"bigint:1337\"}]}}",
+      "isFrozen": false,
+      "isSufficient": true,
+      "existentialDeposit": "70000"
+    },
+    {
+      "id": "paseo-people-chain:substrate-assets:N4IgDghgTgpgdgFwM4gFwEYA0ICWiZQ4D2UaoCAnmDGiABoDMI2AbhADYCuNqA2uVR4gACtAgBjABYQ8zEGy490ABlUBfTAOq1R7djAQBJOEgQQ44mqw7c0AVmUatQgOLwCHYwBMYADzkKtqggAEY4AOZ4CKgOqsoALOhMagC6ampAA",
       "platform": "polkadot",
       "networkId": "paseo-people-chain",
       "type": "substrate-assets",
@@ -401576,7 +401672,7 @@
       "decimals": 6,
       "name": "Digital Dollar",
       "isDefault": true,
-      "assetId": "[object Object]",
+      "assetId": "{\"parents\":1,\"interior\":{\"type\":\"X3\",\"value\":[{\"type\":\"Parachain\",\"value\":1000},{\"type\":\"PalletInstance\",\"value\":50},{\"type\":\"GeneralIndex\",\"value\":\"bigint:50000413\"}]}}",
       "isFrozen": false,
       "isSufficient": true,
       "existentialDeposit": "10000"
@@ -401591,6 +401687,50 @@
       "name": "PAS",
       "isDefault": true,
       "existentialDeposit": "1000000000"
+    },
+    {
+      "id": "paseo-people-next:substrate-assets:N4IgDghgTgpgdgFwM4gFwEYA0ICWiZQ4D2UaoCAnmDGiABoDMI2AbhADYCuNqA2uVR4gACtAgBjABYQ8zEGy490AVgAMqgL6YB1WqPbsYCAJJwkCCHHE1WHbmjVadQgOLwCHUwBMYADzkK9qggAEY4AOZ4CBgAnAAcACwgGgC6GhpAA",
+      "platform": "polkadot",
+      "networkId": "paseo-people-next",
+      "type": "substrate-assets",
+      "symbol": "USDt",
+      "decimals": 6,
+      "name": "Tether USD",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdt.svg",
+      "isDefault": true,
+      "assetId": "{\"parents\":1,\"interior\":{\"type\":\"X3\",\"value\":[{\"type\":\"Parachain\",\"value\":1500},{\"type\":\"PalletInstance\",\"value\":50},{\"type\":\"GeneralIndex\",\"value\":\"bigint:1984\"}]}}",
+      "isFrozen": false,
+      "isSufficient": true,
+      "existentialDeposit": "70000"
+    },
+    {
+      "id": "paseo-people-next:substrate-assets:N4IgDghgTgpgdgFwM4gFwEYA0ICWiZQ4D2UaoCAnmDGiABoDMI2AbhADYCuNqA2uVR4gACtAgBjABYQ8zEGy490AVgAMqgL6YB1WqPbsYCAJJwkCCHHE1WHbmjVadQgOLwCHUwBMYADzkK9qggAEY4AOZ4CBgMDADsIBoAuhoaQA",
+      "platform": "polkadot",
+      "networkId": "paseo-people-next",
+      "type": "substrate-assets",
+      "symbol": "USDC",
+      "decimals": 6,
+      "name": "USD Coin",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdc.svg",
+      "isDefault": true,
+      "assetId": "{\"parents\":1,\"interior\":{\"type\":\"X3\",\"value\":[{\"type\":\"Parachain\",\"value\":1500},{\"type\":\"PalletInstance\",\"value\":50},{\"type\":\"GeneralIndex\",\"value\":\"bigint:1337\"}]}}",
+      "isFrozen": false,
+      "isSufficient": true,
+      "existentialDeposit": "70000"
+    },
+    {
+      "id": "paseo-people-next:substrate-assets:N4IgDghgTgpgdgFwM4gFwEYA0ICWiZQ4D2UaoCAnmDGiABoDMI2AbhADYCuNqA2uVR4gACtAgBjABYQ8zEGy490AVgAMqgL6YB1WqPbsYCAJJwkCCHHE1WHbmjVadQgOLwCHUwBMYADzkK9qggAEY4AOZ4CKhq6qoALOhMGgC6GhpAA",
+      "platform": "polkadot",
+      "networkId": "paseo-people-next",
+      "type": "substrate-assets",
+      "symbol": "pUSD",
+      "decimals": 6,
+      "name": "Paseo USD",
+      "isDefault": true,
+      "assetId": "{\"parents\":1,\"interior\":{\"type\":\"X3\",\"value\":[{\"type\":\"Parachain\",\"value\":1500},{\"type\":\"PalletInstance\",\"value\":50},{\"type\":\"GeneralIndex\",\"value\":\"bigint:50000413\"}]}}",
+      "isFrozen": false,
+      "isSufficient": true,
+      "existentialDeposit": "1"
     },
     {
       "id": "paseo-people-next:substrate-native",
