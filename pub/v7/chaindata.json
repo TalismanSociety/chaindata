@@ -11577,21 +11577,6 @@
       "rpcs": ["https://testnet-rpc.zkfair.io"]
     },
     {
-      "id": "45454",
-      "name": "Swamps L2",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/swamps.webp",
-      "nativeTokenId": "45454:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "SWP",
-        "name": "SWP"
-      },
-      "themeColor": "#2587ba",
-      "blockExplorerUrls": ["https://swamps-explorer.tc.l2aas.com"],
-      "platform": "ethereum",
-      "rpcs": ["https://swamps.tc.l2aas.com"]
-    },
-    {
       "id": "45510",
       "isTestnet": true,
       "name": "Deelance Mainnet",
@@ -13558,21 +13543,6 @@
       "rpcs": ["https://rpc.fushuma.com"]
     },
     {
-      "id": "123456",
-      "name": "ADIL Devnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/adil.webp",
-      "nativeTokenId": "123456:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ADIL",
-        "name": "Devnet ADIL"
-      },
-      "themeColor": "#ffcc00",
-      "blockExplorerUrls": ["https://devnet.adilchain-scan.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://devnet.adilchain-rpc.io"]
-    },
-    {
       "id": "127823",
       "isTestnet": true,
       "name": "Etherlink Shadownet Testnet",
@@ -14323,6 +14293,37 @@
       "rpcs": ["https://rpc.dev.oonechain.com"]
     },
     {
+      "id": "336655",
+      "isTestnet": true,
+      "name": "UPchain Testnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/up.webp",
+      "nativeTokenId": "336655:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "UBTC",
+        "name": "UBTC"
+      },
+      "themeColor": "#ffffff",
+      "blockExplorerUrls": ["https://explorer-testnet.uniport.network"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc-testnet.uniport.network"]
+    },
+    {
+      "id": "336666",
+      "name": "UPchain Mainnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/up.webp",
+      "nativeTokenId": "336666:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "UBTC",
+        "name": "UBTC"
+      },
+      "themeColor": "#ffffff",
+      "blockExplorerUrls": ["https://explorer.uniport.network"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.uniport.network"]
+    },
+    {
       "id": "355110",
       "name": "Bitfinity Network Mainnet",
       "nativeTokenId": "355110:evm-native",
@@ -14335,6 +14336,21 @@
       "blockExplorerUrls": ["https://explorer.mainnet.bitfinity.network"],
       "platform": "ethereum",
       "rpcs": ["https://mainnet.bitfinity.network"]
+    },
+    {
+      "id": "355113",
+      "isTestnet": true,
+      "name": "Bitfinity Network Testnet",
+      "nativeTokenId": "355113:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "BTF",
+        "name": "Bitfinity Token"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://explorer.testnet.bitfinity.network"],
+      "platform": "ethereum",
+      "rpcs": ["https://testnet.bitfinity.network"]
     },
     {
       "id": "360890",
@@ -14462,8 +14478,8 @@
         "https://arbitrum-sepolia-testnet.api.pocket.network",
         "https://api.zan.top/arb-sepolia",
         "https://arbitrum-sepolia.gateway.tenderly.co",
-        "https://arbitrum-sepolia-rpc.publicnode.com",
-        "https://arbitrum-sepolia-rpc.blockreq.com/v1/rpc/public"
+        "https://arbitrum-sepolia-rpc.blockreq.com/v1/rpc/public",
+        "https://arbitrum-sepolia-rpc.publicnode.com"
       ],
       "contracts": {
         "Multicall3": "0xca11bde05977b3631167028862be2a173976ca11"
@@ -14582,6 +14598,7 @@
       "rpcs": [
         "https://rpc.ankr.com/scroll_sepolia_testnet",
         "https://scroll-sepolia-public.nodies.app",
+        "https://scroll-sepolia.chainstacklabs.com",
         "https://scroll-sepolia-rpc.publicnode.com"
       ],
       "feeType": "eip-1559",
@@ -14809,6 +14826,21 @@
       "blockExplorerUrls": ["https://testnet-blockexplorer.helachain.com"],
       "platform": "ethereum",
       "rpcs": ["https://testnet-rpc.helachain.com"]
+    },
+    {
+      "id": "696969",
+      "isTestnet": true,
+      "name": "Galadriel Devnet",
+      "nativeTokenId": "696969:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "GAL",
+        "name": "Galadriel Devnet token"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://explorer.galadriel.com"],
+      "platform": "ethereum",
+      "rpcs": ["https://devnet.galadriel.com"]
     },
     {
       "id": "743111",
@@ -17504,11 +17536,7 @@
       "latestMetadataQrUrl": "https://metadata.novasama.io/qr/centrifuge_metadata_latest.apng",
       "prefix": 36,
       "oldPrefix": 36,
-      "rpcs": [
-        "wss://fullnode.centrifuge.io",
-        "wss://centrifuge-parachain.api.onfinality.io/public-ws",
-        "wss://rpc-centrifuge.luckyfriday.io"
-      ],
+      "rpcs": ["wss://centrifuge-parachain.api.onfinality.io/public-ws", "wss://rpc-centrifuge.luckyfriday.io"],
       "hasCheckMetadataHash": true,
       "topology": {
         "type": "parachain",
@@ -93636,17 +93664,6 @@
       "isDefault": true
     },
     {
-      "id": "123456:evm-native",
-      "platform": "ethereum",
-      "networkId": "123456",
-      "type": "evm-native",
-      "symbol": "ADIL",
-      "decimals": 18,
-      "name": "Devnet ADIL",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/adil.webp",
-      "isDefault": true
-    },
-    {
       "id": "1234567:evm-native",
       "platform": "ethereum",
       "networkId": "1234567",
@@ -127804,6 +127821,28 @@
       "isDefault": true
     },
     {
+      "id": "336655:evm-native",
+      "platform": "ethereum",
+      "networkId": "336655",
+      "type": "evm-native",
+      "symbol": "UBTC",
+      "decimals": 18,
+      "name": "UBTC",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/up.webp",
+      "isDefault": true
+    },
+    {
+      "id": "336666:evm-native",
+      "platform": "ethereum",
+      "networkId": "336666",
+      "type": "evm-native",
+      "symbol": "UBTC",
+      "decimals": 18,
+      "name": "UBTC",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/up.webp",
+      "isDefault": true
+    },
+    {
       "id": "3369:evm-native",
       "platform": "ethereum",
       "networkId": "3369",
@@ -128545,6 +128584,16 @@
       "id": "355110:evm-native",
       "platform": "ethereum",
       "networkId": "355110",
+      "type": "evm-native",
+      "symbol": "BTF",
+      "decimals": 18,
+      "name": "Bitfinity Token",
+      "isDefault": true
+    },
+    {
+      "id": "355113:evm-native",
+      "platform": "ethereum",
+      "networkId": "355113",
       "type": "evm-native",
       "symbol": "BTF",
       "decimals": 18,
@@ -152297,17 +152346,6 @@
       "decimals": 18,
       "name": "Emoney Coin",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/emoney.webp",
-      "isDefault": true
-    },
-    {
-      "id": "45454:evm-native",
-      "platform": "ethereum",
-      "networkId": "45454",
-      "type": "evm-native",
-      "symbol": "SWP",
-      "decimals": 18,
-      "name": "SWP",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/swamps.webp",
       "isDefault": true
     },
     {
@@ -200956,6 +200994,16 @@
       "symbol": "TOMB",
       "decimals": 18,
       "name": "Tomb",
+      "isDefault": true
+    },
+    {
+      "id": "696969:evm-native",
+      "platform": "ethereum",
+      "networkId": "696969",
+      "type": "evm-native",
+      "symbol": "GAL",
+      "decimals": 18,
+      "name": "Galadriel Devnet token",
       "isDefault": true
     },
     {
