@@ -5,6 +5,9 @@ import { createFallbackConnection } from './fallbackConnection'
 
 const REFUSED = 'RPC call is unsafe to be called externally'
 
+// as worded by the public RPCs that refuse state_getKeys
+const REFUSALS = [REFUSED, 'the method state_getKeys does not exist/is not available', 'Method is not allowed.']
+
 const setup = (rpcs: string[], errors: Record<string, string>) => {
   const connected: string[] = []
   const destroyed: string[] = []
@@ -34,6 +37,12 @@ it('retries on the next RPC when one refuses, and stays there', async () => {
   connection.destroy()
   assert.deepEqual(destroyed, ['a', 'b', 'c'])
 })
+
+for (const message of REFUSALS)
+  it(`treats "${message}" as a refusal`, async () => {
+    const { run } = setup(['a', 'b'], { a: message })
+    assert.equal(await run(), 'b')
+  })
 
 it('fails once every RPC has refused', async () => {
   const { connected, run } = setup(['a', 'b'], { a: REFUSED, b: REFUSED })

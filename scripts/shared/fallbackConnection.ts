@@ -1,5 +1,9 @@
 // Public RPCs often refuse the storage key queries that list the tokens of a network, but pass the health check
-const REFUSED_ERROR_MESSAGES = ['RPC call is unsafe to be called externally', 'does not exist/is not available']
+const REFUSED_ERROR_MESSAGES = [
+  'RPC call is unsafe to be called externally',
+  'does not exist/is not available',
+  'Method is not allowed',
+]
 
 const isRefused = (err: unknown) =>
   err instanceof Error && REFUSED_ERROR_MESSAGES.some((message) => err.message.includes(message))
