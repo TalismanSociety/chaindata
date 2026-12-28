@@ -82,7 +82,7 @@
       "themeColor": "#00f08e",
       "blockExplorerUrls": ["https://ctmscan.io"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc.c8ntinuum.com", "https://rpc.c8ntinuum.io", "https://rpc.c8ntinuum.link"]
+      "rpcs": ["https://rpc.c8ntinuum.io", "https://rpc.c8ntinuum.com", "https://rpc.c8ntinuum.link"]
     },
     {
       "id": "9",
@@ -19385,7 +19385,7 @@
       "themeColor": "#31aaa8",
       "blockExplorerUrls": ["https://eticascan.org"],
       "platform": "ethereum",
-      "rpcs": ["https://eticamainnet.eticascan.org", "https://eticamainnet.eticaprotocol.org"]
+      "rpcs": ["https://eticamainnet.eticaprotocol.org"]
     },
     {
       "id": "61900",
@@ -19892,6 +19892,22 @@
       "rpcs": ["https://rpc-testnet.w-chain.com"]
     },
     {
+      "id": "71401",
+      "isTestnet": true,
+      "isDefault": false,
+      "name": "Godwoken Testnet v1",
+      "nativeTokenId": "71401:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "pCKB",
+        "name": "pCKB"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://v1.testnet.gwscan.com"],
+      "platform": "ethereum",
+      "rpcs": ["https://v1.testnet.godwoken.io/rpc"]
+    },
+    {
       "id": "71402",
       "isDefault": false,
       "name": "Godwoken Mainnet",
@@ -19923,22 +19939,6 @@
       "blockExplorerUrls": ["https://eavscan.com"],
       "platform": "ethereum",
       "rpcs": ["https://rpc.eavscan.com"]
-    },
-    {
-      "id": "72080",
-      "isTestnet": true,
-      "isDefault": false,
-      "name": "Nexera Testnet",
-      "nativeTokenId": "72080:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "tNXRA",
-        "name": "tNXRA"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": [],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.testnet.nexera.network"]
     },
     {
       "id": "72122",
@@ -21415,6 +21415,23 @@
       "rpcs": ["https://rpc1-testnet.emc.network"]
     },
     {
+      "id": "99879",
+      "isTestnet": true,
+      "isDefault": false,
+      "name": "Edge Matrix Chain Sepolia",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/emctest.webp",
+      "nativeTokenId": "99879:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "EMC",
+        "name": "Edge Matrix Chain Token"
+      },
+      "themeColor": "#4087e7",
+      "blockExplorerUrls": ["https://sepolia.emcscan.com"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc1-sepolia.emc.network"]
+    },
+    {
       "id": "99901",
       "isDefault": false,
       "name": "Elysium",
@@ -21984,7 +22001,7 @@
       "themeColor": "#ff6062",
       "blockExplorerUrls": ["https://explorer.metachain.one"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc.metachain.one", "https://rpc2.metachain.one"]
+      "rpcs": ["https://rpc2.metachain.one"]
     },
     {
       "id": "114514",
@@ -26993,22 +27010,6 @@
       }
     },
     {
-      "id": "21519080",
-      "isTestnet": true,
-      "isDefault": false,
-      "name": "Tajirchain Devnet",
-      "nativeTokenId": "21519080:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "tTJR",
-        "name": "Tajirchain Test Token"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://explorer.devnet.tajirchain.com"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.devnet.tajirchain.com"]
-    },
-    {
       "id": "22052002",
       "isDefault": false,
       "name": "Excelon Mainnet",
@@ -28692,7 +28693,7 @@
       "specVersion": 21,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://public-archive.mainnet.acurast.com", "wss://acurast-rpc.paradoxxllc.com"],
+      "rpcs": ["wss://acurast-rpc.paradoxxllc.com"],
       "topology": {
         "type": "parachain",
         "relayId": "polkadot",
@@ -30934,7 +30935,7 @@
       "specVersion": 2005005,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://people-paseo.gatotech.network", "wss://people-paseo.rotko.net"],
+      "rpcs": ["wss://people-paseo.rotko.net", "wss://people-paseo.gatotech.network"],
       "hasCheckMetadataHash": true,
       "topology": {
         "type": "parachain",
@@ -151652,16 +151653,6 @@
       "isDefault": true
     },
     {
-      "id": "21519080:evm-native",
-      "platform": "ethereum",
-      "networkId": "21519080",
-      "type": "evm-native",
-      "symbol": "tTJR",
-      "decimals": 18,
-      "name": "Tajirchain Test Token",
-      "isDefault": true
-    },
-    {
       "id": "2162:evm-native",
       "platform": "ethereum",
       "networkId": "2162",
@@ -235554,18 +235545,6 @@
       "coingeckoId": "backed",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/backed.webp",
       "contractAddress": "0x7168563b0e70124f0c7c0cf2f13a8d1861baf4a5"
-    },
-    {
-      "id": "4663:evm-erc20:0x717d38587504b79e2e888c860bd1569c0d5984af",
-      "platform": "ethereum",
-      "networkId": "4663",
-      "type": "evm-erc20",
-      "symbol": "CHONK",
-      "decimals": 18,
-      "name": "Le Chonk",
-      "coingeckoId": "le-chonk",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/le-chonk.webp",
-      "contractAddress": "0x717d38587504b79e2e888c860bd1569c0d5984af"
     },
     {
       "id": "4663:evm-erc20:0x71b672323fe2c01f9807af59a788001e5b9aa5ed",
@@ -325113,6 +325092,16 @@
       "isDefault": true
     },
     {
+      "id": "71401:evm-native",
+      "platform": "ethereum",
+      "networkId": "71401",
+      "type": "evm-native",
+      "symbol": "pCKB",
+      "decimals": 18,
+      "name": "pCKB",
+      "isDefault": true
+    },
+    {
       "id": "71402:evm-native",
       "platform": "ethereum",
       "networkId": "71402",
@@ -325196,16 +325185,6 @@
       "symbol": "EAV7",
       "decimals": 18,
       "name": "EAV7",
-      "isDefault": true
-    },
-    {
-      "id": "72080:evm-native",
-      "platform": "ethereum",
-      "networkId": "72080",
-      "type": "evm-native",
-      "symbol": "tNXRA",
-      "decimals": 18,
-      "name": "tNXRA",
       "isDefault": true
     },
     {
@@ -368943,6 +368922,17 @@
       "isDefault": true
     },
     {
+      "id": "99879:evm-native",
+      "platform": "ethereum",
+      "networkId": "99879",
+      "type": "evm-native",
+      "symbol": "EMC",
+      "decimals": 18,
+      "name": "Edge Matrix Chain Token",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/emctest.webp",
+      "isDefault": true
+    },
+    {
       "id": "998899:evm-native",
       "platform": "ethereum",
       "networkId": "998899",
@@ -393409,11 +393399,11 @@
       "type": "substrate-dtao",
       "symbol": "Τ",
       "decimals": 9,
-      "name": "SN792 Subnet 792",
+      "name": "SN792 Sieve",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
       "isDefault": true,
       "netuid": 792,
-      "subnetName": "Subnet 792",
+      "subnetName": "Sieve",
       "isTransferable": true
     },
     {
@@ -393610,6 +393600,34 @@
       "isDefault": true,
       "netuid": 804,
       "subnetName": "Pressmark",
+      "isTransferable": true
+    },
+    {
+      "id": "bittensor-testnet:substrate-dtao:805",
+      "platform": "polkadot",
+      "networkId": "bittensor-testnet",
+      "type": "substrate-dtao",
+      "symbol": "Τ",
+      "decimals": 9,
+      "name": "SN805 Subnet 805",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
+      "isDefault": true,
+      "netuid": 805,
+      "subnetName": "Subnet 805",
+      "isTransferable": true
+    },
+    {
+      "id": "bittensor-testnet:substrate-dtao:806",
+      "platform": "polkadot",
+      "networkId": "bittensor-testnet",
+      "type": "substrate-dtao",
+      "symbol": "Τ",
+      "decimals": 9,
+      "name": "SN806 Subnet 806",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
+      "isDefault": true,
+      "netuid": 806,
+      "subnetName": "Subnet 806",
       "isTransferable": true
     },
     {
