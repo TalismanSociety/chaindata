@@ -14,6 +14,7 @@ import {
   FILE_NETWORKS_METADATA_EXTRACTS_POLKADOT,
   FILE_NETWORKS_SPECS_POLKADOT,
 } from '../../shared/constants'
+import { createFallbackConnection } from '../../shared/fallbackConnection'
 import { parseJsonFile, parseYamlFile } from '../../shared/parseFile'
 import { getRpcsByStatus } from '../../shared/rpcHealth'
 import {
@@ -123,7 +124,10 @@ const fetchDotNetworkTokens = async ({
 
   // pass only the healthy (OK) rpcs so the connector's ws provider doesn't churn through dead
   // endpoints before finding a live one; tear the connection down in the finally below
-  const connector = new ChainConnectorDotStub({ ...network, rpcs } as DotNetwork)
+  const connection = createFallbackConnection(
+    rpcs,
+    (rpcs) => new ChainConnectorDotStub({ ...network, rpcs } as DotNetwork),
+  )
 
   try {
     const newTokens: Record<string, Token> = {}
@@ -186,15 +190,17 @@ const fetchDotNetworkTokens = async ({
           }
         }
 
-        const moduleTokens: Token[] = await mod.fetchTokens({
-          networkId: network.id,
-          tokens: (mod.type === 'substrate-native'
-            ? [network.nativeCurrency ?? {}]
-            : (network.tokens?.[source] ?? [])) as TokenConfig[],
-          miniMetadata,
-          connector,
-          cache: {},
-        })
+        const moduleTokens: Token[] = await connection.run<Token[]>(async (connector) =>
+          mod.fetchTokens({
+            networkId: network.id,
+            tokens: (mod.type === 'substrate-native'
+              ? [network.nativeCurrency ?? {}]
+              : (network.tokens?.[source] ?? [])) as TokenConfig[],
+            miniMetadata,
+            connector,
+            cache: {},
+          }),
+        )
 
         Object.assign(
           newTokens,
@@ -224,7 +230,7 @@ const fetchDotNetworkTokens = async ({
     if (cause === null) console.warn('Unsupported metadata version on network', network.id)
     throw new Error(`Failed to fetch dot tokens for ${network.id}: ${cause}`, { cause })
   } finally {
-    connector.destroy()
+    connection.destroy()
   }
 }
 
