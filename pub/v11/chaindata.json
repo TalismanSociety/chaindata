@@ -1264,7 +1264,7 @@
         "https://xrpc.cl/polygon",
         "https://polygon-bor-rpc.publicnode.com",
         "https://poly.api.pocket.network",
-        "https://api.zan.top/polygon-mainnet"
+        "https://polygon-mainnet.rpc.thyme.sh/public"
       ],
       "contracts": {
         "Erc20Aggregator": "0xb1EFd1407104Cf00F7b9983C1Fa474A2702B5874",
@@ -10805,7 +10805,7 @@
       "themeColor": "#ffffff",
       "blockExplorerUrls": ["https://explorer.evm.iota.org"],
       "platform": "ethereum",
-      "rpcs": ["https://json-rpc.evm.iotaledger.net", "https://rpc.ankr.com/iota_evm"],
+      "rpcs": ["https://json-rpc.evm.iotaledger.net"],
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
       }
@@ -10928,7 +10928,7 @@
       "themeColor": "#fe27ff",
       "blockExplorerUrls": [],
       "platform": "ethereum",
-      "rpcs": ["https://rpc-testnet.c8ntinuum.com"]
+      "rpcs": ["https://rpc-testnet.c8ntinuum.com", "https://rpc-testnet.c8ntinuum.link"]
     },
     {
       "id": "8889",
@@ -15841,23 +15841,6 @@
       "rpcs": ["https://rpc.lumoz.org", "https://rpc-hk.lumoz.org"]
     },
     {
-      "id": "96371",
-      "isTestnet": true,
-      "name": "Wonder Testnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/wonder.webp",
-      "nativeTokenId": "96371:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ETH",
-        "name": "Ether",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg"
-      },
-      "themeColor": "#8eb2fe",
-      "blockExplorerUrls": ["https://explorer.testnet.wonderchain.org"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.testnet.wonderchain.org"]
-    },
-    {
       "id": "96970",
       "isTestnet": true,
       "name": "Mantis Testnet (Hexapod)",
@@ -16634,21 +16617,6 @@
       "rpcs": ["https://node.dioneprotocol.com/ext/bc/D/rpc"]
     },
     {
-      "id": "153871",
-      "isTestnet": true,
-      "name": "Orqus Testnet",
-      "nativeTokenId": "153871:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "USD",
-        "name": "No native currency"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://orquscan.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc-test.orqus.io"]
-    },
-    {
       "id": "165279",
       "name": "Eclat Mainnet",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/eclat.webp",
@@ -16929,7 +16897,7 @@
       "themeColor": "#ffffff",
       "blockExplorerUrls": ["https://testnet.btrscan.com"],
       "platform": "ethereum",
-      "rpcs": ["https://rpc.ankr.com/bitlayer_testnet", "https://testnet-rpc.bitlayer.org"]
+      "rpcs": ["https://rpc.ankr.com/bitlayer_testnet"]
     },
     {
       "id": "200901",
@@ -17195,7 +17163,11 @@
       "themeColor": "#e53e76",
       "blockExplorerUrls": [],
       "platform": "ethereum",
-      "rpcs": ["https://hydration-rpc.n.dwellir.com", "https://rpc.coke.hydration.cloud"]
+      "rpcs": [
+        "https://hydration-rpc.n.dwellir.com",
+        "https://rpc.sin.hydration.cloud",
+        "https://rpc.coke.hydration.cloud"
+      ]
     },
     {
       "id": "222345",
@@ -17257,22 +17229,6 @@
       "blockExplorerUrls": ["https://cancun.conet.network"],
       "platform": "ethereum",
       "rpcs": ["https://cancun-rpc.conet.network"]
-    },
-    {
-      "id": "240240",
-      "isTestnet": true,
-      "name": "Studio Testnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/studio.webp",
-      "nativeTokenId": "240240:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "STO",
-        "name": "Studio Token"
-      },
-      "themeColor": "#ff3815",
-      "blockExplorerUrls": ["https://studio-scan.com"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.studio-blockchain.com"]
     },
     {
       "id": "240241",
@@ -21062,7 +21018,7 @@
       "specVersion": 13,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://acurast-rpc.paradoxxllc.com"],
+      "rpcs": ["wss://rpc-mainnet-acurast.5elementsnodes.com", "wss://acurast-rpc.paradoxxllc.com"],
       "topology": {
         "type": "parachain",
         "relayId": "polkadot",
@@ -21210,7 +21166,7 @@
       "latestMetadataQrUrl": "https://metadata.novasama.io/qr/astar_metadata_latest.apng",
       "prefix": 5,
       "oldPrefix": 5,
-      "rpcs": ["wss://rpc.astar.network", "wss://astar.api.onfinality.io/public-ws", "wss://astar-rpc.n.dwellir.com"],
+      "rpcs": ["wss://rpc.astar.network", "wss://astar-rpc.n.dwellir.com"],
       "hasCheckMetadataHash": true,
       "topology": {
         "type": "parachain",
@@ -108680,16 +108636,6 @@
       "isDefault": true
     },
     {
-      "id": "153871:evm-native",
-      "platform": "ethereum",
-      "networkId": "153871",
-      "type": "evm-native",
-      "symbol": "USD",
-      "decimals": 18,
-      "name": "No native currency",
-      "isDefault": true
-    },
-    {
       "id": "15430:evm-native",
       "platform": "ethereum",
       "networkId": "15430",
@@ -116630,17 +116576,6 @@
       "decimals": 18,
       "name": "OAS",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/tcg_verse.webp",
-      "isDefault": true
-    },
-    {
-      "id": "240240:evm-native",
-      "platform": "ethereum",
-      "networkId": "240240",
-      "type": "evm-native",
-      "symbol": "STO",
-      "decimals": 18,
-      "name": "Studio Token",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/studio.webp",
       "isDefault": true
     },
     {
@@ -233978,17 +233913,6 @@
       "decimals": 18,
       "name": "Lumoz Mainnet Token",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/opside-new.webp",
-      "isDefault": true
-    },
-    {
-      "id": "96371:evm-native",
-      "platform": "ethereum",
-      "networkId": "96371",
-      "type": "evm-native",
-      "symbol": "ETH",
-      "decimals": 18,
-      "name": "Ether",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
       "isDefault": true
     },
     {
