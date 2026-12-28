@@ -3,11 +3,12 @@ packages:
 minimumReleaseAge: 4320 # 3 days
 minimumReleaseAgeExclude:
   # remove when these move to their stable releases (expected: balances 3.4.2, chaindata-provider 2.6.3,
-  # chain-connectors 1.2.3). token-rates is a dependency of balances
-  - '@talismn/balances@0.0.0-s20261228115550.pr98'
-  - '@talismn/chain-connectors@0.0.0-s20261228115550.pr98'
-  - '@talismn/chaindata-provider@0.0.0-s20261228115550.pr98'
-  - '@talismn/token-rates@0.0.0-s20261228115550.pr98'
+  # chain-connectors 1.2.3). sapi and token-rates are dependencies of balances
+  - '@talismn/balances@0.0.0-s20261228213532.pr114'
+  - '@talismn/chain-connectors@0.0.0-s20261228213532.pr114'
+  - '@talismn/chaindata-provider@0.0.0-s20261228213532.pr114'
+  - '@talismn/sapi@0.0.0-s20261228213532.pr114'
+  - '@talismn/token-rates@0.0.0-s20261228213532.pr114'
 allowBuilds:
   # optional native speed-ups of dependencies of older @talismn/balances versions
   bigint-buffer: false
