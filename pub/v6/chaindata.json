@@ -199,6 +199,21 @@
       }
     },
     {
+      "id": "15",
+      "name": "Diode Prenet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/diode.webp",
+      "nativeTokenId": "15:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "DIODE",
+        "name": "Diodes"
+      },
+      "themeColor": "#f05d2f",
+      "blockExplorerUrls": [],
+      "platform": "ethereum",
+      "rpcs": ["https://prenet.diode.io:8443"]
+    },
+    {
       "id": "16",
       "isTestnet": true,
       "name": "Songbird Testnet Coston",
@@ -15813,21 +15828,6 @@
       "rpcs": ["https://rpc.arb-blueberry.gelato.digital"]
     },
     {
-      "id": "111551119090",
-      "isTestnet": true,
-      "name": "Thanos Sepolia",
-      "nativeTokenId": "111551119090:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "TON",
-        "name": "Tokamak Network"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://explorer.thanos-sepolia.tokamak.network"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.thanos-sepolia.tokamak.network"]
-    },
-    {
       "id": "123420001114",
       "isTestnet": true,
       "name": "Basecamp",
@@ -16697,7 +16697,11 @@
       "latestMetadataQrUrl": "https://metadata.novasama.io/qr/centrifuge_metadata_latest.apng",
       "prefix": 36,
       "oldPrefix": 36,
-      "rpcs": ["wss://fullnode.centrifuge.io", "wss://rpc-centrifuge.luckyfriday.io"],
+      "rpcs": [
+        "wss://fullnode.centrifuge.io",
+        "wss://centrifuge-parachain.api.onfinality.io/public-ws",
+        "wss://rpc-centrifuge.luckyfriday.io"
+      ],
       "hasCheckMetadataHash": true,
       "topology": {
         "type": "parachain",
@@ -93111,16 +93115,6 @@
       "isDefault": true
     },
     {
-      "id": "111551119090:evm-native",
-      "platform": "ethereum",
-      "networkId": "111551119090",
-      "type": "evm-native",
-      "symbol": "TON",
-      "decimals": 18,
-      "name": "Tokamak Network",
-      "isDefault": true
-    },
-    {
       "id": "11155420:evm-native",
       "platform": "ethereum",
       "networkId": "11155420",
@@ -111815,6 +111809,17 @@
       "decimals": 18,
       "name": "eHMND",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/humanode.webp",
+      "isDefault": true
+    },
+    {
+      "id": "15:evm-native",
+      "platform": "ethereum",
+      "networkId": "15",
+      "type": "evm-native",
+      "symbol": "DIODE",
+      "decimals": 18,
+      "name": "Diodes",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/diode.webp",
       "isDefault": true
     },
     {

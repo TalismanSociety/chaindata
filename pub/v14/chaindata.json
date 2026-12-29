@@ -206,6 +206,22 @@
       }
     },
     {
+      "id": "15",
+      "isDefault": false,
+      "name": "Diode Prenet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/diode.webp",
+      "nativeTokenId": "15:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "DIODE",
+        "name": "Diodes"
+      },
+      "themeColor": "#f05d2f",
+      "blockExplorerUrls": [],
+      "platform": "ethereum",
+      "rpcs": ["https://prenet.diode.io:8443"]
+    },
+    {
       "id": "16",
       "isTestnet": true,
       "isDefault": false,
@@ -21317,6 +21333,22 @@
       }
     },
     {
+      "id": "98875",
+      "isDefault": false,
+      "name": "Nillion Network",
+      "nativeTokenId": "98875:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "ETH",
+        "name": "Ether",
+        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://explorer.nillion.network"],
+      "platform": "ethereum",
+      "rpcs": ["https://rpc.nillion.network"]
+    },
+    {
       "id": "99110",
       "isDefault": false,
       "name": "Dorsen Chain",
@@ -28402,22 +28434,6 @@
       "rpcs": ["https://rpc.arb-blueberry.gelato.digital"]
     },
     {
-      "id": "111551119090",
-      "isTestnet": true,
-      "isDefault": false,
-      "name": "Thanos Sepolia",
-      "nativeTokenId": "111551119090:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "TON",
-        "name": "Tokamak Network"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://explorer.thanos-sepolia.tokamak.network"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.thanos-sepolia.tokamak.network"]
-    },
-    {
       "id": "123420000558",
       "isDefault": false,
       "name": "PIN",
@@ -29443,7 +29459,11 @@
       "latestMetadataQrUrl": "https://metadata.novasama.io/qr/centrifuge_metadata_latest.apng",
       "prefix": 36,
       "oldPrefix": 36,
-      "rpcs": ["wss://fullnode.centrifuge.io", "wss://rpc-centrifuge.luckyfriday.io"],
+      "rpcs": [
+        "wss://fullnode.centrifuge.io",
+        "wss://centrifuge-parachain.api.onfinality.io/public-ws",
+        "wss://rpc-centrifuge.luckyfriday.io"
+      ],
       "hasCheckMetadataHash": true,
       "topology": {
         "type": "parachain",
@@ -115852,16 +115872,6 @@
       "isDefault": true
     },
     {
-      "id": "111551119090:evm-native",
-      "platform": "ethereum",
-      "networkId": "111551119090",
-      "type": "evm-native",
-      "symbol": "TON",
-      "decimals": 18,
-      "name": "Tokamak Network",
-      "isDefault": true
-    },
-    {
       "id": "11155420:evm-native",
       "platform": "ethereum",
       "networkId": "11155420",
@@ -133144,6 +133154,17 @@
       "symbol": "ROON",
       "decimals": 18,
       "name": "ROON",
+      "isDefault": true
+    },
+    {
+      "id": "15:evm-native",
+      "platform": "ethereum",
+      "networkId": "15",
+      "type": "evm-native",
+      "symbol": "DIODE",
+      "decimals": 18,
+      "name": "Diodes",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/diode.webp",
       "isDefault": true
     },
     {
@@ -368629,6 +368650,17 @@
       "isDefault": true
     },
     {
+      "id": "98875:evm-native",
+      "platform": "ethereum",
+      "networkId": "98875",
+      "type": "evm-native",
+      "symbol": "ETH",
+      "decimals": 18,
+      "name": "Ether",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
+      "isDefault": true
+    },
+    {
       "id": "9888:evm-native",
       "platform": "ethereum",
       "networkId": "9888",
@@ -393627,6 +393659,20 @@
       "isDefault": true,
       "netuid": 813,
       "subnetName": "Subnet 813",
+      "isTransferable": true
+    },
+    {
+      "id": "bittensor-testnet:substrate-dtao:814",
+      "platform": "polkadot",
+      "networkId": "bittensor-testnet",
+      "type": "substrate-dtao",
+      "symbol": "Τ",
+      "decimals": 9,
+      "name": "SN814 Subnet 814",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
+      "isDefault": true,
+      "netuid": 814,
+      "subnetName": "Subnet 814",
       "isTransferable": true
     },
     {
