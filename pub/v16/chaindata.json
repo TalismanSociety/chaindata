@@ -13235,6 +13235,24 @@
       "rpcs": ["https://denvion.com/eth"]
     },
     {
+      "id": "7798",
+      "isTestnet": true,
+      "isDefault": false,
+      "name": "OpenEX LONG Testnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/oex.webp",
+      "nativeTokenId": "7798:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "USDT",
+        "name": "USDT Testnet",
+        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdt.svg"
+      },
+      "themeColor": "#ffffff",
+      "blockExplorerUrls": ["https://scan.long.openex.network"],
+      "platform": "ethereum",
+      "rpcs": ["https://long.rpc.openex.network"]
+    },
+    {
       "id": "7847",
       "isDefault": false,
       "name": "HyveChain",
@@ -13549,22 +13567,6 @@
       "blockExplorerUrls": ["https://explorer.stablenet.network"],
       "platform": "ethereum",
       "rpcs": ["https://api.test.stablenet.network"]
-    },
-    {
-      "id": "8338",
-      "isDefault": false,
-      "name": "Forknet",
-      "nativeTokenId": "8338:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ETH",
-        "name": "Ether",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://forkscan.org"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc-forknet.t.conduit.xyz"]
     },
     {
       "id": "8387",
@@ -29019,7 +29021,7 @@
       "specVersion": 56,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://avail-turing.api.onfinality.io/public-ws", "wss://turing-testnet.avail-rpc.com"],
+      "rpcs": ["wss://turing-testnet.avail-rpc.com"],
       "registryTypes": {
         "AppId": "Compact<u32>",
         "DataLookupItem": {
@@ -30889,7 +30891,7 @@
       "specVersion": 2005005,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://people-paseo.rotko.net", "wss://people-paseo.gatotech.network"],
+      "rpcs": ["wss://people-paseo.gatotech.network", "wss://people-paseo.rotko.net"],
       "hasCheckMetadataHash": true,
       "topology": {
         "type": "parachain",
@@ -31081,8 +31083,8 @@
         "wss://statemint.api.onfinality.io/public-ws",
         "wss://dot-rpc.stakeworld.io/assethub",
         "wss://asset-hub-polkadot-rpc.n.dwellir.com",
-        "wss://asset-hub-polkadot.gatotech.network",
-        "wss://rpc-asset-hub-polkadot.stakeworld.io"
+        "wss://rpc-asset-hub-polkadot.stakeworld.io",
+        "wss://asset-hub.selvagelabs.io"
       ],
       "hasCheckMetadataHash": true,
       "topology": {
@@ -328231,6 +328233,17 @@
       "isDefault": true
     },
     {
+      "id": "7798:evm-native",
+      "platform": "ethereum",
+      "networkId": "7798",
+      "type": "evm-native",
+      "symbol": "USDT",
+      "decimals": 18,
+      "name": "USDT Testnet",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/usdt.svg",
+      "isDefault": true
+    },
+    {
       "id": "78:evm-native",
       "platform": "ethereum",
       "networkId": "78",
@@ -330744,17 +330757,6 @@
       "symbol": "MTR",
       "decimals": 18,
       "name": "Meter",
-      "isDefault": true
-    },
-    {
-      "id": "8338:evm-native",
-      "platform": "ethereum",
-      "networkId": "8338",
-      "type": "evm-native",
-      "symbol": "ETH",
-      "decimals": 18,
-      "name": "Ether",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
       "isDefault": true
     },
     {
@@ -395167,6 +395169,34 @@
       "isTransferable": true
     },
     {
+      "id": "bittensor-testnet:substrate-dtao:830",
+      "platform": "polkadot",
+      "networkId": "bittensor-testnet",
+      "type": "substrate-dtao",
+      "symbol": "Τ",
+      "decimals": 9,
+      "name": "SN830 CUNONG",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
+      "isDefault": true,
+      "netuid": 830,
+      "subnetName": "CUNONG",
+      "isTransferable": true
+    },
+    {
+      "id": "bittensor-testnet:substrate-dtao:831",
+      "platform": "polkadot",
+      "networkId": "bittensor-testnet",
+      "type": "substrate-dtao",
+      "symbol": "Τ",
+      "decimals": 9,
+      "name": "SN831 Subnet 831",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
+      "isDefault": true,
+      "netuid": 831,
+      "subnetName": "Subnet 831",
+      "isTransferable": true
+    },
+    {
       "id": "bittensor-testnet:substrate-dtao:84",
       "platform": "polkadot",
       "networkId": "bittensor-testnet",
@@ -395557,6 +395587,21 @@
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
       "isDefault": true,
       "netuid": 771,
+      "subnetSymbol": "Τ",
+      "isTransferable": false
+    },
+    {
+      "id": "bittensor-testnet:substrate-gamma:830",
+      "platform": "polkadot",
+      "networkId": "bittensor-testnet",
+      "type": "substrate-gamma",
+      "symbol": "γSN830",
+      "decimals": 9,
+      "name": "SN830 CUNONG Credits",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/dtao.svg",
+      "isDefault": true,
+      "netuid": 830,
+      "subnetName": "CUNONG",
       "subnetSymbol": "Τ",
       "isTransferable": false
     },
