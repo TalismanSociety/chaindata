@@ -6884,21 +6884,6 @@
       "rpcs": ["https://rpc-mainnet.ibvm.io"]
     },
     {
-      "id": "2107",
-      "isTestnet": true,
-      "name": "IBVM Testnet",
-      "nativeTokenId": "2107:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "IBVM",
-        "name": "IBVM Bitcoin"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://testnet.ibvmscan.io"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc-testnet.ibvm.io"]
-    },
-    {
       "id": "2110",
       "name": "Parallax",
       "nativeTokenId": "2110:evm-native",
@@ -14214,23 +14199,6 @@
       "rpcs": ["https://rpc.citrate.ai"]
     },
     {
-      "id": "41923",
-      "name": "EDU Chain",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/41923.webp",
-      "nativeTokenId": "41923:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "EDU",
-        "name": "EDU",
-        "coingeckoId": "edu-coin",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/edu-coin.webp"
-      },
-      "themeColor": "#ffffff",
-      "blockExplorerUrls": ["https://explorer.educhain.xyz"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.educhain.xyz"]
-    },
-    {
       "id": "42001",
       "name": "PMON Chain",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pmon.webp",
@@ -16274,20 +16242,6 @@
       "blockExplorerUrls": [],
       "platform": "ethereum",
       "rpcs": ["https://rpc.aipaw.xyz"]
-    },
-    {
-      "id": "90909",
-      "name": "QuantumBit",
-      "nativeTokenId": "90909:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "QB",
-        "name": "QuantumBit"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://quantumbit.foo"],
-      "platform": "ethereum",
-      "rpcs": ["https://quantumbit.foo/rpc"]
     },
     {
       "id": "91002",
@@ -22134,7 +22088,7 @@
       "specVersion": 52,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://turing-testnet.avail-rpc.com"],
+      "rpcs": ["wss://avail-turing.api.onfinality.io/public-ws", "wss://turing-testnet.avail-rpc.com"],
       "registryTypes": {
         "AppId": "Compact<u32>",
         "DataLookupItem": {
@@ -23199,7 +23153,7 @@
       "specVersion": 132,
       "account": "*25519",
       "prefix": 2,
-      "rpcs": ["wss://kreivo.kippu.rocks/", "wss://rpc.kreivo.bloque.sh"],
+      "rpcs": ["wss://rpc.kreivo.bloque.sh"],
       "topology": {
         "type": "parachain",
         "relayId": "kusama",
@@ -118518,16 +118472,6 @@
       "isDefault": true
     },
     {
-      "id": "2107:evm-native",
-      "platform": "ethereum",
-      "networkId": "2107",
-      "type": "evm-native",
-      "symbol": "IBVM",
-      "decimals": 18,
-      "name": "IBVM Bitcoin",
-      "isDefault": true
-    },
-    {
       "id": "2110:evm-native",
       "platform": "ethereum",
       "networkId": "2110",
@@ -132698,66 +132642,6 @@
       "decimals": 18,
       "name": "Test LaCoin",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lachain-network.webp",
-      "isDefault": true
-    },
-    {
-      "id": "41923:evm-erc20:0x12a272a581fee5577a5dfa371afeb4b2f3a8c2f8",
-      "platform": "ethereum",
-      "networkId": "41923",
-      "type": "evm-erc20",
-      "symbol": "USDC.e",
-      "decimals": 6,
-      "name": "Bridged USDC (Stargate)",
-      "coingeckoId": "stargate-bridged-usdc",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/stargate-bridged-usdc.webp",
-      "contractAddress": "0x12a272a581fee5577a5dfa371afeb4b2f3a8c2f8"
-    },
-    {
-      "id": "41923:evm-erc20:0x836d275563bab5e93fd6ca62a95db7065da94342",
-      "platform": "ethereum",
-      "networkId": "41923",
-      "type": "evm-erc20",
-      "symbol": "USDC",
-      "decimals": 6,
-      "name": "USD Coin",
-      "coingeckoId": "edu-chain-bridged-usdc-edu-chain",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/edu-chain-bridged-usdc-edu-chain.webp",
-      "contractAddress": "0x836d275563bab5e93fd6ca62a95db7065da94342"
-    },
-    {
-      "id": "41923:evm-erc20:0xb193c5fb6133f50e530a8ab01d743a49a925400f",
-      "platform": "ethereum",
-      "networkId": "41923",
-      "type": "evm-erc20",
-      "symbol": "EDDY",
-      "decimals": 18,
-      "name": "Eddy",
-      "coingeckoId": "goeddy",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/goeddy.webp",
-      "contractAddress": "0xb193c5fb6133f50e530a8ab01d743a49a925400f"
-    },
-    {
-      "id": "41923:evm-erc20:0xd02e8c38a8e3db71f8b2ae30b8186d7874934e12",
-      "platform": "ethereum",
-      "networkId": "41923",
-      "type": "evm-erc20",
-      "symbol": "WEDU",
-      "decimals": 18,
-      "name": "Wrapped EDU",
-      "coingeckoId": "wrapped-edu",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-edu.webp",
-      "contractAddress": "0xd02e8c38a8e3db71f8b2ae30b8186d7874934e12"
-    },
-    {
-      "id": "41923:evm-native",
-      "platform": "ethereum",
-      "networkId": "41923",
-      "type": "evm-native",
-      "symbol": "EDU",
-      "decimals": 18,
-      "name": "EDU",
-      "coingeckoId": "edu-coin",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/edu-coin.webp",
       "isDefault": true
     },
     {
@@ -248958,16 +248842,6 @@
       "decimals": 18,
       "name": "Apex Fusion Token",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/apexfusion.svg",
-      "isDefault": true
-    },
-    {
-      "id": "90909:evm-native",
-      "platform": "ethereum",
-      "networkId": "90909",
-      "type": "evm-native",
-      "symbol": "QB",
-      "decimals": 18,
-      "name": "QuantumBit",
       "isDefault": true
     },
     {

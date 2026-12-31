@@ -4080,21 +4080,6 @@
       "rpcs": ["https://dataseed.popcateum.org"]
     },
     {
-      "id": "1214",
-      "name": "EnterChain Mainnet",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/enter.webp",
-      "nativeTokenId": "1214:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "ENTER",
-        "name": "EnterCoin"
-      },
-      "themeColor": "#06e2e5",
-      "blockExplorerUrls": ["https://explorer.entercoin.net"],
-      "platform": "ethereum",
-      "rpcs": ["https://tapi.entercoin.net"]
-    },
-    {
       "id": "1230",
       "isTestnet": true,
       "name": "Ultron Testnet",
@@ -10741,24 +10726,6 @@
       "rpcs": ["https://nodeapi.energi.network", "https://explorer.energi.network/api/eth-rpc"]
     },
     {
-      "id": "41923",
-      "isTestnet": true,
-      "name": "EDU Chain",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/41923.webp",
-      "nativeTokenId": "41923:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "EDU",
-        "name": "EDU",
-        "coingeckoId": "edu-coin",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/edu-coin.webp"
-      },
-      "themeColor": "#ffffff",
-      "blockExplorerUrls": ["https://educhain.blockscout.com"],
-      "platform": "ethereum",
-      "rpcs": ["https://rpc.educhain.xyz"]
-    },
-    {
       "id": "42001",
       "name": "PMON Chain",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/pmon.webp",
@@ -16338,7 +16305,7 @@
       "specVersion": 49,
       "account": "*25519",
       "prefix": 42,
-      "rpcs": ["wss://turing-testnet.avail-rpc.com"],
+      "rpcs": ["wss://avail-turing.api.onfinality.io/public-ws", "wss://turing-testnet.avail-rpc.com"],
       "registryTypes": {
         "AppId": "Compact<u32>",
         "DataLookupItem": {
@@ -17398,7 +17365,7 @@
       "specVersion": 124,
       "account": "*25519",
       "prefix": 2,
-      "rpcs": ["wss://kreivo.kippu.rocks/", "wss://rpc.kreivo.bloque.sh"],
+      "rpcs": ["wss://rpc.kreivo.bloque.sh"],
       "topology": {
         "type": "parachain",
         "relayId": "kusama",
@@ -94285,17 +94252,6 @@
       "isDefault": true
     },
     {
-      "id": "1214:evm-native",
-      "platform": "ethereum",
-      "networkId": "1214",
-      "type": "evm-native",
-      "symbol": "ENTER",
-      "decimals": 18,
-      "name": "EnterCoin",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/enter.webp",
-      "isDefault": true
-    },
-    {
       "id": "122:evm-erc20:0x0be9e53fd7edac9f859882afdda116645287c629",
       "platform": "ethereum",
       "networkId": "122",
@@ -133166,90 +133122,6 @@
       "decimals": 18,
       "name": "Test LaCoin",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/lachain-network.webp",
-      "isDefault": true
-    },
-    {
-      "id": "41923:evm-erc20:0x12a272a581fee5577a5dfa371afeb4b2f3a8c2f8",
-      "platform": "ethereum",
-      "networkId": "41923",
-      "type": "evm-erc20",
-      "symbol": "USDC.e",
-      "decimals": 6,
-      "name": "Bridged USDC (Stargate)",
-      "coingeckoId": "stargate-bridged-usdc",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/stargate-bridged-usdc.webp",
-      "contractAddress": "0x12a272a581fee5577a5dfa371afeb4b2f3a8c2f8"
-    },
-    {
-      "id": "41923:evm-erc20:0x526e8a66e357ffeaeeec6d7be1e5ea44a788dd1d",
-      "platform": "ethereum",
-      "networkId": "41923",
-      "type": "evm-erc20",
-      "symbol": "BLEND",
-      "decimals": 18,
-      "name": "Blend Token",
-      "coingeckoId": "blend-3",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/blend-3.webp",
-      "contractAddress": "0x526e8a66e357ffeaeeec6d7be1e5ea44a788dd1d"
-    },
-    {
-      "id": "41923:evm-erc20:0x7277cc818e3f3ffbb169c6da9cc77fc2d2a34895",
-      "platform": "ethereum",
-      "networkId": "41923",
-      "type": "evm-erc20",
-      "symbol": "USDT",
-      "decimals": 6,
-      "name": "Tether USD",
-      "coingeckoId": "edu-chain-bridged-usdt-edu-chain",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/edu-chain-bridged-usdt-edu-chain.webp",
-      "contractAddress": "0x7277cc818e3f3ffbb169c6da9cc77fc2d2a34895"
-    },
-    {
-      "id": "41923:evm-erc20:0x836d275563bab5e93fd6ca62a95db7065da94342",
-      "platform": "ethereum",
-      "networkId": "41923",
-      "type": "evm-erc20",
-      "symbol": "USDC",
-      "decimals": 6,
-      "name": "USD Coin",
-      "coingeckoId": "edu-chain-bridged-usdc-edu-chain",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/edu-chain-bridged-usdc-edu-chain.webp",
-      "contractAddress": "0x836d275563bab5e93fd6ca62a95db7065da94342"
-    },
-    {
-      "id": "41923:evm-erc20:0xd02e8c38a8e3db71f8b2ae30b8186d7874934e12",
-      "platform": "ethereum",
-      "networkId": "41923",
-      "type": "evm-erc20",
-      "symbol": "WEDU",
-      "decimals": 18,
-      "name": "Wrapped EDU",
-      "coingeckoId": "wrapped-edu",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/wrapped-edu.webp",
-      "contractAddress": "0xd02e8c38a8e3db71f8b2ae30b8186d7874934e12"
-    },
-    {
-      "id": "41923:evm-erc20:0xd282de0c2bd41556c887f319a5c19ff441dcdf90",
-      "platform": "ethereum",
-      "networkId": "41923",
-      "type": "evm-erc20",
-      "symbol": "ESD",
-      "decimals": 18,
-      "name": "EDU StableDollar",
-      "coingeckoId": "edu-stabledollar",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/edu-stabledollar.webp",
-      "contractAddress": "0xd282de0c2bd41556c887f319a5c19ff441dcdf90"
-    },
-    {
-      "id": "41923:evm-native",
-      "platform": "ethereum",
-      "networkId": "41923",
-      "type": "evm-native",
-      "symbol": "EDU",
-      "decimals": 18,
-      "name": "EDU",
-      "coingeckoId": "edu-coin",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/edu-coin.webp",
       "isDefault": true
     },
     {
