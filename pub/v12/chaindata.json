@@ -13835,22 +13835,6 @@
       "rpcs": ["https://json-rpc.entangle.fi"]
     },
     {
-      "id": "33111",
-      "isTestnet": true,
-      "name": "Curtis",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/curtis.webp",
-      "nativeTokenId": "33111:evm-native",
-      "nativeCurrency": {
-        "decimals": 18,
-        "symbol": "APE",
-        "name": "ApeCoin"
-      },
-      "themeColor": "#0345c5",
-      "blockExplorerUrls": ["https://explorer.curtis.apechain.com"],
-      "platform": "ethereum",
-      "rpcs": ["https://curtis.rpc.caldera.xyz/http"]
-    },
-    {
       "id": "33133",
       "isTestnet": true,
       "name": "Entangle Testnet",
@@ -23807,9 +23791,9 @@
       "rpcs": [
         "wss://polkadot-rpc.publicnode.com",
         "wss://rpc-polkadot.helixstreet.io",
-        "wss://rpc-polkadot.luckyfriday.io",
         "wss://dot-rpc.stakeworld.io",
-        "wss://polkadot.api.onfinality.io/public-ws"
+        "wss://polkadot.api.onfinality.io/public-ws",
+        "wss://polkadot-rpc.n.dwellir.com"
       ],
       "hasCheckMetadataHash": true,
       "topology": {
@@ -24351,7 +24335,7 @@
       "chainspecQrUrl": "https://metadata.novasama.io/qr/vara_specs.png",
       "latestMetadataQrUrl": "https://metadata.novasama.io/qr/vara_metadata_latest.apng",
       "prefix": 137,
-      "rpcs": ["wss://rpc.vara.network", "wss://rpc.vara-network.io", "wss://archive-rpc.vara.network"],
+      "rpcs": ["wss://rpc.vara.network", "wss://archive-rpc.vara.network", "wss://rpc.vara-network.io"],
       "hasCheckMetadataHash": true,
       "topology": {
         "type": "standalone"
@@ -24751,26 +24735,7 @@
       "blockExplorerUrls": ["https://explorer.solana.com"],
       "platform": "solana",
       "genesisHash": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
-      "rpcs": [
-        "https://sol.blinklabs.xyz/v1/pk_mbs_1412a7392bd47753ca2b4bb3d123f6a1",
-        "https://solana-mainnet.g.alchemy.com/v2/FlflUnY6iZ98J9likA0ZdLSMfa6SqMya"
-      ]
-    },
-    {
-      "id": "solana-devnet",
-      "isTestnet": true,
-      "name": "Solana Devnet",
-      "nativeTokenId": "solana-devnet:sol-native",
-      "nativeCurrency": {
-        "decimals": 9,
-        "symbol": "SOL",
-        "name": "Solana (Devnet)"
-      },
-      "themeColor": "#505050",
-      "blockExplorerUrls": ["https://explorer.solana.com/?cluster=devnet"],
-      "platform": "solana",
-      "genesisHash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
-      "rpcs": ["https://solana-devnet.g.alchemy.com/v2/FlflUnY6iZ98J9likA0ZdLSMfa6SqMya"]
+      "rpcs": ["https://sol.blinklabs.xyz/v1/pk_mbs_1412a7392bd47753ca2b4bb3d123f6a1"]
     }
   ],
   "tokens": [
@@ -127650,17 +127615,6 @@
       "decimals": 18,
       "name": "Sepolia ETH",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/eth.svg",
-      "isDefault": true
-    },
-    {
-      "id": "33111:evm-native",
-      "platform": "ethereum",
-      "networkId": "33111",
-      "type": "evm-native",
-      "symbol": "APE",
-      "decimals": 18,
-      "name": "ApeCoin",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/curtis.webp",
       "isDefault": true
     },
     {
@@ -270795,16 +270749,6 @@
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/zkverify.webp",
       "isDefault": true,
       "existentialDeposit": "10000000000000000"
-    },
-    {
-      "id": "solana-devnet:sol-native",
-      "platform": "solana",
-      "networkId": "solana-devnet",
-      "type": "sol-native",
-      "symbol": "SOL",
-      "decimals": 9,
-      "name": "Solana (Devnet)",
-      "isDefault": true
     },
     {
       "id": "solana-mainnet:sol-native",
