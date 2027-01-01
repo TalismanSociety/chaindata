@@ -3535,8 +3535,8 @@
         "https://rpc.talisman.xyz/bittensor-evm",
         "https://lite.chain.opentensor.ai",
         "https://entrypoint-finney.opentensor.ai",
-        "https://finney.taowarp.com",
-        "https://rpc.iteradian.com/rpc/public/bittensor-evm"
+        "https://rpc.iteradian.com/rpc/public/bittensor-evm",
+        "https://finney.taowarp.com"
       ]
     },
     {
@@ -11442,8 +11442,8 @@
         "https://linea.api.pocket.network",
         "https://linea-rpc.publicnode.com",
         "https://rpc.driftguard.live/linea",
-        "https://rpc.linea.build",
-        "https://api.blockvectra.com/v1/linea_mainnet/public"
+        "https://api-linea-mainnet-archive.n.dwellir.com/2ccf18bf-2916-4198-8856-42172854353c",
+        "https://rpc.linea.build"
       ],
       "contracts": {
         "Multicall3": "0xcA11bde05977b3631167028862bE2a173976CA11"
@@ -11712,6 +11712,34 @@
       "blockExplorerUrls": ["https://explorer.condrieu.ethdevops.io"],
       "platform": "ethereum",
       "rpcs": ["https://rpc1.cheesescan.com", "https://rpc2.cheesescan.com"]
+    },
+    {
+      "id": "70001",
+      "name": "Thinkium Mainnet Chain 1",
+      "nativeTokenId": "70001:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "TKM",
+        "name": "TKM"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://chain1.thinkiumscan.net"],
+      "platform": "ethereum",
+      "rpcs": ["https://proxy1.thinkiumrpc.net"]
+    },
+    {
+      "id": "70002",
+      "name": "Thinkium Mainnet Chain 2",
+      "nativeTokenId": "70002:evm-native",
+      "nativeCurrency": {
+        "decimals": 18,
+        "symbol": "TKM",
+        "name": "TKM"
+      },
+      "themeColor": "#505050",
+      "blockExplorerUrls": ["https://chain2.thinkiumscan.net"],
+      "platform": "ethereum",
+      "rpcs": ["https://proxy2.thinkiumrpc.net"]
     },
     {
       "id": "71111",
@@ -15986,7 +16014,7 @@
       "chainspecQrUrl": "https://metadata.novasama.io/qr/aleph-node_specs.png",
       "latestMetadataQrUrl": "https://metadata.novasama.io/qr/aleph-node_metadata_latest.apng",
       "prefix": 42,
-      "rpcs": ["wss://ws.azero.dev"],
+      "rpcs": ["wss://ws.azero.dev", "wss://mainnet.azero.fans"],
       "topology": {
         "type": "standalone"
       }
@@ -201520,6 +201548,26 @@
       "name": "Hoo Smart Chain Native Token",
       "coingeckoId": "hoo-token",
       "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/known/70.webp",
+      "isDefault": true
+    },
+    {
+      "id": "70001:evm-native",
+      "platform": "ethereum",
+      "networkId": "70001",
+      "type": "evm-native",
+      "symbol": "TKM",
+      "decimals": 18,
+      "name": "TKM",
+      "isDefault": true
+    },
+    {
+      "id": "70002:evm-native",
+      "platform": "ethereum",
+      "networkId": "70002",
+      "type": "evm-native",
+      "symbol": "TKM",
+      "decimals": 18,
+      "name": "TKM",
       "isDefault": true
     },
     {
